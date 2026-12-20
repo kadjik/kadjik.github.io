@@ -1,0 +1,25 @@
+---
+title: "Partie 3. Les tissus végétaux"
+subtitle: "Biologie végétale : les bases · Licence professionnelle Génie rural, 1re année"
+description: "Biologie végétale : les bases, partie 3 : Les tissus végétaux. Cours de la Faculté d'Agronomie, Université Abdou Moumouni de Niamey."
+include-in-header:
+  text: '<meta name="robots" content="noindex, follow">'
+---
+
+[← Biologie végétale : les bases](index.qmd){.retour}
+
+## Au programme
+
+- Qu'est-ce qu'un tissu ?
+- Les méristèmes
+- Les parenchymes
+- L'épiderme, les stomates et le liège
+- Les tissus de soutien : collenchyme et sclérenchyme
+- Les tissus conducteurs : xylème et phloème
+- Les tissus sécréteurs
+
+::: {.a-venir}
+Les supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.
+:::
+
+[[← Partie 2](partie-02.qmd) · [Sommaire du cours](index.qmd)]{.navchap}

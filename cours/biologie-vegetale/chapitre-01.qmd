@@ -1,0 +1,20 @@
+---
+title: "Chapitre 1. La cellule végétale et le cycle de vie"
+subtitle: "Biologie végétale · Licence 2 Agronomie"
+description: "Biologie végétale, chapitre 1 : La cellule végétale et le cycle de vie. Cours de la Faculté d'Agronomie, Université Abdou Moumouni de Niamey."
+include-in-header:
+  text: '<meta name="robots" content="noindex, follow">'
+---
+
+[← Biologie végétale](index.qmd){.retour}
+
+## Au programme
+
+- TP 1 : observer des cellules végétales vivantes
+- TP 2 : mettre en évidence l'amidon et les plastes
+
+::: {.a-venir}
+Les supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.
+:::
+
+[[← Chapitre 0](chapitre-00.qmd) · [Sommaire du cours](index.qmd) · [Chapitre 2 →](chapitre-02.qmd)]{.navchap}

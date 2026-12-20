@@ -1,0 +1,19 @@
+<ul class="pubs">
+<% for (const item of items) {
+const me = 'Naino Jika A.K.';
+const auteurs = (item.auteurs || '').split(me).join('<strong>' + me + '</strong>');
+const url = item.doi ? ('https://doi.org/' + item.doi) : (item.lien || '');
+let btns = '';
+const libelle = item.groupe === 'communications' ? 'Voir la communication' : (item.groupe === 'actes' ? 'Lire le texte (actes)' : 'Lire l\'article');
+if (url) btns += '<a class="lire" href="' + url + '">' + libelle + '</a>';
+if (item.pdf) btns += '<a href="' + item.pdf + '">PDF en accès libre</a>';
+if (item.preprint) btns += '<a href="' + item.preprint + '">Version prépubliée (libre)</a>';
+if (item.code) btns += '<a href="' + item.code + '">Code et données</a>';
+%>
+<li class="pub" <%= metadataAttrs(item) %>>
+<div class="cite"><%= auteurs %> (<%= item.annee %>). <span class="t"><%= item.titre %></span>. <em><%= item.revue %></em><% if (item.ref) { %>, <%= item.ref %><% } %>.</div>
+<% if (item.resume) { %><p class="resume"><%= item.resume %></p><% } %>
+<div class="btns"><%= btns %></div>
+</li>
+<% } %>
+</ul>

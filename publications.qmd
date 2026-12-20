@@ -1,0 +1,105 @@
+---
+title: "Publications"
+description: "Chaque article est lisible en ligne ; la plupart sont en accès libre."
+listing:
+  - id: vedette
+    contents: publications.yml
+    template: pubs.ejs
+    include:
+      groupe: principal
+    filter-ui: false
+    sort-ui: false
+    sort: "vedette"
+    max-items: 10
+  - id: principal
+    contents: publications.yml
+    template: pubs.ejs
+    include:
+      groupe: principal
+    filter-ui: false
+    sort-ui: false
+    sort: "annee desc"
+  - id: presse
+    contents: publications.yml
+    template: pubs.ejs
+    include:
+      groupe: presse
+    filter-ui: false
+    sort-ui: false
+  - id: prepub
+    contents: publications.yml
+    template: pubs.ejs
+    include:
+      groupe: prepub
+    filter-ui: false
+    sort-ui: false
+    sort: "annee desc"
+  - id: collectif
+    contents: publications.yml
+    template: pubs.ejs
+    include:
+      groupe: collectif
+    filter-ui: false
+    sort-ui: false
+    sort: "annee desc"
+  - id: actes
+    contents: publications.yml
+    template: pubs.ejs
+    include:
+      groupe: actes
+    filter-ui: false
+    sort-ui: false
+  - id: communications
+    contents: publications.yml
+    template: pubs.ejs
+    include:
+      groupe: communications
+    filter-ui: false
+    sort-ui: false
+    sort: "annee desc"
+---
+
+Profils complets : [ORCID](https://orcid.org/0000-0003-4579-9330) · [OpenAlex](https://openalex.org/A5048836965) · [ResearchGate](https://www.researchgate.net/profile/Abdel-Kader-Naino-Jika).
+
+[Aller à : [articles choisis](#articles-choisis) · [tous les articles](#tous-les-articles) · [prépublications](#prépublications-et-articles-en-évaluation) · [travaux collectifs](#travaux-collectifs) · [actes de colloque](#textes-complets-dans-des-actes-de-colloque) · [communications](#communications)]{.regle}
+
+## Articles choisis
+
+::: {#vedette}
+:::
+
+## Tous les articles
+
+[Articles dont je suis premier, deuxième ou troisième auteur. Les articles de consortiums figurent plus bas, dans « Travaux collectifs ».]{.regle}
+
+::: {#principal}
+:::
+
+## Sous presse
+
+::: {#presse}
+:::
+
+## Prépublications et articles en évaluation
+
+::: {#prepub}
+:::
+
+## Travaux collectifs
+
+[Articles de consortiums et de réseaux internationaux (INRAE, Alliance Bioversity–CIAT, projets européens DIVERSIFOOD et SUSTLIVES) auxquels j'ai contribué.]{.regle}
+
+::: {#collectif}
+:::
+
+## Textes complets dans des actes de colloque
+
+::: {#actes}
+:::
+
+## Communications
+
+[Résumés, posters et diaporamas présentés en colloque. Les rapports, guides et outils sont sur la page [Ressources](ressources.qmd).]{.regle}
+
+::: {#communications}
+:::

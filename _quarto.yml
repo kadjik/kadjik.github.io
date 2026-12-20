@@ -1,0 +1,67 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - images/
+    - videos/
+    - robots.txt
+
+lang: fr
+
+website:
+  title: "Abdel Kader Naino Jika"
+  description: "Généticien des plantes et philosophe des sciences, Université Abdou Moumouni de Niamey. Diversité des cultures sahéliennes, cultures négligées, statistique pour données difficiles."
+  site-url: "https://kadjik.github.io"
+  favicon: images/favicon.svg
+  open-graph: true
+  twitter-card: true
+  page-navigation: false
+  navbar:
+    left:
+      - href: recherche.qmd
+        text: Recherche
+      - href: projets.qmd
+        text: Projets
+      - href: publications.qmd
+        text: Publications
+      - href: ressources.qmd
+        text: Ressources
+      - href: enseignement.qmd
+        text: Enseignement
+      - href: maintenant.qmd
+        text: En ce moment
+      - href: philosophie.qmd
+        text: Philosophie
+      - href: parcours.qmd
+        text: CV
+    right:
+      - href: en/index.qmd
+        text: EN
+      - icon: envelope
+        href: "mailto:kaderjika@gmail.com"
+        aria-label: Courriel
+      - icon: github
+        href: https://github.com/kadjik
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 Abdel Kader Naino Jika · Faculté d'Agronomie, Université Abdou Moumouni, Niamey"
+    right:
+      - text: Médias
+        href: medias.qmd
+      - text: Encadrement
+        href: encadrement.qmd
+      - text: ORCID
+        href: https://orcid.org/0000-0003-4579-9330
+      - text: ResearchGate
+        href: https://www.researchgate.net/profile/Abdel-Kader-Naino-Jika
+      - text: OpenAlex
+        href: https://openalex.org/A5048836965
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+    toc: false
+    title-block-banner: true
+    include-in-header: _schema.html
+    smooth-scroll: true

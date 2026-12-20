@@ -1,0 +1,19 @@
+---
+title: "En ce moment"
+description: "Ce sur quoi nous travaillons, mis à jour régulièrement."
+---
+
+*Mis à jour le 20 décembre 2026, à Niamey.*
+
+**Gombo et oseille.** Nous analysons la première saison du projet CROPS4HD avec SWISSAID et le FiBL : variétés paysannes collectées dans les villages, essais « mère » et « bébé », évaluation participative centrée sur les productrices. Deux manuscrits sont en préparation.
+
+**Soja.** Évaluation participative de la diversité avec l'outil DATAR, évaluation agromorphologique de semences collectées avec les producteurs au Niger, et valorisation des sous-produits du soja dans l'alimentation des boucs du Sahel, avec des étudiants de master.
+
+**Statistique pour données difficiles.** Nous poursuivons le travail sur la classification phénotypique : quand les données justifient-elles de former des groupes, et quand faut-il s'en abstenir ? Deux prépublications sont en ligne et un article est en évaluation à *F1000Research*.
+
+***Acacia senegal*.** Après les deux articles de 2026, nous préparons la suite avec la Faculté des sciences et techniques de l'Université Abdou Moumouni et l'IRD, sur l'adaptation locale de l'espèce au Niger.
+
+**Agrobiodiversité et semences paysannes.** La phase I du projet McKnight se clôt : rapports et valorisation des enquêtes DATAR conduites dans huit villages. La composante de notre université du projet BSF a été renouvelée jusqu'en septembre 2027 ; le guide de sélection participative du mil et du niébé est en validation.
+
+**Enseignement.** Les [programmes de cinq cours](enseignement.qmd) sont en ligne. Les supports suivent chapitre par chapitre, à commencer par la génétique formelle, dont les deux premières vidéos sur les lois de Mendel sont publiées ; les prochaines porteront sur la méiose, les gènes liés et les cartes génétiques.
+

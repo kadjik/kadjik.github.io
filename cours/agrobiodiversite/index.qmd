@@ -1,0 +1,44 @@
+---
+title: "Agrobiodiversité : caractérisation et conservation des ressources génétiques"
+subtitle: "Master 2 Phytotechnie"
+description: "Définir ce que l'on veut conserver, le caractériser, choisir comment le conserver et l'utiliser, savoir qui a le droit d'y accéder."
+---
+
+[← Tous les cours](../../enseignement.qmd){.retour}
+
+## Pourquoi ce cours
+
+La diversité génétique des plantes cultivées est ce qui leur permet de s'adapter. Elle est mal connue et inégalement protégée : au Niger, les mils cultivés sont moins diversifiés que les mils sauvages qui poussent à côté d'eux, et une grande partie des variétés locales n'existe que dans un seul terroir. Une partie des exemples vient de nos recherches au Niger et au Burkina Faso, sur le mil, le voandzou, l'oseille de Guinée, l'amarante et *Acacia senegal*.
+
+## Ce que vous saurez faire
+
+- Définir biodiversité, agrobiodiversité, ressources génétiques, variété locale et espèce négligée et sous-utilisée.
+- Expliquer comment reproduction, dérive, flux de gènes, sélection et circulation des semences façonnent la diversité d'une culture.
+- Lire de façon critique une étude agromorphologique ou moléculaire.
+- Conduire une enquête sur la diversité cultivée, en tenant compte des savoirs des femmes et des hommes.
+- Comparer conservation ex situ, à la ferme et in situ, et proposer une stratégie qui les combine.
+- Retracer le statut juridique des ressources génétiques, du patrimoine commun au partage des avantages.
+- Défendre un choix de gestion sous contrainte de budget et de délai.
+
+## Public et prérequis
+
+Étudiants du Master 2 Phytotechnie ; le cours peut aussi servir aux agents des banques de gènes, des services semenciers, des ONG et des projets qui travaillent avec des variétés paysannes.
+
+**Avant le cours :** La génétique de base, les notions d'amélioration des plantes du Master 1 et la statistique descriptive.
+
+## Organisation
+
+Six parties appuyées sur des études publiées en Afrique de l'Ouest, une enquête de terrain en binôme chez les jardiniers urbains de Niamey, et une étude de cas finale où quatre groupes défendent quatre stratégies concurrentes pour un même budget.
+
+## Programme
+
+::: {.chapitres}
+- [Partie 1]{.num} [Concepts et définitions](partie-01.qmd)
+- [Partie 2]{.num} [Les échelles d'étude de la diversité](partie-02.qmd)
+- [Partie 3]{.num} [La caractérisation des ressources génétiques](partie-03.qmd) [vidéo]{.tag}
+- [Partie 4]{.num} [La conservation des ressources génétiques](partie-04.qmd)
+- [Partie 5]{.num} [Les aspects juridiques : droits d'accès aux ressources génétiques](partie-05.qmd)
+- [Partie 6]{.num} [Les questions posées à la recherche](partie-06.qmd)
+:::
+
+[Diaporamas, fascicules et exercices seront mis en ligne chapitre par chapitre.]{.maj}

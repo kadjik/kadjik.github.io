@@ -1,0 +1,34 @@
+---
+title: "Philosophie des sciences"
+description: "La mémépique, une approche épigénétique de l'évolution culturelle (thèse, Paris 1, 2025)."
+---
+
+En parallèle de mes recherches en génétique, j'ai soutenu un second doctorat, en philosophie, à l'Institut d'histoire et de philosophie des sciences et des techniques (IHPST, CNRS et Université Paris 1 Panthéon-Sorbonne), sous la direction de Philippe Huneman. J'y suis venu par le master de philosophie des sciences de Paris 1, sur les conseils de Jean Gayon.
+
+## Ce que la philosophie apporte à notre recherche
+
+**Définir avant de mesurer.** Variété paysanne, écotype, population, accession : ces mots désignent des objets différents, et les confondre fausse l'échantillonnage comme l'interprétation. Un mil allogame que les paysans appellent d'un même nom n'est pas une variété au sens de l'UPOV. Nous clarifions ces catégories avant de les mesurer.
+
+**Savoir ce qu'une méthode permet de conclure.** Un algorithme de classification produit toujours des groupes ; la question est de savoir si ces groupes existent. C'est une question d'épistémologie avant d'être une question de statistique, et elle est à l'origine de notre travail sur les [méthodes adaptées aux données difficiles](recherche.qmd).
+
+**Penser ensemble les semences et les savoirs.** La diversité génétique du mil suit les frontières entre groupes ethnolinguistiques parce que les semences circulent avec les pratiques et les règles sociales. Comprendre comment ces pratiques se transmettent et se transforment, c'est l'objet de la thèse ; c'est aussi une partie de l'explication de la diversité que nous mesurons.
+
+## La thèse
+
+**« Analyse épigénétique de l'évolution culturelle : enjeux ontologiques et épistémologiques »**, soutenue le 24 novembre 2025 à l'IHPST. [Annonce de la soutenance](https://ihpst.pantheonsorbonne.fr/actualite/soutenance-these-6) · [liste des thèses soutenues à l'IHPST](https://ihpst.pantheonsorbonne.fr/recherche/theses-soutenues)
+
+**Jury :** Francesca Merlin (DR CNRS, IHPST, présidente) · Virginie Maris (DR CNRS, CEFE Montpellier, rapportrice) · Denis Couvet (professeur, MNHN, rapporteur) · Arnaud Pocheville (CR CNRS, CRBE Toulouse, examinateur) · Philippe Huneman (DR CNRS, IHPST, directeur).
+
+Ma première thèse, en biologie (Université Paris-Saclay, 2016), portait déjà sur le lien entre diversité génétique du mil et diversité socio-culturelle dans le bassin du lac Tchad ([notice theses.fr](https://theses.fr/2016SACLS180)). La seconde reprend cette question du côté de la culture elle-même.
+
+### Ce que propose la thèse
+
+Les modèles de l'évolution culturelle inspirés de la génétique des populations décrivent la transmission des idées et des pratiques, mais ils rendent mal compte de leur dimension symbolique et de leur dépendance au contexte. La thèse propose un cadre nouveau, la **mémépique**, qui articule la mémétique et l'épigénétique.
+
+Son concept central est l'**épimème** : le processus par lequel l'expression d'un mème est modulée par des contraintes extérieures (écologiques, technologiques, religieuses, politiques, historiques) sans que son noyau de sens, son **idiome**, ne change, du moins à court terme. L'analogie avec l'épigénétique est heuristique : un mème n'est pas une entité biologique.
+
+Le cadre est mis à l'épreuve sur le terrain, par des enquêtes ethnographiques chez les Zarma-Songhay et les Hausa au Niger et chez les Mossi au Burkina Faso. Les pratiques agricoles et rituelles y changent de forme sous la pression du milieu et de la société, tout en conservant leur règle de sens. C'est ce mécanisme qui explique la résilience et la plasticité des savoirs paysans dans des sociétés en transformation rapide.
+
+## Travail en cours
+
+Le dialogue entre génétique et philosophie se poursuit par un travail sur le concept de **variété cultivée**, pris entre la norme institutionnelle (les critères de distinction, homogénéité et stabilité de l'UPOV) et la réalité biologique des plantes allogames comme le mil.

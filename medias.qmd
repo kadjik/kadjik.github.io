@@ -1,0 +1,27 @@
+---
+title: "Dans les médias"
+description: "Tribunes signées, conférences publiques et articles de presse ou d'institutions qui rendent compte de nos travaux."
+---
+
+## Tribune signée
+
+::: {.actu}
+- [2024]{.date} **« Le mil : un trésor négligé à redécouvrir »**, *Le Sahel*. Le mil comme patrimoine agricole et levier de souveraineté alimentaire. [Lire la tribune](https://www.lesahel.org/le-mil-un-tresor-neglige-a-redecouvrir/)
+:::
+
+## Conférences publiques
+
+::: {.actu}
+- [déc. 2024]{.date} **« Souveraineté alimentaire des pays de l'AES : cas du Niger »**, conférence internationale sur la souveraineté alimentaire dans les pays de l'Alliance des États du Sahel, Niamey, 14 décembre 2024. Comptes rendus : [*ActuNiger*](https://www.actuniger.com/societe/20629-souverainete-alimentaire-dans-laes-une-conference-internationale-a-niamey-pour-repenser-lavenir-agricole-du-burkina-faso-mali-et-niger.html) · [*Le Sahel*](https://www.lesahel.org/conference-internationale-sur-la-souverainete-alimentaire-dans-les-pays-de-laes-des-reflexions-pertinentes-autour-des-enjeux-defis-et-perspectives/) · [*VivAfrik*](https://www.vivafrik.com/2024/12/16/souverainete-alimentaire-au-sahel-une-conference-cle-a-niamey-pour-lavenir-agricole-a72891.html)
+:::
+
+## Ils en parlent
+
+::: {.actu}
+- [CRFS]{.date} **IDEMS International** inscrit dans le catalogue d'innovations techniques du programme CRFS de la Fondation McKnight notre travail avec The Raffaella Foundation : « From Invisible Diversity to Targeted Interventions: A Gendered Participatory Diagnostic for Climate Resilience in Niger ».
+- [sept. 2026]{.date} **Tropentag**, Université de Göttingen : [programme de l'atelier DATAR + R](https://www.tropentag.de/conference/workshops.php) et [résumé de la communication sur l'amarante](https://www.tropentag.de/abstract.php?code=u1f6fWs5).
+- [nov. 2025]{.date} **IHPST, Université Paris 1** : [annonce de la soutenance](https://ihpst.pantheonsorbonne.fr/actualite/soutenance-these-6) de ma thèse de philosophie.
+- [nov. 2024]{.date} **FAO, Mountain Partnership** : [compte rendu de l'école d'été GROW 2024](https://www.fao.org/mountain-partnership/news/newsroom/news-detail/grow-programme-2024-concludes-with-focus-on-biodiversity-and-climate-resilience/en), qui me compte parmi les intervenants.
+- [juil. 2023]{.date} **SUSTLIVES** : [rencontre avec le président de l'Université Joseph Ki-Zerbo](https://sustlives.eu/2023/07/14/le-president-de-luniversite-joseph-ki-zerbo-de-ouagadougou-rencontre-une-delegation-des-partenaires-de-sustlives/), Ouagadougou.
+- [juil. 2022]{.date} **SUSTLIVES** : [rencontres institutionnelles et assemblées villageoises au Burkina Faso](https://sustlives.eu/2022/07/08/rencontres-institutionnelles-et-assemblees-villageaoises-au-burkina-faso/), où je représentais l'Alliance Bioversity–CIAT.
+:::

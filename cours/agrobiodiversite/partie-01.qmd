@@ -1,0 +1,22 @@
+---
+title: "Partie 1. Concepts et définitions"
+subtitle: "Agrobiodiversité : caractérisation et conservation des ressources génétiques · Master 2 Phytotechnie"
+description: "Agrobiodiversité : caractérisation et conservation des ressources génétiques, partie 1 : Concepts et définitions. Cours de la Faculté d'Agronomie, Université Abdou Moumouni de Niamey."
+include-in-header:
+  text: '<meta name="robots" content="noindex, follow">'
+---
+
+[← Agrobiodiversité : caractérisation et conservation des ressources génétiques](index.qmd){.retour}
+
+## Au programme
+
+- La biodiversité, de Rosen (1985) à la conférence de Rio (1992)
+- Diversité spécifique, génétique, des écosystèmes et diversité culturelle
+- Agrobiodiversité, ressources phytogénétiques, variétés locales et espèces négligées (voandzou, oseille de Guinée, fonio, amarante)
+- Agrobiodiversité et agroécologie
+
+::: {.a-venir}
+Les supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.
+:::
+
+[[Sommaire du cours](index.qmd) · [Partie 2 →](partie-02.qmd)]{.navchap}

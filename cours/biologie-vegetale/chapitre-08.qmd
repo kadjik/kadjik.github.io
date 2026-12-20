@@ -1,0 +1,19 @@
+---
+title: "Chapitre 8. Les tissus végétaux"
+subtitle: "Biologie végétale · Licence 2 Agronomie"
+description: "Biologie végétale, chapitre 8 : Les tissus végétaux. Cours de la Faculté d'Agronomie, Université Abdou Moumouni de Niamey."
+include-in-header:
+  text: '<meta name="robots" content="noindex, follow">'
+---
+
+[← Biologie végétale](index.qmd){.retour}
+
+## Au programme
+
+- TP 3 : coupes de tige et de racine colorées au carmin-vert
+
+::: {.a-venir}
+Les supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.
+:::
+
+[[← Chapitre 7](chapitre-07.qmd) · [Sommaire du cours](index.qmd) · [Chapitre 9 →](chapitre-09.qmd)]{.navchap}

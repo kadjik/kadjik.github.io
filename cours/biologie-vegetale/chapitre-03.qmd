@@ -1,0 +1,15 @@
+---
+title: "Chapitre 3. Algues ; champignons et lichens, qui ne sont plus classés parmi les végétaux"
+subtitle: "Biologie végétale · Licence 2 Agronomie"
+description: "Biologie végétale, chapitre 3 : Algues ; champignons et lichens, qui ne sont plus classés parmi les végétaux. Cours de la Faculté d'Agronomie, Université Abdou Moumouni de Niamey."
+include-in-header:
+  text: '<meta name="robots" content="noindex, follow">'
+---
+
+[← Biologie végétale](index.qmd){.retour}
+
+::: {.a-venir}
+Les supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.
+:::
+
+[[← Chapitre 2](chapitre-02.qmd) · [Sommaire du cours](index.qmd) · [Chapitre 4 →](chapitre-04.qmd)]{.navchap}

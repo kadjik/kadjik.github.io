@@ -1,0 +1,79 @@
+---
+title: "Abdel Kader Naino Jika"
+subtitle: "Plant genetics, agrobiodiversity and philosophy of science · Niamey, Niger"
+lang: en
+pagetitle: "Abdel Kader Naino Jika · Plant geneticist, Niamey"
+include-in-header:
+  - ../_schema.html
+  - text: '<meta name="description" content="Abdel Kader Naino Jika, plant geneticist at Université Abdou Moumouni, Niamey, Niger: Sahelian agrobiodiversity, neglected and underutilised species, participatory breeding, statistics for difficult data, philosophy of science.">'
+---
+
+::: {.hero}
+::: {.hero-photo}
+![](../images/photo.jpg){fig-alt="Abdel Kader Naino Jika"}
+
+[[Email](mailto:kaderjika@gmail.com) · [ORCID](https://orcid.org/0000-0003-4579-9330) · [ResearchGate](https://www.researchgate.net/profile/Abdel-Kader-Naino-Jika) · [GitHub](https://github.com/kadjik) · [CV](../parcours.qmd)]{.hero-links}
+:::
+::: {.hero-text}
+I am an Assistant Professor (Maître-Assistant CAMES) in genetics and plant breeding at the Faculty of Agronomy of [Université Abdou Moumouni](https://uam.edu.ne), Niamey, Niger, and Deputy Coordinator of the Regional Centre for Specialised Agricultural Education (CRESA). I coordinate the Niger component of a McKnight Foundation project on agrobiodiversity and climate adaptation, and I am the technical and scientific coordinator of our university's component of a project of the International Treaty on Plant Genetic Resources (FAO), working directly with the Alliance of Bioversity International and CIAT. I also serve as Advisor, Education and Diversity, West Africa, for The Raffaella Foundation.
+
+With our students, farmer organisations and partners, we seek to understand how Sahelian agrobiodiversity is generated, maintained and lost, and to develop with farmers methods for conserving, breeding and using genetic resources that suit rainfed, low-input farming systems. We showed that the genetic structure of pearl millet in the Lake Chad Basin follows the boundaries between ethno-linguistic groups ([*Heredity*, 2017](https://doi.org/10.1038/hdy.2016.128)). We now work on neglected and underutilised species (Bambara groundnut, amaranth, fonio, sesame, soybean, roselle, okra, etc.), on agroecology and participatory breeding, and on the genomics of *Acacia senegal* ([2026](https://doi.org/10.1007/s10722-026-02989-0)).
+
+Field data from these crops rarely meet the assumptions of standard methods: non-normal errors, unequal groups, heterogeneous variances, small samples. We look for the methods that stay right under these conditions and, when none does, we propose new ones ([*PLoS ONE*, 2025](https://doi.org/10.1371/journal.pone.0329254)).
+
+I also hold a PhD in philosophy of science. It helps me check what our methods actually allow us to conclude, and define before measuring: what is a farmer variety, a population, a group? [What philosophy brings to this work →](../philosophie.qmd)
+:::
+:::
+
+[This page is in English. The other pages of the site (research, projects, publications, courses) are currently in French; their titles in the menu are French too.]{.regle}
+
+::: {.cols}
+::: {}
+### Education
+- PhD in Philosophy, 2025
+  [Université Paris 1 Panthéon-Sorbonne (IHPST)]{.q}
+- PhD in Biology, 2016
+  [Université Paris-Saclay and Université Abdou Moumouni]{.q}
+- MSc Molecular and Cellular Biology, Genetics, 2012
+  [Université Pierre et Marie Curie]{.q}
+- MSc Philosophy of Science and Knowledge, 2016
+  [Université Paris 1 Panthéon-Sorbonne]{.q}
+:::
+::: {}
+### Experience
+- Assistant Professor (CAMES), since 2022
+  [Université Abdou Moumouni, Niamey]{.q}
+- Honorary Researcher, then consultant, 2019–2023
+  [Alliance of Bioversity International and CIAT (CGIAR)]{.q}
+- Postdoctoral researcher, 2016–2019
+  [INRAE (GQE–Le Moulon) and CNRS (EGCE)]{.q}
+:::
+:::
+
+## Work with us
+
+We welcome scientific collaborations, joint projects and visiting students, especially on:
+
+- **evaluating farmer varieties in Niger**: on-station and on-farm trials, participatory breeding, mother-and-baby trials, with farmer organisations and CRESA;
+- **participatory, gender-disaggregated agrobiodiversity assessment** with the DATAR tool: survey design, team training, analysis and feedback;
+- **analysing difficult data**: choosing and checking methods, phenotypic classification, open R scripts;
+- **characterising genetic resources** of neglected and underutilised species, from agro-morphological description to population genetics;
+- **training** in biostatistics, genetics and agrobiodiversity assessment, in French or English.
+
+[Email me](mailto:kaderjika@gmail.com) · [our projects (in French)](../projets.qmd) · [our tools (in French)](../ressources.qmd)
+
+## News
+
+::: {.actu}
+- [Nov 2026]{.date} Two papers on the genomics of *Acacia senegal* in Niger, with the Faculty of Science and Technology of Université Abdou Moumouni and IRD: [*Genetic Resources and Crop Evolution*](https://doi.org/10.1007/s10722-026-02989-0) and [*Tree Genetics & Genomes*](https://doi.org/10.1007/s11295-026-01765-6).
+- [Oct 2026]{.date} Our university's component of the BSF project renewed until September 2027; [paper in *F1000Research*](https://f1000research.com/articles/15-1719), awaiting open peer review, on the dispersion of clustering algorithm performance.
+- [2026]{.date} Collection and participatory evaluation of farmer varieties of okra and roselle in Niger, with SWISSAID and FiBL (CROPS4HD project).
+- [Sep 2026]{.date} Workshop "From field data to programme decisions" (DATAR + R) and amaranth talk at Tropentag, University of Göttingen.
+- [Aug 2026]{.date} Lecture on the challenges of agriculture at the 2iE Institute, Mastercard Foundation Scholars Program.
+- [Dec 2025]{.date} [*PLoS ONE* paper](https://doi.org/10.1371/journal.pone.0329254) on the limits of phenotypic clustering algorithms, with an [open diagnostic tool](https://doi.org/10.5281/zenodo.18007115).
+- [Nov 2025]{.date} PhD in Philosophy defended at Université Paris 1 Panthéon-Sorbonne.
+- [Oct 2025]{.date} Three single-author papers in the AGROSYM 2025 proceedings (Bosnia and Herzegovina), on moringa, Bambara groundnut and Sahelian trees.
+- [Mar 2025]{.date} International DATAR workshop in Niamey: co-organisation and two talks.
+:::
+
+[Last updated: 20 December 2026]{.maj}

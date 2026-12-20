@@ -1,0 +1,35 @@
+---
+title: "Partie 3. La caractérisation des ressources génétiques"
+subtitle: "Agrobiodiversité : caractérisation et conservation des ressources génétiques · Master 2 Phytotechnie"
+description: "Agrobiodiversité : caractérisation et conservation des ressources génétiques, partie 3 : La caractérisation des ressources génétiques. Cours de la Faculté d'Agronomie, Université Abdou Moumouni de Niamey."
+---
+
+[← Agrobiodiversité : caractérisation et conservation des ressources génétiques](index.qmd){.retour}
+
+## Au programme
+
+- Identification, collecte, données de passeport, caractérisation morphologique et moléculaire
+- L'inventaire de la diversité à la ferme : enquêtes, groupes de discussion séparés par genre, noms locaux
+- Étude de cas : 281 accessions de mil d'Afrique de l'Ouest et du Centre
+- Étude de cas : mil sauvage et mil cultivé au Niger, 25 microsatellites
+- Étude de cas : diversité et différenciation du fonio en Afrique de l'Ouest
+- Étude de cas : *Acacia senegal*, des sous-espèces à la structure génétique des populations du Niger
+- Lire les résultats : richesse allélique, diversité génique, Fst, structure
+
+## Vidéo
+
+::: {.video}
+```{=html}
+<video controls preload="none" poster="../../videos/gommiers-niger.jpg" width="100%" style="max-width:22rem">
+<source src="../../videos/gommiers-niger.mp4" type="video/mp4">
+</video>
+```
+
+[Même espèce, ADN différent : la génétique des gommiers du Niger · 2 min 36]{.legende}
+:::
+
+::: {.a-venir}
+Les supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.
+:::
+
+[[← Partie 2](partie-02.qmd) · [Sommaire du cours](index.qmd) · [Partie 4 →](partie-04.qmd)]{.navchap}

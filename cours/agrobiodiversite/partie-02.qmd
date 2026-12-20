@@ -1,0 +1,21 @@
+---
+title: "Partie 2. Les échelles d'étude de la diversité"
+subtitle: "Agrobiodiversité : caractérisation et conservation des ressources génétiques · Master 2 Phytotechnie"
+description: "Agrobiodiversité : caractérisation et conservation des ressources génétiques, partie 2 : Les échelles d'étude de la diversité. Cours de la Faculté d'Agronomie, Université Abdou Moumouni de Niamey."
+include-in-header:
+  text: '<meta name="robots" content="noindex, follow">'
+---
+
+[← Agrobiodiversité : caractérisation et conservation des ressources génétiques](index.qmd){.retour}
+
+## Au programme
+
+- Du gène à l'aire biogéographique
+- Ce qui façonne la diversité d'une culture : reproduction, dérive, flux de gènes, sélection
+- La diversité gérée par les paysans : village, réseaux d'échange de semences, savoirs des femmes et des hommes
+
+::: {.a-venir}
+Les supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.
+:::
+
+[[← Partie 1](partie-01.qmd) · [Sommaire du cours](index.qmd) · [Partie 3 →](partie-03.qmd)]{.navchap}

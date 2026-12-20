@@ -1,0 +1,25 @@
+---
+title: "Partie 2. Classer les végétaux"
+subtitle: "Biologie végétale : les bases · Licence professionnelle Génie rural, 1re année"
+description: "Biologie végétale : les bases, partie 2 : Classer les végétaux. Cours de la Faculté d'Agronomie, Université Abdou Moumouni de Niamey."
+include-in-header:
+  text: '<meta name="robots" content="noindex, follow">'
+---
+
+[← Biologie végétale : les bases](index.qmd){.retour}
+
+## Au programme
+
+- Nommer une plante : la nomenclature binomiale
+- Les rangs de la classification
+- Thallophytes et Cormophytes, Cryptogames et Phanérogames
+- Algues ; cyanobactéries et champignons, qui ne sont pas des végétaux
+- Gymnospermes et Angiospermes
+- Monocotylédones et Dicotylédones
+- Les familles d'Angiospermes à connaître au Sahel
+
+::: {.a-venir}
+Les supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.
+:::
+
+[[← Partie 1](partie-01.qmd) · [Sommaire du cours](index.qmd) · [Partie 3 →](partie-03.qmd)]{.navchap}

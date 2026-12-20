@@ -1,0 +1,397 @@
+# Liste des publications du site.
+# Règle : groupe "principal" = Naino Jika parmi les trois premiers auteurs.
+# Champs : groupe (principal | collectif | presse | prepub), vedette (rang ou vide),
+# annee, auteurs, titre, revue, ref (volume, pages), doi, lien (si pas de DOI), axe.
+
+# ---------- Articles : premier, deuxième ou troisième auteur ----------
+- groupe: principal
+  vedette: 3
+  annee: 2026
+  auteurs: "Naino Jika A.K., Assoumane A., Vigouroux Y."
+  titre: "Disentangling geographic, climatic and edaphic signatures of genetic differentiation in Nigerien Acacia senegal populations"
+  revue: "Genetic Resources and Crop Evolution"
+  ref: "74(1)"
+  doi: "10.1007/s10722-026-02989-0"
+  preprint: "https://www.researchsquare.com/article/rs-11376310/latest.pdf"
+  resume: "Chez Acacia senegal au Niger, la différenciation génétique suit la distance géographique ; l'effet propre du climat disparaît une fois la géographie prise en compte."
+  axe: ligneux
+- groupe: principal
+  vedette: 4
+  annee: 2026
+  auteurs: "Assoumane A., Ali Abdoulaye A., Naino Jika A.K., Tidjani M., Moussa D., Berthouly-Salazar C., Vigouroux Y."
+  titre: "Population genomics of Acacia senegal (L.) Willd: adaptive variation in its natural range in Niger"
+  revue: "Tree Genetics & Genomes"
+  ref: "22(6)"
+  doi: "10.1007/s11295-026-01765-6"
+  preprint: "https://www.researchsquare.com/article/rs-8339114/latest.pdf"
+  resume: "Génotypage par séquençage de 81 arbres : divergence entre l'ouest et l'est du Niger et SNP candidats associés aux précipitations et à la température."
+  axe: ligneux
+- groupe: principal
+  vedette: 8
+  annee: 2026
+  auteurs: "Naino Jika A.K., Alhousseini Moussa L., Banoufe A."
+  titre: "Black seeds, hidden diversity: Phenotypic structure in an urban landrace of amaranth (Amaranthus spp.) in Niger"
+  revue: "Journal of Agriculture and Rural Development in the Tropics and Subtropics"
+  ref: "127, 27–33"
+  doi: "10.17170/kobra-2026011411801"
+  pdf: "https://jarts.info/index.php/jarts/article/download/kobra-2026011411801/1175"
+  resume: "Une amarante urbaine à graines noires de Niamey cache une forte variabilité au sein d'une seule population."
+  axe: nus
+- groupe: principal
+  vedette: 10
+  annee: 2026
+  auteurs: "Zangui H., Takvorian N., Naino Jika A.K., Amoukou A.I."
+  titre: "Analysis of genetic parameters, correlation and path coefficients in sesame (Sesamum indicum L.)"
+  revue: "Electronic Journal of Plant Breeding"
+  ref: "17(1), 38–44"
+  doi: "10.37992/2026.1701.010"
+  pdf: "https://ejplantbreeding.org/index.php/ejpb/article/download/236/1762"
+  resume: "140 génotypes de sésame du Niger : héritabilité élevée du rendement et critères de sélection pour les programmes locaux."
+  axe: nus
+- groupe: principal
+  annee: 2026
+  auteurs: "Naino Jika A.K., Hasane Djibo B., Ali Soumaila F., Djibo Ide A., Tankari Dan Badjo A."
+  titre: "Trait decoupling and phenotypic diversity in farmer-managed bambara groundnut ecotypes from Niger"
+  revue: "International Journal of Current Research"
+  ref: "18(6), 37637–37645"
+  doi: "10.24941/ijcr.50658.06.2026"
+  axe: nus
+- groupe: principal
+  vedette: 2
+  annee: 2025
+  auteurs: "Naino Jika A.K."
+  titre: "Empirically calibrated simulations reveal the limits of phenotypic clustering algorithms for biodiversity assessment in data-scarce crops"
+  revue: "PLoS ONE"
+  ref: "20(12), e0329254"
+  doi: "10.1371/journal.pone.0329254"
+  pdf: "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0329254&type=printable"
+  code: "https://doi.org/10.5281/zenodo.18007115"
+  resume: "Sur des données phénotypiques réalistes, onze algorithmes de classification échouent (ARI < 0,07) sans que les indices de validation usuels le signalent. Outil de diagnostic libre sous R."
+  axe: methodes
+- groupe: principal
+  vedette: 9
+  annee: 2025
+  auteurs: "Naino Jika A.K., Halidou Hassane T., Amadou Mounkaila H."
+  titre: "Dose-dependent biostimulation by Moringa oleifera leaf extract enhances germination and early vigor in bambara groundnut (Vigna subterranea): a low-cost solution for semi-arid agroecosystems"
+  revue: "Vegetos"
+  ref: ""
+  doi: "10.1007/s42535-025-01471-z"
+  resume: "L'extrait de feuilles de moringa améliore la germination et la vigueur précoce du voandzou, selon la dose : une solution peu coûteuse."
+  axe: nus
+- groupe: principal
+  vedette: 6
+  annee: 2024
+  auteurs: "Takvorian N., Zangui H., Naino Jika A.K., Alouane A., Siljak-Yakovlev S."
+  titre: "Genome size variation in Sesamum indicum L. germplasm from Niger"
+  revue: "Genes"
+  ref: "15(6), 711"
+  doi: "10.3390/genes15060711"
+  pdf: "https://www.mdpi.com/2073-4425/15/6/711/pdf?version=1716978563"
+  resume: "Première estimation de la taille du génome sur 75 accessions nigériennes de sésame : valeurs 2C de 0,77 à 1 pg."
+  axe: nus
+- groupe: principal
+  annee: 2024
+  auteurs: "Bori H., Naino Jika A.K., Maazou R., Amadou Mounkaïla H., Hachimou Sabo M.R., Dan Guimbo I., Adam T."
+  titre: "Caractérisation agronomique de six (6) morphotypes de voandzou (Vigna subterranea L. Verdc) cultivés au Niger"
+  revue: "European Scientific Journal"
+  ref: "20(24), 140"
+  doi: "10.19044/esj.2024.v20n24p140"
+  pdf: "https://eujournal.org/index.php/esj/article/download/18524/18315"
+  axe: nus
+- groupe: principal
+  annee: 2024
+  auteurs: "Naino Jika A.K., Haoua B., Rabiou H.S.M., Hamissou A.M., Iro D.G., Amoukou I."
+  titre: "Analyse de la variabilité génétique et du potentiel fourrager de huit morphotypes de voandzou (Vigna subterranea)"
+  revue: "International Journal of Innovation and Scientific Research"
+  ref: "38–45"
+  doi: ""
+  lien: "https://ijisr.issr-journals.org/abstract.php?article=IJISR-24-167-14"
+  axe: nus
+- groupe: principal
+  annee: 2023
+  auteurs: "Naino Jika A.K., Kiebre Z., Ba M., Banazaro P., Grazioli F., El Bilali H."
+  titre: "Custodian farmers of Bambara groundnut and sorrel seeds in Mossi area of Burkina Faso: profile, diversity and conservation methods"
+  revue: "AGROFOR International Journal"
+  ref: "8(2), 77–85"
+  doi: ""
+  lien: "https://agrofor.ues.rs.ba/data/20231221-08_Naino_Jika_et_al.pdf"
+  axe: semences
+- groupe: principal
+  vedette: 7
+  annee: 2022
+  auteurs: "Nankya R., Naino Jika A.K., De Santis P., Lwandasa H., Jarvis D.I., Mulumba J.W."
+  titre: "Community seedbanks in Uganda: fostering access to genetic diversity and its conservation"
+  revue: "Resources"
+  ref: "11(6), 58"
+  doi: "10.3390/resources11060058"
+  pdf: "https://www.mdpi.com/2079-9276/11/6/58/pdf?version=1655694303"
+  resume: "Trois banques de semences communautaires en Ouganda : quelle diversité circule, vers qui, et quelles semences reviennent."
+  axe: semences
+- groupe: principal
+  annee: 2022
+  auteurs: "El Bilali H., Cardone G., Naino Jika A.K., De Falcis E., Rokka S., Diawara A.B., Nouhou K., Ghione A."
+  titre: "Agro-biodiversity in national pathways for food system transformation: case of West Africa"
+  revue: "AGROFOR International Journal"
+  ref: "7(3), 5–16"
+  doi: ""
+  lien: "https://alliancebioversityciat.org/publications-data/agro-biodiversity-national-pathways-food-system-transformation-case-west-africa"
+  axe: semences
+- groupe: principal
+  vedette: 5
+  annee: 2020
+  auteurs: "Naino Jika A.K., Le Ru B., Capdevielle-Dulac C., Chardonnet F., Silvain J.-F., Kaiser L., Dupas S."
+  titre: "Population genetics of the Mediterranean corn borer (Sesamia nonagrioides) differs between wild and cultivated plants"
+  revue: "PLoS ONE"
+  ref: "15(3), e0230434"
+  doi: "10.1371/journal.pone.0230434"
+  pdf: "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0230434&type=printable"
+  resume: "La structure génétique de la sésamie dépend d'abord de la géographie, puis de la plante hôte ; l'insecte peut abonder sur les plantes sauvages."
+  axe: societes
+- groupe: principal
+  vedette: 1
+  annee: 2017
+  auteurs: "Naino Jika A.K., Dussert Y., Raimond C., Garine E., Luxereau A., Takvorian N., Djermakoye R.S., Adam T., Robert T."
+  titre: "Unexpected pattern of pearl millet genetic diversity among ethno-linguistic groups in the Lake Chad Basin"
+  revue: "Heredity"
+  ref: "118(5), 491–502"
+  doi: "10.1038/hdy.2016.128"
+  pdf: "https://www.nature.com/articles/hdy2016128.pdf"
+  resume: "La taxonomie paysanne ne prédit pas la différenciation génétique du mil : la diversité suit d'abord les frontières entre groupes ethnolinguistiques."
+  axe: societes
+
+# ---------- Sous presse ----------
+- groupe: presse
+  annee: 2026
+  auteurs: "Naino Jika A.K., Yacoubou Siddo A.H., Ibrahim I., Moussa Boukari H., Djibo Ide A., Ali Soumaila F., Tankari Dan-Badjo A."
+  titre: "Evaluating the utility and consistency of ordinal field descriptors for fonio phenotyping in multi-environment trials"
+  revue: "African Crop Science Journal"
+  ref: "sous presse"
+  doi: "10.4314/acsj.v35i1.14"
+  axe: nus
+- groupe: presse
+  annee: 2026
+  auteurs: "Naino Jika A.K., Hassane Djibo B., Ali Soumaila F., Djibo Ide A., Tankari Dan Badjo A."
+  titre: "Participatory visual selection of a geocarpic crop: concordance between farmer preferences and grain yield in Niger's Bambara groundnut"
+  revue: "Journal of Biodiversity and Environmental Sciences"
+  ref: "sous presse"
+  doi: ""
+  axe: nus
+
+# ---------- Prépublications et articles en évaluation ----------
+- groupe: prepub
+  annee: 2026
+  auteurs: "Naino Jika A.K."
+  titre: "Beyond mean ARI: replicate-level dispersion and failure patterns in phenotypic clustering of weakly differentiated plant genetic resources"
+  revue: "F1000Research (en cours d'évaluation)"
+  ref: "15, 1719"
+  doi: "10.12688/f1000research.186239.1"
+  axe: methodes
+- groupe: prepub
+  annee: 2026
+  auteurs: "Naino Jika A.K."
+  titre: "When to cluster phenotypic data? A simulation-based framework to guide decisions in agrobiodiversity research"
+  revue: "Research Square"
+  ref: ""
+  doi: "10.21203/rs.3.rs-8551451/v1"
+  axe: methodes
+- groupe: prepub
+  annee: 2026
+  auteurs: "Naino Jika A.K."
+  titre: "Diagnosing phenotypic signal before clustering: a simulation-based decision framework for agrobiodiversity studies"
+  revue: "Research Square"
+  ref: ""
+  doi: "10.21203/rs.3.rs-8574343/v1"
+  axe: methodes
+- groupe: prepub
+  annee: 2026
+  auteurs: "Naino Jika A.K., Assoumane A., Vigouroux Y."
+  titre: "Geographic distance rather than climate shapes genetic differentiation in Acacia senegal in Niger"
+  revue: "Research Square"
+  ref: ""
+  doi: "10.21203/rs.3.rs-11376310/v1"
+  axe: ligneux
+- groupe: prepub
+  annee: 2021
+  auteurs: "Thomas M., Miramon A., Naino Jika A.K., Rouger B., Goldringer I."
+  titre: "CropMetaPop: a population genetics program to simulate the evolution of crop metapopulations"
+  revue: "bioRxiv"
+  ref: ""
+  doi: "10.1101/2021.01.22.427853"
+  axe: semences
+
+# ---------- Contributions à des travaux collectifs (au-delà du 3e rang) ----------
+- groupe: collectif
+  annee: 2024
+  auteurs: "El Bilali H., Dan Guimbo I., Nanema R.K. et al., dont Naino Jika A.K."
+  titre: "Research on Moringa (Moringa oleifera Lam.) in Africa"
+  revue: "Plants"
+  ref: "13(12), 1613"
+  doi: "10.3390/plants13121613"
+- groupe: collectif
+  annee: 2024
+  auteurs: "Oumarou Haladou I., De Falcis E., Tietiambou F.R.S. et al., dont Naino Jika A.K."
+  titre: "Caractérisation des chaînes de valeur et des marchés des cultures négligées et sous-utilisées à l'Ouest du Niger"
+  revue: "International Journal of Biological and Chemical Sciences"
+  ref: "18(2), 614–632"
+  doi: "10.4314/ijbcs.v18i2.23"
+  pdf: "https://www.ajol.info/index.php/ijbcs/article/download/274453/259102"
+- groupe: collectif
+  annee: 2022
+  auteurs: "Rouger B., Goldringer I., Barbillon P., Miramon A., Naino Jika A.K., Thomas M."
+  titre: "Sensitivity analysis of a crop metapopulation model"
+  revue: "Ecological Modelling"
+  ref: "475, 110174"
+  doi: "10.1016/j.ecolmodel.2022.110174"
+  pdf: "https://www.sciencedirect.com/science/article/pii/S0304380022002757/pdf"
+- groupe: collectif
+  annee: 2022
+  auteurs: "Jones S.K. et al., dont Naino Jika A.K."
+  titre: "Research strategies to catalyze agroecological transitions in low- and middle-income countries"
+  revue: "Sustainability Science"
+  ref: "17, 2557–2577"
+  doi: "10.1007/s11625-022-01163-6"
+  pdf: "https://link.springer.com/content/pdf/10.1007/s11625-022-01163-6.pdf"
+- groupe: collectif
+  annee: 2021
+  auteurs: "Hamissou A.M., Adamou Ibrahim A., Hamissou Z., Seyni B., Naino Jika A.K."
+  titre: "Effets de dix variétés de sésame (Sesamum indicum L.) en association avec le niébé dans la lutte contre Striga gesnerioides au Niger"
+  revue: "European Scientific Journal"
+  ref: "17(37), 15"
+  doi: "10.19044/esj.2021.v17n37p15"
+  pdf: "https://eujournal.org/index.php/esj/article/download/14831/14790"
+- groupe: collectif
+  annee: 2020
+  auteurs: "Chable V., Nuijten E. et al., dont Naino Jika A.K."
+  titre: "Embedding cultivated diversity in society for agro-ecological transition"
+  revue: "Sustainability"
+  ref: "12(3), 784"
+  doi: "10.3390/su12030784"
+  pdf: "https://www.mdpi.com/2071-1050/12/3/784/pdf?version=1580787237"
+- groupe: collectif
+  annee: 2014
+  auteurs: "Robert T., Luxereau A., Joly H. et al., dont Naino Jika A.K."
+  titre: "Frontières des hommes et échanges des plantes cultivées"
+  revue: "Les Cahiers d'Outre-Mer"
+  ref: "67(265), 19–42"
+  doi: "10.4000/com.7049"
+  pdf: "https://journals.openedition.org/com/pdf/7049"
+- groupe: collectif
+  annee: 2012
+  auteurs: "Lakis G. et al., dont Naino Jika A.K."
+  titre: "Evolutionary dynamics of cycle length in pearl millet: the role of farmer's practices and gene flow"
+  revue: "Genetica"
+  ref: ""
+  doi: "10.1007/s10709-012-9633-1"
+- groupe: collectif
+  annee: 2024
+  auteurs: "El Bilali H. et al., dont Naino Jika A.K."
+  titre: "Transition framework for neglected and underutilized crop species"
+  revue: "AGROFOR International Journal"
+  ref: "9(1), 16–26"
+  doi: ""
+  lien: "https://alliancebioversityciat.org/publications-data/transition-framework-neglected-and-underutilized-crop-species"
+
+# ---------- Textes complets dans des actes de colloque ----------
+- groupe: actes
+  annee: 2025
+  auteurs: "Naino Jika A.K."
+  titre: "Moringa oleifera overdose: allelopathic effects of high-concentration extract on Bambara groundnut"
+  revue: "Book of Proceedings, XVI International Scientific Agriculture Symposium AGROSYM 2025, Jahorina"
+  ref: "pp. 374–379"
+  doi: ""
+  lien: "https://agrosym.ues.rs.ba/article/showpdf/BOOK_OF_PROCEEDINGS_2025_FINAL.pdf"
+- groupe: actes
+  annee: 2025
+  auteurs: "Naino Jika A.K."
+  titre: "Multivariate visualization unlocks optimal seed priming strategies for Sahelian farmers: a Moringa–Bambara groundnut case study"
+  revue: "Book of Proceedings, XVI International Scientific Agriculture Symposium AGROSYM 2025, Jahorina"
+  ref: "pp. 450–455"
+  doi: ""
+  lien: "https://agrosym.ues.rs.ba/article/showpdf/BOOK_OF_PROCEEDINGS_2025_FINAL.pdf"
+- groupe: actes
+  annee: 2025
+  auteurs: "Naino Jika A.K."
+  titre: "Morphological divergence among six Sahelian tree species: implications for functional agroforestry design"
+  revue: "Book of Proceedings, XVI International Scientific Agriculture Symposium AGROSYM 2025, Jahorina"
+  ref: "p. 1072 et suivantes"
+  doi: ""
+  lien: "https://agrosym.ues.rs.ba/article/showpdf/BOOK_OF_PROCEEDINGS_2025_FINAL.pdf"
+
+# ---------- Communications (résumés, posters, diaporamas) ----------
+- groupe: communications
+  annee: 2026
+  auteurs: "Naino Jika A.K., Banoufe A., Alhousseini Moussa L."
+  titre: "Hidden diversity in a perceived uniform crop: linking farmer perception and phenotypic variation in amaranth"
+  revue: "Tropentag 2026, Göttingen, 16–18 septembre"
+  doi: ""
+  lien: "https://www.tropentag.de/abstract.php?code=u1f6fWs5"
+- groupe: communications
+  annee: 2025
+  auteurs: "Naino Jika A.K."
+  titre: "Streamlining germination testing in Bambara groundnut: a multivariate approach to metric selection"
+  revue: "AGROSYM 2025, Jahorina"
+  doi: ""
+  lien: "https://agrosym.ues.rs.ba/article/showpdf/Agrosym_programme_2025.pdf"
+- groupe: communications
+  annee: 2025
+  auteurs: "Naino Jika A.K."
+  titre: "Unlocking Bambara groundnut potential: 2.5% Moringa oleifera extract boosts germination and field readiness"
+  revue: "AGROSYM 2025, Jahorina"
+  doi: ""
+  lien: "https://agrosym.ues.rs.ba/article/showpdf/Agrosym_programme_2025.pdf"
+- groupe: communications
+  annee: 2025
+  auteurs: "Naino Jika A.K."
+  titre: "Farmer-conserved diversity in Niger's amaranth: phenotypic plasticity as a resource for agroecological breeding"
+  revue: "AGROSYM 2025, Jahorina"
+  doi: ""
+  lien: "https://agrosym.ues.rs.ba/article/showpdf/Agrosym_programme_2025.pdf"
+- groupe: communications
+  annee: 2025
+  auteurs: "Naino Jika A.K."
+  titre: "Low-input seed enhancement: a Moringa-based protocol for climate-smart legumes"
+  revue: "AGROSYM 2025, Jahorina"
+  doi: ""
+  lien: "https://agrosym.ues.rs.ba/article/showpdf/Agrosym_programme_2025.pdf"
+- groupe: communications
+  annee: 2025
+  auteurs: "Naino Jika A.K."
+  titre: "Adaptive morphotypes in farmer-maintained black amaranth from Niger: a buffer against climatic uncertainty"
+  revue: "AGROSYM 2025, Jahorina"
+  doi: ""
+  lien: "https://agrosym.ues.rs.ba/article/showpdf/Agrosym_programme_2025.pdf"
+- groupe: communications
+  annee: 2025
+  auteurs: "Naino Jika A.K."
+  titre: "Women-led agro-transformation in Niger: an inventory of traditional products presented at Sahel-Niger 2025"
+  revue: "AGROSYM 2025, Jahorina"
+  doi: ""
+  lien: "https://agrosym.ues.rs.ba/article/showpdf/Agrosym_programme_2025.pdf"
+- groupe: communications
+  annee: 2023
+  auteurs: "Kiébré Z. et al., dont Naino Jika A.K."
+  titre: "Agriculteurs gardiens des variétés traditionnelles des mils : profilage et connaissances endogènes au Burkina Faso"
+  revue: "Communication, Ouagadougou, décembre 2023"
+  doi: ""
+  lien: "https://www.researchgate.net/publication/378491117_Agriculteurs_gardiens_des_varietes_traditionnelles_des_mils_profilage_et_connaissances_endogenes_au_Burkina_Faso"
+- groupe: communications
+  annee: 2023
+  auteurs: "Naino Jika A.K., Grazioli F."
+  titre: "Custodian farmers of Bambara groundnut and sorrel seeds in Mossi area of Burkina Faso: profile, diversity and conservation methods"
+  revue: "AGROSYM 2023, Bosnie-Herzégovine, 5–8 octobre (diaporama, 12 diapositives ; voir l'article AGROFOR 2023)"
+  doi: ""
+  lien: "https://alliancebioversityciat.org/publications-data/custodian-farmers-bambara-groundnut-and-sorrel-seeds-mossi-area-burkina-faso"
+- groupe: communications
+  annee: 2022
+  auteurs: "Collectif SUSTLIVES, dont Naino Jika A.K."
+  titre: "Sustainability of neglected and underutilised species (NUS): towards an assessment matrix for crop species"
+  revue: "AGROSYM 2022 (résumé)"
+  doi: ""
+  lien: "https://alliancebioversityciat.org/publications-data/sustainability-neglected-and-underutilised-species-nus-towards-assessment-matrix"
+- groupe: communications
+  annee: 2022
+  auteurs: "Collectif SUSTLIVES, dont Naino Jika A.K."
+  titre: "Neglected and underutilised species (NUS): an analysis of strengths, weaknesses, opportunities and threats (SWOT)"
+  revue: "AGROSYM 2022 (résumé)"
+  doi: ""
+  lien: "https://alliancebioversityciat.org/publications-data/neglected-and-underutilised-species-nus-analysis-strengths-weaknesses"

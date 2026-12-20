@@ -1,0 +1,62 @@
+---
+title: "Biostatistique : les bases théoriques"
+subtitle: "Module 0 · Masters Phytotechnie, Protection des végétaux, CRESA et CERPP"
+description: "D'où vient chaque méthode, ce qu'elle suppose, et comment lire une analyse : vingt modules, des fondements aux modèles."
+---
+
+[← Tous les cours](../../enseignement.qmd){.retour}
+
+## Pourquoi ce cours
+
+Les projets, les bailleurs et les revues exigent des analyses correctes et des résultats vérifiables. Une conclusion fausse a un coût réel : une variété recommandée à tort, un intrant que les producteurs paient pour rien. Même sans faire soi-même les analyses, il faut savoir lire celles des autres et juger si elles tiennent.
+
+## Ce que vous saurez faire
+
+- Transformer une question agronomique en hypothèse testable, puis en dispositif d'essai ou d'enquête.
+- Choisir le modèle adapté au plan d'expérience et à la nature de la variable mesurée.
+- Lire une sortie de logiciel, un tableau ou un graphique statistique, et en repérer les failles.
+- Distinguer significativité, taille de l'effet, incertitude et pertinence agronomique.
+- Rédiger un résultat juste, et juger celui d'un article ou d'un rapport.
+
+## Public et prérequis
+
+Étudiants des masters Phytotechnie, Protection des végétaux, Protection de l'environnement et amélioration des systèmes agraires sahéliens (CRESA) et du Centre d'excellence régional sur les productions pastorales (CERPP). Le cours sert aussi aux encadrants de mémoires.
+
+**Avant le cours :** La statistique descriptive de licence et des mathématiques simples. Aucune connaissance de R n'est demandée : la pratique sous R fait l'objet d'un cours d'application qui reprend les mêmes modules.
+
+## Organisation
+
+Chaque module part d'un problème de terrain (un essai de mil, un comptage de pucerons, une enquête d'exploitations), donne l'intuition avant la formule, fait un petit calcul à la main, lit une sortie de logiciel et finit sur les idées fausses les plus fréquentes. Les plans d'expérience précèdent l'analyse de variance, parce qu'on ne choisit pas une analyse : on la déduit du dispositif.
+
+## Programme
+
+::: {.chapitres}
+
+#### Les fondements
+
+- [Module 1]{.num} [La démarche scientifique et la place de la statistique](module-01.qmd)
+- [Module 2]{.num} [Données, variables et qualité de la mesure](module-02.qmd)
+- [Module 3]{.num} [Décrire les données : indicateurs et graphiques](module-03.qmd)
+- [Module 4]{.num} [Probabilités : le langage de l'incertitude](module-04.qmd)
+- [Module 5]{.num} [Les lois de probabilité utiles à l'agronome](module-05.qmd)
+- [Module 6]{.num} [Échantillonnage et estimation](module-06.qmd)
+- [Module 7]{.num} [Les tests d'hypothèses](module-07.qmd)
+- [Module 8]{.num} [Comparer deux groupes ; proportions et tableaux](module-08.qmd)
+- [Module 9]{.num} [Les plans d'expérience](module-09.qmd)
+
+#### Les modèles et leurs usages
+
+- [Module 10]{.num} [L'analyse de variance et les comparaisons de moyennes](module-10.qmd)
+- [Module 11]{.num} [Essais factoriels, interaction, parcelles divisées](module-11.qmd)
+- [Module 12]{.num} [Corrélation et régression](module-12.qmd)
+- [Module 13]{.num} [Modèles linéaires généralisés : comptages et proportions](module-13.qmd)
+- [Module 14]{.num} [Modèles mixtes et mesures répétées](module-14.qmd)
+- [Module 15]{.num} [Génétique quantitative : variances et héritabilité](module-15.qmd)
+- [Module 16]{.num} [Analyses multivariées et classification](module-16.qmd)
+- [Module 17]{.num} [Interaction génotype × milieu](module-17.qmd)
+- [Module 18]{.num} [Données spatiales et temporelles](module-18.qmd)
+- [Module 19]{.num} [Enquêtes et données socio-économiques](module-19.qmd)
+- [Module 20]{.num} [Communiquer, intégrité scientifique et synthèse](module-20.qmd)
+:::
+
+[Diaporamas, fascicules et exercices seront mis en ligne chapitre par chapitre.]{.maj}

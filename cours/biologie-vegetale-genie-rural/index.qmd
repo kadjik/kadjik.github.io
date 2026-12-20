@@ -1,0 +1,39 @@
+---
+title: "Biologie végétale : les bases"
+subtitle: "Licence professionnelle Génie rural, 1re année"
+description: "La cellule, la classification et les tissus végétaux, pour comprendre l'eau dans la plante et choisir les espèces des aménagements."
+---
+
+[← Tous les cours](../../enseignement.qmd){.retour}
+
+## Pourquoi ce cours
+
+Les ouvrages du génie rural touchent tous aux plantes : un puits alimente un jardin, un magasin conserve des graines, une haie protège un champ contre le vent. Pourquoi un jardin arrosé avec une eau trop salée dépérit-il alors que le sol reste humide ? La réponse se trouve dans la cellule végétale.
+
+## Ce que vous saurez faire
+
+- Dessiner et annoter une cellule végétale et dire ce qui la distingue d'une cellule animale.
+- Expliquer la turgescence et la plasmolyse, et pourquoi une plante arrosée à l'eau salée fane dans un sol humide.
+- Écrire correctement le nom scientifique d'une plante et la placer dans la classification.
+- Reconnaître sur le terrain les familles de plantes cultivées au Sahel.
+- Nommer les tissus végétaux et distinguer le xylème, qui conduit l'eau, du phloème, qui conduit les sucres.
+
+## Public et prérequis
+
+Étudiants de première année de la Licence professionnelle Génie rural. Le cours est conçu pour un grand amphithéâtre.
+
+**Avant le cours :** Les sciences de la vie et de la Terre du lycée. Aucune connaissance de botanique n'est supposée.
+
+## Organisation
+
+Trois parties, chacune ouverte par une énigme du quotidien et close par un encadré « À retenir ». Deux expériences à refaire chez soi : le concombre et le sel, l'eau colorée qui monte dans la tige.
+
+## Programme
+
+::: {.chapitres}
+- [Partie 1]{.num} [La cellule végétale](partie-01.qmd)
+- [Partie 2]{.num} [Classer les végétaux](partie-02.qmd)
+- [Partie 3]{.num} [Les tissus végétaux](partie-03.qmd)
+:::
+
+[Diaporamas, fascicules et exercices seront mis en ligne chapitre par chapitre.]{.maj}

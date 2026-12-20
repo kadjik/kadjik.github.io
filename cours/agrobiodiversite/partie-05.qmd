@@ -1,0 +1,21 @@
+---
+title: "Partie 5. Les aspects juridiques : droits d'accès aux ressources génétiques"
+subtitle: "Agrobiodiversité : caractérisation et conservation des ressources génétiques · Master 2 Phytotechnie"
+description: "Agrobiodiversité : caractérisation et conservation des ressources génétiques, partie 5 : Les aspects juridiques : droits d'accès aux ressources génétiques. Cours de la Faculté d'Agronomie, Université Abdou Moumouni de Niamey."
+include-in-header:
+  text: '<meta name="robots" content="noindex, follow">'
+---
+
+[← Agrobiodiversité : caractérisation et conservation des ressources génétiques](index.qmd){.retour}
+
+## Au programme
+
+- Du patrimoine commun de l'humanité au brevet : ADPIC, directive 98/44/CE
+- La Convention sur la diversité biologique (Rio, 1992)
+- TIRPAA, Protocole de Nagoya, droits des agriculteurs, protection des variétés ; le débat sur les OGM
+
+::: {.a-venir}
+Les supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.
+:::
+
+[[← Partie 4](partie-04.qmd) · [Sommaire du cours](index.qmd) · [Partie 6 →](partie-06.qmd)]{.navchap}

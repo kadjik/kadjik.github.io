@@ -1,0 +1,57 @@
+---
+title: "Recherche"
+description: "Comment se forme, se maintient et se perd la diversité des plantes cultivées au Sahel."
+---
+
+Nos travaux partent d'une question simple : **comment la diversité des plantes cultivées se forme-t-elle, se maintient-elle et se perd-elle dans les systèmes agricoles sahéliens ?** Y répondre demande de croiser la génétique des populations, la génétique quantitative, l'écologie et les sciences sociales, et de le faire avec des données souvent rares, collectées sur le terrain avec peu de moyens.
+
+## 1. Gènes et sociétés
+
+Dans le bassin du lac Tchad, nous avons montré que la diversité génétique du mil n'est pas répartie au hasard : sa structure suit les frontières entre groupes ethnolinguistiques, un résultat cohérent avec une circulation des semences surtout à l'intérieur des réseaux sociaux. Ce résultat, publié dans *Heredity*, désigne les pratiques paysannes comme une force évolutive à prendre en compte au même titre que les autres.
+
+Ce travail s'est prolongé en France (INRAE, projet européen DIVERSIFOOD), par la modélisation de la gestion de la diversité dans les réseaux de semences paysannes avec le simulateur CropMetaPop, puis avec l'Alliance Bioversity–CIAT sur les banques de semences communautaires en Ouganda et les agriculteurs gardiens au Burkina Faso.
+
+**Articles clés :** [Heredity 2017](https://doi.org/10.1038/hdy.2016.128) · [Resources 2022](https://doi.org/10.3390/resources11060058) · [PLoS ONE 2020](https://doi.org/10.1371/journal.pone.0230434) · **Projets :** [LabEx BASC, DIVERSIFOOD, SUSTLIVES](projets.qmd) · **Outil :** [CropMetaPop](ressources.qmd)
+
+## 2. Statistique pour données difficiles
+
+Les données de terrain des cultures négligées respectent rarement les hypothèses des méthodes classiques. Les erreurs des modèles s'écartent souvent de la loi normale, et les variables suivent parfois des lois inhabituelles : distributions multimodales, très asymétriques, à excès de zéros ou bornées. Les groupes comparés ont des effectifs inégaux, leurs variances diffèrent (hétéroscédasticité) et les échantillons sont petits. Or beaucoup de méthodes d'usage courant, de l'ANOVA aux algorithmes de classification, reposent sur des hypothèses que ces données ne satisfont pas toujours. Les résultats publiés peuvent alors être faux sans que rien ne le signale : de nombreux algorithmes de classification, par exemple, produisent des groupes même en l'absence de structure réelle.
+
+Notre démarche est directe. Nous simulons des données calibrées sur des jeux réels pour mesurer, méthode par méthode, quand les conclusions restent justes et quand elles cessent de l'être. Nous retenons les méthodes les mieux adaptées (modèles mixtes, modèles généralisés, méthodes robustes, rééchantillonnage, permutations) et, quand aucune ne convient, nous en proposons, avec des règles de décision utilisables par les équipes qui travaillent dans les mêmes conditions que nous.
+
+**Articles clés :** [PLoS ONE 2025](https://doi.org/10.1371/journal.pone.0329254) · [F1000Research 2026](https://doi.org/10.12688/f1000research.186239.1) · scripts ouverts sur [Zenodo](https://doi.org/10.5281/zenodo.18007115)
+
+## 3. Cultures négligées du Sahel
+
+Voandzou, amarante, fonio, sésame, soja, oseille, gombo, moringa, etc. : ces espèces nourrissent les familles sahéliennes mais restent peu étudiées. Nous caractérisons la diversité conservée par les paysans, la stabilité de leurs caractères et leurs préférences, pour fournir des bases à la sélection participative et à des innovations peu coûteuses, comme l'amorçage des semences de voandzou à l'extrait de feuilles de moringa.
+
+Un nom local ne désigne pas forcément une population homogène. Chez une amarante noire cultivée à Niamey sous un même nom, nous avons mesuré 180 plants : les coefficients de variation atteignent 39,4 % pour la hauteur et 27,2 % pour le nombre de feuilles. C'est une étude exploratoire sur une saison : il faudra une caractérisation génétique et des essais répétés pour séparer la part de la diversité génétique de celle du milieu. Elle invite cependant à ne pas confondre l'unité de gestion des paysans avec une unité génétique homogène. Sur le fonio, nous testons la fiabilité des descripteurs de terrain dans des essais multi-environnements ; sur le sésame, nous avons mesuré la variation de la taille du génome dans les ressources génétiques du Niger et estimé les paramètres génétiques des caractères agronomiques.
+
+**Évaluation participative de l'agrobiodiversité.** Avec l'outil DATAR de l'Alliance Bioversity–CIAT, nous avons conduit dans le cadre du projet McKnight au Niger 83 groupes de discussion et 255 enquêtes auprès des ménages dans huit villages, en séparant les répertoires de variétés déclarés par les femmes et par les hommes. Ce diagnostic participatif et genré, conduit avec The Raffaella Foundation, figure au catalogue d'innovations techniques du programme CRFS tenu par IDEMS International. Il oriente les interventions ; il ne mesure pas encore leur effet sur la résilience des exploitations.
+
+**Travaux en cours :**
+
+- **Gombo et oseille** : collecte de variétés paysannes au Niger et évaluation participative en essais « mère » et « bébé », centrée sur les productrices, avec SWISSAID et le FiBL (projet CROPS4HD, 2026).
+- **Soja** : évaluation participative de la diversité avec l'outil DATAR, évaluation agromorphologique de semences collectées avec les producteurs au Niger, et valorisation des sous-produits du soja en alimentation animale.
+
+**Articles clés :** [JARTS 2026](https://doi.org/10.17170/kobra-2026011411801) · [Genes 2024](https://doi.org/10.3390/genes15060711) · [Vegetos 2025](https://doi.org/10.1007/s42535-025-01471-z) · [Electronic Journal of Plant Breeding 2026](https://doi.org/10.37992/2026.1701.010) · **Projets :** [BSF, CROPS4HD, McKnight](projets.qmd) · **Mémoires :** [voandzou, amarante, fonio](encadrement.qmd)
+
+## 4. Génomique des ligneux sahéliens
+
+Avec la Faculté des sciences et techniques de l'Université Abdou Moumouni et l'IRD, nous étudions la différenciation génétique d'*Acacia senegal*, arbre de la gomme arabique, à travers son aire de répartition au Niger : part de la distance géographique, du climat et des sols, et signatures d'adaptation locale.
+
+::: {.video}
+```{=html}
+<video controls preload="none" poster="videos/gommiers-niger.jpg" width="100%" style="max-width:20rem">
+<source src="videos/gommiers-niger.mp4" type="video/mp4">
+</video>
+```
+
+[Même espèce, ADN différent : nos résultats sur les gommiers du Niger en 2 min 36]{.legende}
+:::
+
+**Articles clés :** [Genetic Resources and Crop Evolution 2026](https://doi.org/10.1007/s10722-026-02989-0) · [Tree Genetics & Genomes 2026](https://doi.org/10.1007/s11295-026-01765-6)
+
+## Institutions et collaborations
+
+Ces travaux ont été menés avec l'Université Paris-Saclay, INRAE (UMR GQE–Le Moulon), le CNRS (EGCE), l'Alliance Bioversity International–CIAT, la Faculté des sciences et techniques de l'Université Abdou Moumouni et des chercheurs de l'IRD. Les projets, leurs financeurs (FAO, Fondation McKnight, Union européenne, DDC, ANR) et la nature de chaque collaboration sont détaillés sur la page [Projets](projets.qmd).

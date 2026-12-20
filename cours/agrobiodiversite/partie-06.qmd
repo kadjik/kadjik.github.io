@@ -1,0 +1,20 @@
+---
+title: "Partie 6. Les questions posées à la recherche"
+subtitle: "Agrobiodiversité : caractérisation et conservation des ressources génétiques · Master 2 Phytotechnie"
+description: "Agrobiodiversité : caractérisation et conservation des ressources génétiques, partie 6 : Les questions posées à la recherche. Cours de la Faculté d'Agronomie, Université Abdou Moumouni de Niamey."
+include-in-header:
+  text: '<meta name="robots" content="noindex, follow">'
+---
+
+[← Agrobiodiversité : caractérisation et conservation des ressources génétiques](index.qmd){.retour}
+
+## Au programme
+
+- Pratiques, changements globaux, biotechnologies et partage des richesses
+- Étude de cas finale : choisir une stratégie sous contrainte de budget
+
+::: {.a-venir}
+Les supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.
+:::
+
+[[← Partie 5](partie-05.qmd) · [Sommaire du cours](index.qmd)]{.navchap}

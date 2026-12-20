@@ -1,0 +1,15 @@
+---
+title: "Chapitre 0. Introduction : pourquoi un agronome étudie les plantes"
+subtitle: "Biologie végétale · Licence 2 Agronomie"
+description: "Biologie végétale, chapitre 0 : Introduction : pourquoi un agronome étudie les plantes. Cours de la Faculté d'Agronomie, Université Abdou Moumouni de Niamey."
+include-in-header:
+  text: '<meta name="robots" content="noindex, follow">'
+---
+
+[← Biologie végétale](index.qmd){.retour}
+
+::: {.a-venir}
+Les supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.
+:::
+
+[[Sommaire du cours](index.qmd) · [Chapitre 1 →](chapitre-01.qmd)]{.navchap}

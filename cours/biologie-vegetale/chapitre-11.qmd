@@ -1,0 +1,19 @@
+---
+title: "Chapitre 11. La reproduction sexuée des plantes à fleurs"
+subtitle: "Biologie végétale · Licence 2 Agronomie"
+description: "Biologie végétale, chapitre 11 : La reproduction sexuée des plantes à fleurs. Cours de la Faculté d'Agronomie, Université Abdou Moumouni de Niamey."
+include-in-header:
+  text: '<meta name="robots" content="noindex, follow">'
+---
+
+[← Biologie végétale](index.qmd){.retour}
+
+## Au programme
+
+- TP 5 : germination épigée et hypogée
+
+::: {.a-venir}
+Les supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.
+:::
+
+[[← Chapitre 10](chapitre-10.qmd) · [Sommaire du cours](index.qmd) · [Chapitre 12 →](chapitre-12.qmd)]{.navchap}

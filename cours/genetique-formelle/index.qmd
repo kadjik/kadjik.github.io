@@ -1,0 +1,54 @@
+---
+title: "Génétique formelle"
+subtitle: "Licence 1 Agronomie · ECUE 2BIO1104"
+description: "Les lois de la transmission des caractères, du croisement de Mendel à l'ADN, avec des exemples du Sahel."
+---
+
+[← Tous les cours](../../enseignement.qmd){.retour}
+
+## Pourquoi ce cours
+
+Un producteur de Dosso sème les graines d'une seule belle panicule de mil. À la récolte, les plantes ne se ressemblent pas. Pourquoi des plantes issues d'une même mère sont-elles différentes ? Toute amélioration des semences repose sur les règles de la transmission des caractères : prévoir combien de niébés résistants au *Striga* apparaîtront dans une descendance, ou choisir un taureau Azawak pour la production de lait de ses filles.
+
+## Ce que vous saurez faire
+
+- Écrire un croisement et prévoir les proportions attendues en F1, en F2 et en croisement-test.
+- Vérifier par un test du χ² si des effectifs observés sont compatibles avec un modèle génétique.
+- Reconnaître dominance incomplète, codominance, allèle létal et épistasie dans un rapport de F2.
+- Décrire l'ADN et l'ARN, la réplication, la transcription, la traduction, et lire le code génétique.
+- Expliquer la régulation des gènes chez les bactéries (opérons lactose et tryptophane).
+- Distinguer gènes indépendants et gènes liés, et construire une carte génétique à trois points.
+- Reconnaître un caractère lié au sexe, influencé ou limité par le sexe.
+
+## Public et prérequis
+
+Étudiants de première année de la Licence Agronomie (plus de sept cents par promotion), et toute personne qui veut reprendre les bases de la génétique avec des exemples du Sahel.
+
+**Avant le cours :** Les sciences de la vie et de la Terre du lycée (cellule, mitose, méiose) et le calcul des fractions et des pourcentages.
+
+## Organisation
+
+Sept séances de cours de 2 h, trois séances de travaux dirigés de 2 h (mil, sorgho, niébé, zébu Azawak, poule du Niger) et vingt heures de travail personnel. Un fascicule reprend tout le cours ; des vidéos réalisées pour ce cours l'accompagnent.
+
+## Programme
+
+::: {.chapitres}
+
+#### La transmission des caractères
+
+- [Chapitre 0]{.num} [Introduction : pourquoi un agronome a besoin de la génétique](chapitre-00.qmd)
+- [Chapitre 1]{.num} [Les lois de Mendel et le mode d'action des gènes](chapitre-01.qmd) [vidéo]{.tag}
+
+#### Du gène à la protéine
+
+- [Chapitre 2]{.num} [Le matériel héréditaire : acides nucléiques, réplication, synthèse des protéines et code génétique](chapitre-02.qmd)
+- [Chapitre 3]{.num} [Structure et fonctionnement du gène chez les procaryotes et les eucaryotes](chapitre-03.qmd)
+- [Chapitre 4]{.num} [Régulation de l'expression des gènes chez les bactéries : opérons lactose et tryptophane](chapitre-04.qmd)
+
+#### Recombinaison et sexualité
+
+- [Chapitre 5]{.num} [La recombinaison génétique chez les procaryotes et les eucaryotes ; gènes liés et cartes génétiques](chapitre-05.qmd)
+- [Chapitre 6]{.num} [Génétique et sexualité : déterminisme du sexe, hérédité liée au sexe](chapitre-06.qmd)
+:::
+
+[Diaporamas, fascicules et exercices seront mis en ligne chapitre par chapitre.]{.maj}

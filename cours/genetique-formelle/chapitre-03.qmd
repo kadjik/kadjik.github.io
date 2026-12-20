@@ -1,0 +1,15 @@
+---
+title: "Chapitre 3. Structure et fonctionnement du gène chez les procaryotes et les eucaryotes"
+subtitle: "Génétique formelle · Licence 1 Agronomie · ECUE 2BIO1104"
+description: "Génétique formelle, chapitre 3 : Structure et fonctionnement du gène chez les procaryotes et les eucaryotes. Cours de la Faculté d'Agronomie, Université Abdou Moumouni de Niamey."
+include-in-header:
+  text: '<meta name="robots" content="noindex, follow">'
+---
+
+[← Génétique formelle](index.qmd){.retour}
+
+::: {.a-venir}
+Les supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.
+:::
+
+[[← Chapitre 2](chapitre-02.qmd) · [Sommaire du cours](index.qmd) · [Chapitre 4 →](chapitre-04.qmd)]{.navchap}

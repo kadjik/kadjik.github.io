@@ -1,0 +1,19 @@
+---
+title: "Chapitre 10. La fleur et l'inflorescence"
+subtitle: "Biologie végétale · Licence 2 Agronomie"
+description: "Biologie végétale, chapitre 10 : La fleur et l'inflorescence. Cours de la Faculté d'Agronomie, Université Abdou Moumouni de Niamey."
+include-in-header:
+  text: '<meta name="robots" content="noindex, follow">'
+---
+
+[← Biologie végétale](index.qmd){.retour}
+
+## Au programme
+
+- TP 4 : dissection d'une fleur et formule florale
+
+::: {.a-venir}
+Les supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.
+:::
+
+[[← Chapitre 9](chapitre-09.qmd) · [Sommaire du cours](index.qmd) · [Chapitre 11 →](chapitre-11.qmd)]{.navchap}

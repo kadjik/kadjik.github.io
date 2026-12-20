@@ -1,0 +1,63 @@
+---
+title: "Biologie végétale"
+subtitle: "Licence 2 Agronomie"
+description: "De la cellule à la reproduction de la plante entière : les bases de botanique dont l'agronome a besoin."
+---
+
+[← Tous les cours](../../enseignement.qmd){.retour}
+
+## Pourquoi ce cours
+
+Presque tout ce que nous mangeons vient d'une plante. Choisir entre le semis et la bouture, comprendre pourquoi un mil se croise facilement avec le champ voisin, reconnaître une mauvaise herbe : ce sont des questions de biologie végétale. Le Niger compte environ 2 217 espèces végétales recensées ; ce cours donne les outils pour s'y retrouver.
+
+## Ce que vous saurez faire
+
+- Décrire la cellule végétale, la mitose, la méiose et l'alternance de générations.
+- Nommer une plante selon les règles de la nomenclature et la placer dans la classification à l'aide d'une clé.
+- Reconnaître algues, mousses, fougères, Gymnospermes et Angiospermes, et leur mode de reproduction.
+- Identifier sur une coupe les tissus et l'organisation de la racine, de la tige et de la feuille.
+- Décrire une fleur, écrire sa formule florale et reconnaître les principaux types d'inflorescences.
+- Expliquer la pollinisation, la double fécondation, la formation de la graine et du fruit, et la germination.
+- Choisir une technique de multiplication végétative en connaissant ses avantages et ses limites.
+
+## Public et prérequis
+
+Étudiants de deuxième année de la Licence Agronomie, et toute personne qui veut reprendre les bases de la botanique avec des exemples du Sahel.
+
+**Avant le cours :** Les sciences de la vie et de la Terre du lycée. Aucune connaissance de botanique n'est supposée.
+
+## Organisation
+
+Douze chapitres en cours magistral, avec le mil, le sorgho et le niébé comme fil conducteur ; cinq séances de travaux pratiques (microscope, coupes colorées, dissection de fleur, germination) et un exposé de groupe.
+
+## Programme
+
+::: {.chapitres}
+
+#### Les bases
+
+- [Chapitre 0]{.num} [Introduction : pourquoi un agronome étudie les plantes](chapitre-00.qmd)
+- [Chapitre 1]{.num} [La cellule végétale et le cycle de vie](chapitre-01.qmd)
+- [Chapitre 2]{.num} [La classification du monde végétal](chapitre-02.qmd)
+
+#### La diversité du monde végétal
+
+- [Chapitre 3]{.num} [Algues ; champignons et lichens, qui ne sont plus classés parmi les végétaux](chapitre-03.qmd)
+- [Chapitre 4]{.num} [Les Bryophytes : les premières plantes terrestres](chapitre-04.qmd)
+- [Chapitre 5]{.num} [Les Ptéridophytes : les premières plantes vasculaires](chapitre-05.qmd)
+- [Chapitre 6]{.num} [Les Gymnospermes : l'invention de la graine](chapitre-06.qmd)
+- [Chapitre 7]{.num} [Les Angiospermes : caractères généraux et classification](chapitre-07.qmd)
+
+#### L'organisation de la plante à fleurs
+
+- [Chapitre 8]{.num} [Les tissus végétaux](chapitre-08.qmd)
+- [Chapitre 9]{.num} [L'appareil végétatif : racine, tige, feuille](chapitre-09.qmd)
+- [Chapitre 10]{.num} [La fleur et l'inflorescence](chapitre-10.qmd)
+
+#### La reproduction
+
+- [Chapitre 11]{.num} [La reproduction sexuée des plantes à fleurs](chapitre-11.qmd)
+- [Chapitre 12]{.num} [La multiplication végétative](chapitre-12.qmd)
+:::
+
+[Diaporamas, fascicules et exercices seront mis en ligne chapitre par chapitre.]{.maj}

@@ -1,0 +1,15 @@
+---
+title: "Chapitre 2. La classification du monde végétal"
+subtitle: "Biologie végétale · Licence 2 Agronomie"
+description: "Biologie végétale, chapitre 2 : La classification du monde végétal. Cours de la Faculté d'Agronomie, Université Abdou Moumouni de Niamey."
+include-in-header:
+  text: '<meta name="robots" content="noindex, follow">'
+---
+
+[← Biologie végétale](index.qmd){.retour}
+
+::: {.a-venir}
+Les supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.
+:::
+
+[[← Chapitre 1](chapitre-01.qmd) · [Sommaire du cours](index.qmd) · [Chapitre 3 →](chapitre-03.qmd)]{.navchap}

@@ -1,0 +1,63 @@
+---
+title: "Enseignement"
+description: "Cinq cours à la Faculté d'Agronomie de l'Université Abdou Moumouni, de la Licence 1 au Master 2, et des formations internationales."
+---
+
+J'enseigne à la Faculté d'Agronomie de l'Université Abdou Moumouni, de la première année de licence au master. Chaque cours part d'une question de terrain sahélienne avant d'arriver à la théorie. La page de chaque cours donne son objectif, son public et son programme ; chaque chapitre a sa propre page, où les diaporamas, les fascicules et les vidéos sont mis en ligne au fil de l'année. L'encadrement des mémoires a sa [page dédiée](encadrement.qmd).
+
+::: {.cours}
+### [Génétique formelle](cours/genetique-formelle/index.qmd)
+[Licence 1 Agronomie · plus de sept cents étudiants]{.public}
+
+Les règles de la transmission des caractères, de Mendel à l'ADN, avec le mil, le niébé et le zébu Azawak comme exemples. Sept chapitres et trois séances de travaux dirigés.
+
+[Programme et chapitres →](cours/genetique-formelle/index.qmd) · [deux vidéos en ligne](cours/genetique-formelle/chapitre-01.qmd)
+:::
+
+::: {.cours}
+### [Biologie végétale](cours/biologie-vegetale/index.qmd)
+[Licence 2 Agronomie]{.public}
+
+De la cellule à la reproduction de la plante entière. Douze chapitres et cinq séances de travaux pratiques : microscope, coupes colorées, dissection de fleur, germination.
+
+[Programme et chapitres →](cours/biologie-vegetale/index.qmd)
+:::
+
+::: {.cours}
+### [Biologie végétale : les bases](cours/biologie-vegetale-genie-rural/index.qmd)
+[Licence professionnelle Génie rural, 1re année]{.public}
+
+La cellule, la classification et les tissus végétaux, pour comprendre l'eau dans la plante et choisir les espèces des aménagements. Deux expériences à refaire chez soi.
+
+[Programme et parties →](cours/biologie-vegetale-genie-rural/index.qmd)
+:::
+
+::: {.cours}
+### [Biostatistique : les bases théoriques](cours/biostatistique/index.qmd)
+[Masters Phytotechnie, Protection des végétaux, CRESA et CERPP]{.public}
+
+Vingt modules, des fondements aux modèles mixtes, à l'interaction génotype × milieu et aux données d'enquête. On n'y apprend pas d'abord à lancer une analyse, mais à la déduire du dispositif et à juger celle des autres. Un cours d'application sous R reprend les mêmes modules.
+
+[Programme et modules →](cours/biostatistique/index.qmd)
+:::
+
+::: {.cours}
+### [Agrobiodiversité : caractérisation et conservation des ressources génétiques](cours/agrobiodiversite/index.qmd)
+[Master 2 Phytotechnie]{.public}
+
+Définir, caractériser, conserver et partager les ressources génétiques, à partir d'études publiées en Afrique de l'Ouest. Enquête de terrain chez les jardiniers urbains de Niamey et étude de cas finale sous contrainte de budget.
+
+[Programme et parties →](cours/agrobiodiversite/index.qmd)
+:::
+
+## Formations internationales
+
+- **GROW, école d'été de la FAO sur l'agrobiodiversité** (Mountain Partnership) : intervenant en 2020, 2021, 2023, 2024, 2025 et 2026 sur la diversité et l'évolution des populations cultivées et les mesures de la diversité. [Le programme GROW](https://www.fao.org/mountain-partnership/our-work/capacity-development/grow/en) · [compte rendu 2024](https://www.fao.org/mountain-partnership/news/newsroom/news-detail/grow-programme-2024-concludes-with-focus-on-biodiversity-and-climate-resilience/en)
+- **Tropentag 2026, Université de Göttingen**, 15 septembre 2026 : organisation de l'atelier « From field data to programme decisions: participatory agrobiodiversity assessment for scalable interventions in Sahelian farming systems (DATAR + R, Niger case) », avec Agnes Bernis Fonteneau (The Raffaella Foundation). [Programme des ateliers](https://www.tropentag.de/conference/workshops.php)
+- **Atelier international DATAR, Niamey**, 3–7 mars 2025 : participation à l'organisation et deux interventions, « Importance de l'agrobiodiversité » et « Les approches participatives mises en œuvre lors des enquêtes ».
+- **Outil DATAR** (Alliance Bioversity–CIAT) : formations et appui au Niger, au Burkina Faso, au Burundi (2021) et en Ouganda.
+- **Institut 2iE**, programme de bourses de la Fondation Mastercard, bootcamp RACINE II « Entreprendre face à nos défis » (août 2026) : conférence « Enjeux, défis et opportunités liés au secteur de l'agriculture » et World Café, devant des élèves ingénieurs et de jeunes entrepreneurs.
+
+## Encadrement
+
+Quinze mémoires et stages de master encadrés ou coencadrés depuis 2013, sur le mil, le voandzou, l'amarante, le fonio, le sorgho et les agriculteurs gardiens de semences, et quatre en cours. [Liste des mémoires →](encadrement.qmd)

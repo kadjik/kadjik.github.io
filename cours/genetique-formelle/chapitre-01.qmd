@@ -1,0 +1,41 @@
+---
+title: "Chapitre 1. Les lois de Mendel et le mode d'action des gènes"
+subtitle: "Génétique formelle · Licence 1 Agronomie · ECUE 2BIO1104"
+description: "Génétique formelle, chapitre 1 : Les lois de Mendel et le mode d'action des gènes. Cours de la Faculté d'Agronomie, Université Abdou Moumouni de Niamey."
+---
+
+[← Génétique formelle](index.qmd){.retour}
+
+## Au programme
+
+- Monohybridisme et dihybridisme
+- Probabilités et test du χ²
+- Dominance, létalité, épistasie, polygénie
+
+## Vidéos
+
+::: {.video}
+```{=html}
+<video controls preload="none" poster="../../videos/mendel-1.jpg" width="100%">
+<source src="../../videos/mendel-1.mp4" type="video/mp4">
+</video>
+```
+
+[Les lois de Mendel (1) : un caractère, deux formes · 9 min]{.legende}
+:::
+
+::: {.video}
+```{=html}
+<video controls preload="none" poster="../../videos/mendel-2.jpg" width="100%">
+<source src="../../videos/mendel-2.mp4" type="video/mp4">
+</video>
+```
+
+[Les lois de Mendel (2) : deux caractères, et le test du χ² · 14 min]{.legende}
+:::
+
+::: {.a-venir}
+Les supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.
+:::
+
+[[← Chapitre 0](chapitre-00.qmd) · [Sommaire du cours](index.qmd) · [Chapitre 2 →](chapitre-02.qmd)]{.navchap}

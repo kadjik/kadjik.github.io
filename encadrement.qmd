@@ -1,0 +1,44 @@
+---
+title: "Encadrement"
+description: "Mémoires de master encadrés et coencadrés depuis 2013 : mil, voandzou, amarante, fonio, sorgho, agriculteurs gardiens."
+---
+
+Les mémoires de master sont une part importante de notre recherche : une grande partie des essais sur les cultures négligées du Niger a d'abord été conduite par des étudiants, en station et chez les producteurs. J'encadre aussi des étudiants de licence, qui ne sont pas listés ici.
+
+## En cours
+
+Mémoires de master coencadrés, 2026. Les intitulés sont des sujets de recherche, pas encore les titres définitifs des mémoires.
+
+::: {.actu}
+- [2026]{.date} **Yahaya Nafiou Hadiza.** Caractérisation agromorphologique et évaluation participative de la diversité du soja (*Glycine max*) au Niger.
+- [2026]{.date} **Halidou Hassane Tissadjatou.** Caractérisation agromorphologique et évaluation participative des variétés paysannes d'oseille de Guinée (*Hibiscus sabdariffa*) au Niger.
+- [2026]{.date} **Yacouba Souleymane Zeinabou.** Caractérisation agromorphologique et évaluation participative des variétés paysannes de gombo au Niger.
+- [2026]{.date} **Idrissa Foni Aïchatou.** Évaluation des mélanges variétaux de mil et des associations mil-légumineuses en conditions pluviales au Niger.
+:::
+
+## Mémoires soutenus
+
+::: {.actu}
+- [nov. 2026]{.date} **Assoumane Abdou Yacine.** Étude agromorphologique de seize génotypes de sorgho et de leur résistance à *Striga hermonthica*.
+- [sept. 2026]{.date} **Yacoubou Siddo Abdoul Hayou.** Caractérisation agronomique de trente écotypes de fonio : approche participative en milieu paysan sur le site de Kankandi (Niger).
+- [févr. 2026]{.date} **Moussa Boukari Harissou** (coencadrement). Évaluation des performances agronomiques de vingt écotypes de voandzou par la sélection végétale participative en milieu paysan, commune rurale de Kankandi.
+- [févr. 2026]{.date} **Ibrahim Issaka.** Évaluation des performances agronomiques de trente écotypes de fonio en station expérimentale, Faculté d'Agronomie.
+- [sept. 2025]{.date} **Elhadji Soumaila Rabiou** (coencadrement). Évaluation des performances agronomiques de quelques écotypes d'amarante en station de recherche.
+- [août 2024]{.date} **Hassane Djibo Bassirou.** Évaluation des performances agronomiques de vingt variétés de voandzou par la sélection végétale participative en milieu paysan.
+- [juin 2023]{.date} **Philippe Banazaro.** Profilage des agriculteurs gardiens de variétés traditionnelles de céréales et légumineuses, diversité variétale et initiatives locales de conservation dans quatre provinces du Burkina Faso.
+- [juin 2023]{.date} **Maïmounata Bâ.** Caractérisation des agriculteurs gardiens de semences traditionnelles de voandzou et d'oseille de Guinée pour des initiatives locales de conservation dans quatre provinces du Burkina Faso. Ces deux mémoires ont donné un [article commun](https://agrofor.ues.rs.ba/data/20231221-08_Naino_Jika_et_al.pdf) (*AGROFOR*, 2023).
+:::
+
+## Autres mémoires et stages encadrés
+
+L'année indiquée est celle du mémoire ou du stage, pas nécessairement celle de la soutenance.
+
+::: {.actu}
+- [2025]{.date} **Hachimou Sabo Mahaman Rabiou** (coencadrement). Caractérisation agronomique de huit morphotypes de voandzou (*Vigna subterranea*) cultivés au Niger.
+- [2023]{.date} **Alhassane Gousmane Ahmed.** Influence des dates de semis sur la floraison et les performances agronomiques de huit morphotypes de voandzou au Niger.
+- [2022–2023]{.date} **Hamma Amadou Diawara Souleymane.** Système d'information sur les marchés agricoles du Niger : l'expérience du RECA.
+- [2017]{.date} **Baptiste Rouger** (stage de master). Analyse de sensibilité du modèle CropMetaPop, publiée ensuite dans [*Ecological Modelling*](https://doi.org/10.1016/j.ecolmodel.2022.110174) (2022).
+- [2015]{.date} **Souley Basso Abdoul Nasser.** Influence des dates de semis et de la photopériode sur la phénologie d'une gamme de variétés de mil (*Pennisetum glaucum*) du Niger au CERRA de Tahoua.
+- [2013–2014]{.date} **Djibo Moussa Issiakou.** Effet des dates de semis et de la photopériode sur une gamme de variétés de mil (*Pennisetum glaucum*) au CERRA de Maradi.
+- [2013]{.date} **Abdou Bachir.** Influence des dates de semis et du photopériodisme sur la phénologie d'une gamme de génotypes de mil local dans le département de Gaya (Niger).
+:::

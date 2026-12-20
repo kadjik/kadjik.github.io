@@ -1,0 +1,26 @@
+---
+title: "Partie 1. La cellule végétale"
+subtitle: "Biologie végétale : les bases · Licence professionnelle Génie rural, 1re année"
+description: "Biologie végétale : les bases, partie 1 : La cellule végétale. Cours de la Faculté d'Agronomie, Université Abdou Moumouni de Niamey."
+include-in-header:
+  text: '<meta name="robots" content="noindex, follow">'
+---
+
+[← Biologie végétale : les bases](index.qmd){.retour}
+
+## Au programme
+
+- La cellule, unité du vivant
+- Procaryotes et eucaryotes
+- Plan de la cellule végétale
+- La paroi : lamelle moyenne, paroi primaire, paroi secondaire
+- La vacuole
+- Les plastes : chloroplaste, amyloplaste, chromoplaste
+- Cellule végétale et cellule animale
+- Turgescence et plasmolyse
+
+::: {.a-venir}
+Les supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.
+:::
+
+[[Sommaire du cours](index.qmd) · [Partie 2 →](partie-02.qmd)]{.navchap}

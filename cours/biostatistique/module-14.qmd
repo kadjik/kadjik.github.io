@@ -1,0 +1,15 @@
+---
+title: "Module 14. Modèles mixtes et mesures répétées"
+subtitle: "Biostatistique : les bases théoriques · Module 0 · Masters Phytotechnie, Protection des végétaux, CRESA et CERPP"
+description: "Biostatistique : les bases théoriques, module 14 : Modèles mixtes et mesures répétées. Cours de la Faculté d'Agronomie, Université Abdou Moumouni de Niamey."
+include-in-header:
+  text: '<meta name="robots" content="noindex, follow">'
+---
+
+[← Biostatistique : les bases théoriques](index.qmd){.retour}
+
+::: {.a-venir}
+Les supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.
+:::
+
+[[← Module 13](module-13.qmd) · [Sommaire du cours](index.qmd) · [Module 15 →](module-15.qmd)]{.navchap}

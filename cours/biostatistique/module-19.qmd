@@ -1,0 +1,15 @@
+---
+title: "Module 19. Enquêtes et données socio-économiques"
+subtitle: "Biostatistique : les bases théoriques · Module 0 · Masters Phytotechnie, Protection des végétaux, CRESA et CERPP"
+description: "Biostatistique : les bases théoriques, module 19 : Enquêtes et données socio-économiques. Cours de la Faculté d'Agronomie, Université Abdou Moumouni de Niamey."
+include-in-header:
+  text: '<meta name="robots" content="noindex, follow">'
+---
+
+[← Biostatistique : les bases théoriques](index.qmd){.retour}
+
+::: {.a-venir}
+Les supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.
+:::
+
+[[← Module 18](module-18.qmd) · [Sommaire du cours](index.qmd) · [Module 20 →](module-20.qmd)]{.navchap}

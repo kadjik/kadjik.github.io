@@ -1,0 +1,49 @@
+---
+title: "CV"
+description: "Postes, recherche, formation et compétences."
+---
+
+## Fonctions actuelles
+
+- **Depuis 2022** · Maître-Assistant CAMES en génétique et amélioration des plantes, Faculté d'Agronomie, Université Abdou Moumouni, Niamey.
+- **Depuis 2024** · Coordonnateur adjoint du Centre Régional d'Enseignement Spécialisé en Agriculture (CRESA), Université Abdou Moumouni.
+- **Depuis 2024** · Coordonnateur technique et scientifique de la composante Université Abdou Moumouni du projet BSF « La diversité des cultures : une opportunité pour les populations vulnérables à la crise sécuritaire et aux changements climatiques au Sahel » (FAO, Traité international sur les ressources phytogénétiques), en relation directe avec l'Alliance Bioversity International–CIAT.
+- **2024–2026** · Coordonnateur scientifique national de la composante Niger du projet « Agrobiodiversity Interventions as an Agroecology Option for Climate Change Adaptation in Bolivia and Niger » (Fondation McKnight, CRFS).
+- Chercheur au CRESA dans le programme CROPS4HD (SWISSAID, FiBL, DDC).
+- Conseiller pour l'éducation et la diversité en Afrique de l'Ouest (Advisor, Education and Diversity, West Africa), [The Raffaella Foundation](https://www.raffaellafoundation.org/en/about-us/people).
+
+Le détail de chaque projet est sur la page [Projets](projets.qmd).
+
+## Expérience de recherche
+
+- **2021–2025** · Chercheur, consultant et formateur, projet européen SUSTLIVES (Burkina Faso et Niger) : agriculteurs gardiens, conservation des semences paysannes, espèces négligées.
+- **2024** · Stage de recherche sur l'analyse génétique des espèces négligées à l'Institut des ressources naturelles de Finlande (LUKE), Jokioinen.
+- **2019–2023** · Chercheur honoraire puis consultant, Alliance Bioversity International & CIAT : banques de semences communautaires, foires de diversité, formation à l'outil DATAR (Niger, Burkina Faso, Burundi, Ouganda). Observateur à une réunion du Traité international sur les ressources phytogénétiques, FAO, Rome (2019).
+- **2017–2019** · Chercheur postdoctoral, INRA (INRAE), UMR Génétique Quantitative et Évolution – Le Moulon : modélisation de la gestion de la diversité à la ferme (projet européen DIVERSIFOOD), simulateur CropMetaPop.
+- **2016–2017** · Chercheur postdoctoral, CNRS, laboratoire Évolution, Génomes, Comportement et Écologie : génétique des populations de *Sesamia nonagrioides*.
+- **2021** · Qualification aux fonctions de maître de conférences (CNU, France).
+
+## Formation
+
+- **2025** · Doctorat en philosophie, Université Paris 1 Panthéon-Sorbonne (IHPST), soutenu le 24 novembre 2025 : « Analyse épigénétique de l'évolution culturelle : enjeux ontologiques et épistémologiques ». Direction : Philippe Huneman. [Annonce de l'IHPST](https://ihpst.pantheonsorbonne.fr/actualite/soutenance-these-6)
+- **2016** · Doctorat en biologie, Université Paris-Saclay, en cotutelle avec l'Université Abdou Moumouni, soutenu le 11 juillet 2016 : « Flux de gènes et évolution des ressources génétiques du mil (*Pennisetum glaucum*) dans le bassin du lac Tchad : rôle de la diversité socio-culturelle ». Laboratoire Écologie, Systématique et Évolution (ESE). Direction : Thierry Robert et Toudou Adam. [Notice theses.fr](https://theses.fr/2016SACLS180)
+- **2012** · Master 2 Biologie moléculaire et cellulaire, spécialité génétique, Université Pierre et Marie Curie (Paris 6).
+- **2016** · Master 2 Philosophie des sciences et de la connaissance, Université Paris 1 Panthéon-Sorbonne.
+- **2010** · Maîtrise ès sciences naturelles, Université Abdou Moumouni.
+
+Les deux thèses sont réunies sur mon [profil d'auteur theses.fr](https://theses.fr/195260449).
+
+## Expertise et service scientifique
+
+- **Expertise éditoriale et évaluation scientifique (peer review)** : évaluateur pour plusieurs revues internationales, *Tropical Plant Biology* (2026), *African Journal of Agricultural Research* (2026), *Open Life Sciences* (2025), *International Journal of Biological and Chemical Sciences* (2023) et *Vegetos* (2021).
+- **Formation internationale** : intervenant à l'école d'été GROW de la FAO (2020, 2021, 2023, 2024, 2025, 2026) ; organisateur d'un atelier à Tropentag 2026 (Göttingen) ; organisation et deux interventions à l'atelier international DATAR de Niamey (mars 2025) ; formations DATAR au Niger, au Burkina Faso, au Burundi et en Ouganda. Détails sur la page [Enseignement](enseignement.qmd).
+- **Conférences** : « Souveraineté alimentaire des pays de l'AES : cas du Niger », Niamey, décembre 2024 ; conférence sur les enjeux de l'agriculture, Institut 2iE, programme de bourses de la Fondation Mastercard, août 2026. Voir [Dans les médias](medias.qmd).
+- **Politiques des ressources génétiques** : atelier national sur le Système multilatéral et les droits des agriculteurs du Traité international sur les ressources phytogénétiques, ICRISAT Niamey, juin 2026.
+- **Réseaux** : groupes de travail « Curriculum Development » et « Faculty & Student Mobility » de l'initiative ASANE (depuis 2025) ; contribution à la grille de collecte du pôle régional PFORE-Agri de l'UEMOA (2025).
+- **Encadrement** : quinze mémoires et stages de master depuis 2013, quatre en cours ([liste](encadrement.qmd)).
+
+## Compétences
+
+Génétique des populations et génétique quantitative · interaction génotype × environnement · marqueurs moléculaires (SSR, SNP) · modèles linéaires et mixtes, statistique multivariée, simulation · programmation avancée en R · sélection participative, banques de semences communautaires.
+
+**Langues :** français, anglais, haoussa, songhay ; notions d'italien.

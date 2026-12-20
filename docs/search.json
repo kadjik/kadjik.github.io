@@ -1,0 +1,1031 @@
+[
+  {
+    "objectID": "ressources.html",
+    "href": "ressources.html",
+    "title": "Ressources et outils",
+    "section": "",
+    "text": "Ce que nous produisons en dehors des articles : du code réutilisable, des guides pour le terrain, des rapports et des supports de vulgarisation. Chaque document renvoie à son dépôt d’origine. Les articles sont sur la page Publications, les supports de cours sur la page Enseignement."
+  },
+  {
+    "objectID": "ressources.html#code-et-logiciels",
+    "href": "ressources.html#code-et-logiciels",
+    "title": "Ressources et outils",
+    "section": "Code et logiciels",
+    "text": "Code et logiciels\n\nSimulation Benchmark Scripts for Phenotypic Clustering in Neglected Crops · Naino Jika A.K. · Zenodo, 2025 · logiciel, licence CC BY 4.0\nScripts R qui simulent des jeux de données calibrés sur des données réelles de cultures négligées, pour vérifier si un algorithme de classification retrouve des groupes qui existent, ou en invente quand il n’y en a pas. Ils accompagnent l’article de PLoS ONE (2025). La version 2 ajoute les scripts d’analyse statistique complémentaires.\n\nVersion 1, citée dans l’article Version 2\n\n\n\nCropMetaPop · simulateur de l’évolution génétique des métapopulations cultivées · INRAE, UMR GQE–Le Moulon\nLogiciel collectif développé dans le cadre du projet européen DIVERSIFOOD, qui simule la diversité des variétés paysannes circulant dans des réseaux d’échange de semences. Ma contribution : tests du modèle et participation à sa publication, puis à son analyse de sensibilité.\n\nArticle de présentation (bioRxiv, 2021) Analyse de sensibilité (Ecological Modelling, 2022)"
+  },
+  {
+    "objectID": "ressources.html#guides-pour-le-terrain",
+    "href": "ressources.html#guides-pour-le-terrain",
+    "title": "Ressources et outils",
+    "section": "Guides pour le terrain",
+    "text": "Guides pour le terrain\n\nGuide pratique de la sélection participative : mil et niébé en milieu paysan au Sahel · Naino Jika A.K. (coordonnateur technique et scientifique) et Bougma L.A. (Université Joseph Ki-Zerbo) · décembre 2026 · 40 p.\nDe l’essai au champ, des méthodes simples pour décider avec les producteurs : recensement des variétés, essais et notations, analyse collective, décisions de sélection. Issu d’une formation à Tahoua, projet BSF (FAO).\nEn cours de validation ; il sera mis en ligne ici après accord des partenaires.\n\n\nAgroécologie et espèces négligées et sous-utilisées au Niger : ce que montrent les essais, ce qu’il faut encore vérifier · Tankari Dan Badjo A. et Naino Jika A.K. · décembre 2026 · 51 p.\nSynthèse des essais du CRESA, des mémoires de master, des travaux sur la restauration des terres et des résultats publiés au Niger. Elle distingue les pratiques étayées par des données comparatives de celles qui restent à tester. Projet CROPS4HD, SWISSAID-Niger.\nTransmis aux partenaires ; il sera mis en ligne ici après accord de diffusion."
+  },
+  {
+    "objectID": "ressources.html#rapports-et-supports-en-accès-libre",
+    "href": "ressources.html#rapports-et-supports-en-accès-libre",
+    "title": "Ressources et outils",
+    "section": "Rapports et supports en accès libre",
+    "text": "Rapports et supports en accès libre\nProductions collectives des projets SUSTLIVES et DIVERSIFOOD, référencées dans AGRIS (FAO), CGSpace (CGIAR) et Organic Eprints. Ce ne sont pas des articles évalués par les pairs.\n\nÉvaluation des calendriers saisonniers des cultures et de la sécurité nutritionnelle. Disponibilité alimentaire saisonnière au Niger · Lochetti G., Grazioli F., De Falcis E., Borelli T., Otieno G., Naino Jika A.K., Ghione A., El Bilali H. · AICS et CIHEAM-Bari, 2023 · rapport, 56 p., CC BY 4.0\n\nNotice AGRIS\n\n\n\nÉvaluation des calendriers saisonniers des cultures et de la sécurité nutritionnelle. Disponibilité alimentaire saisonnière au Burkina Faso · Lochetti G., Grazioli F., De Falcis E., Borelli T., Otieno G., Ghione A., Naino Jika A.K., El Bilali H. · AICS et CIHEAM-Bari, 2023 · rapport, 49 p., CC BY 4.0\n\nNotice AGRIS\n\n\n\nCalendrier saisonnier de fruits et légumes pour une alimentation diversifiée au Niger · Lochetti G., Grazioli F., De Falcis E., Borelli T., Naino Jika A.K., Otieno G., Ghione A., El Bilali H. · Alliance Bioversity–CIAT, 2023 · infographie, CC BY 4.0\n\nCGSpace\n\n\n\nNUS : le monde gagne à manger local, Burkina Faso · Borelli T., Grazioli F., De Falcis E., Naino Jika A.K., Otieno G. · 2022 · support de communication, 1 p., CC BY-NC 4.0\n\nNotice AGRIS\n\n\n\nRapport de stage sur l’analyse génétique des espèces négligées et sous-utilisées à l’Institut des ressources naturelles de Finlande (LUKE) · Kiébré Z. et Naino Jika A.K. · SUSTLIVES, 2025\n\nLivrables du projet SUSTLIVES\n\n\n\nParticipatory approach to model community seed systems · Goldringer I., Thomas M., Naino Jika A.K., Bussi B., Petitti M., Carascosa M. (éd.) · DIVERSIFOOD, fiche innovation n° 20, 2017\n\nOrganic Eprints"
+  },
+  {
+    "objectID": "ressources.html#vidéos",
+    "href": "ressources.html#vidéos",
+    "title": "Ressources et outils",
+    "section": "Vidéos",
+    "text": "Vidéos\n\nLes lois de Mendel (1) et (2), cours de génétique formelle, 9 et 14 min.\nMême espèce, ADN différent : la génétique des gommiers (Acacia senegal) du Niger en deux minutes et demie."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Profils complets : ORCID · OpenAlex · ResearchGate.\nAller à : articles choisis · tous les articles · prépublications · travaux collectifs · actes de colloque · communications"
+  },
+  {
+    "objectID": "publications.html#articles-choisis",
+    "href": "publications.html#articles-choisis",
+    "title": "Publications",
+    "section": "Articles choisis",
+    "text": "Articles choisis\n\n\n\n\nNaino Jika A.K., Dussert Y., Raimond C., Garine E., Luxereau A., Takvorian N., Djermakoye R.S., Adam T., Robert T. (2017). Unexpected pattern of pearl millet genetic diversity among ethno-linguistic groups in the Lake Chad Basin. Heredity, 118(5), 491–502.\n\n\nLa taxonomie paysanne ne prédit pas la différenciation génétique du mil : la diversité suit d’abord les frontières entre groupes ethnolinguistiques.\n\n\nLire l’articlePDF en accès libre\n\n\n\n\nNaino Jika A.K. (2025). Empirically calibrated simulations reveal the limits of phenotypic clustering algorithms for biodiversity assessment in data-scarce crops. PLoS ONE, 20(12), e0329254.\n\n\nSur des données phénotypiques réalistes, onze algorithmes de classification échouent (ARI &lt; 0,07) sans que les indices de validation usuels le signalent. Outil de diagnostic libre sous R.\n\n\nLire l’articlePDF en accès libreCode et données\n\n\n\n\nNaino Jika A.K., Assoumane A., Vigouroux Y. (2026). Disentangling geographic, climatic and edaphic signatures of genetic differentiation in Nigerien Acacia senegal populations. Genetic Resources and Crop Evolution, 74(1).\n\n\nChez Acacia senegal au Niger, la différenciation génétique suit la distance géographique ; l’effet propre du climat disparaît une fois la géographie prise en compte.\n\n\nLire l’articleVersion prépubliée (libre)\n\n\n\n\nAssoumane A., Ali Abdoulaye A., Naino Jika A.K., Tidjani M., Moussa D., Berthouly-Salazar C., Vigouroux Y. (2026). Population genomics of Acacia senegal (L.) Willd: adaptive variation in its natural range in Niger. Tree Genetics & Genomes, 22(6).\n\n\nGénotypage par séquençage de 81 arbres : divergence entre l’ouest et l’est du Niger et SNP candidats associés aux précipitations et à la température.\n\n\nLire l’articleVersion prépubliée (libre)\n\n\n\n\nNaino Jika A.K., Le Ru B., Capdevielle-Dulac C., Chardonnet F., Silvain J.-F., Kaiser L., Dupas S. (2020). Population genetics of the Mediterranean corn borer (Sesamia nonagrioides) differs between wild and cultivated plants. PLoS ONE, 15(3), e0230434.\n\n\nLa structure génétique de la sésamie dépend d’abord de la géographie, puis de la plante hôte ; l’insecte peut abonder sur les plantes sauvages.\n\n\nLire l’articlePDF en accès libre\n\n\n\n\nTakvorian N., Zangui H., Naino Jika A.K., Alouane A., Siljak-Yakovlev S. (2024). Genome size variation in Sesamum indicum L. germplasm from Niger. Genes, 15(6), 711.\n\n\nPremière estimation de la taille du génome sur 75 accessions nigériennes de sésame : valeurs 2C de 0,77 à 1 pg.\n\n\nLire l’articlePDF en accès libre\n\n\n\n\nNankya R., Naino Jika A.K., De Santis P., Lwandasa H., Jarvis D.I., Mulumba J.W. (2022). Community seedbanks in Uganda: fostering access to genetic diversity and its conservation. Resources, 11(6), 58.\n\n\nTrois banques de semences communautaires en Ouganda : quelle diversité circule, vers qui, et quelles semences reviennent.\n\n\nLire l’articlePDF en accès libre\n\n\n\n\nNaino Jika A.K., Alhousseini Moussa L., Banoufe A. (2026). Black seeds, hidden diversity: Phenotypic structure in an urban landrace of amaranth (Amaranthus spp.) in Niger. Journal of Agriculture and Rural Development in the Tropics and Subtropics, 127, 27–33.\n\n\nUne amarante urbaine à graines noires de Niamey cache une forte variabilité au sein d’une seule population.\n\n\nLire l’articlePDF en accès libre\n\n\n\n\nNaino Jika A.K., Halidou Hassane T., Amadou Mounkaila H. (2025). Dose-dependent biostimulation by Moringa oleifera leaf extract enhances germination and early vigor in bambara groundnut (Vigna subterranea): a low-cost solution for semi-arid agroecosystems. Vegetos.\n\n\nL’extrait de feuilles de moringa améliore la germination et la vigueur précoce du voandzou, selon la dose : une solution peu coûteuse.\n\n\nLire l’article\n\n\n\n\nZangui H., Takvorian N., Naino Jika A.K., Amoukou A.I. (2026). Analysis of genetic parameters, correlation and path coefficients in sesame (Sesamum indicum L.). Electronic Journal of Plant Breeding, 17(1), 38–44.\n\n\n140 génotypes de sésame du Niger : héritabilité élevée du rendement et critères de sélection pour les programmes locaux.\n\n\nLire l’articlePDF en accès libre\n\n\n\nAucun article correspondant"
+  },
+  {
+    "objectID": "publications.html#tous-les-articles",
+    "href": "publications.html#tous-les-articles",
+    "title": "Publications",
+    "section": "Tous les articles",
+    "text": "Tous les articles\nArticles dont je suis premier, deuxième ou troisième auteur. Les articles de consortiums figurent plus bas, dans « Travaux collectifs ».\n\n\n\n\nNaino Jika A.K., Assoumane A., Vigouroux Y. (2026). Disentangling geographic, climatic and edaphic signatures of genetic differentiation in Nigerien Acacia senegal populations. Genetic Resources and Crop Evolution, 74(1).\n\n\nChez Acacia senegal au Niger, la différenciation génétique suit la distance géographique ; l’effet propre du climat disparaît une fois la géographie prise en compte.\n\n\nLire l’articleVersion prépubliée (libre)\n\n\n\n\nAssoumane A., Ali Abdoulaye A., Naino Jika A.K., Tidjani M., Moussa D., Berthouly-Salazar C., Vigouroux Y. (2026). Population genomics of Acacia senegal (L.) Willd: adaptive variation in its natural range in Niger. Tree Genetics & Genomes, 22(6).\n\n\nGénotypage par séquençage de 81 arbres : divergence entre l’ouest et l’est du Niger et SNP candidats associés aux précipitations et à la température.\n\n\nLire l’articleVersion prépubliée (libre)\n\n\n\n\nNaino Jika A.K., Alhousseini Moussa L., Banoufe A. (2026). Black seeds, hidden diversity: Phenotypic structure in an urban landrace of amaranth (Amaranthus spp.) in Niger. Journal of Agriculture and Rural Development in the Tropics and Subtropics, 127, 27–33.\n\n\nUne amarante urbaine à graines noires de Niamey cache une forte variabilité au sein d’une seule population.\n\n\nLire l’articlePDF en accès libre\n\n\n\n\nZangui H., Takvorian N., Naino Jika A.K., Amoukou A.I. (2026). Analysis of genetic parameters, correlation and path coefficients in sesame (Sesamum indicum L.). Electronic Journal of Plant Breeding, 17(1), 38–44.\n\n\n140 génotypes de sésame du Niger : héritabilité élevée du rendement et critères de sélection pour les programmes locaux.\n\n\nLire l’articlePDF en accès libre\n\n\n\n\nNaino Jika A.K., Hasane Djibo B., Ali Soumaila F., Djibo Ide A., Tankari Dan Badjo A. (2026). Trait decoupling and phenotypic diversity in farmer-managed bambara groundnut ecotypes from Niger. International Journal of Current Research, 18(6), 37637–37645.\n\n\nLire l’article\n\n\n\n\nNaino Jika A.K. (2025). Empirically calibrated simulations reveal the limits of phenotypic clustering algorithms for biodiversity assessment in data-scarce crops. PLoS ONE, 20(12), e0329254.\n\n\nSur des données phénotypiques réalistes, onze algorithmes de classification échouent (ARI &lt; 0,07) sans que les indices de validation usuels le signalent. Outil de diagnostic libre sous R.\n\n\nLire l’articlePDF en accès libreCode et données\n\n\n\n\nNaino Jika A.K., Halidou Hassane T., Amadou Mounkaila H. (2025). Dose-dependent biostimulation by Moringa oleifera leaf extract enhances germination and early vigor in bambara groundnut (Vigna subterranea): a low-cost solution for semi-arid agroecosystems. Vegetos.\n\n\nL’extrait de feuilles de moringa améliore la germination et la vigueur précoce du voandzou, selon la dose : une solution peu coûteuse.\n\n\nLire l’article\n\n\n\n\nTakvorian N., Zangui H., Naino Jika A.K., Alouane A., Siljak-Yakovlev S. (2024). Genome size variation in Sesamum indicum L. germplasm from Niger. Genes, 15(6), 711.\n\n\nPremière estimation de la taille du génome sur 75 accessions nigériennes de sésame : valeurs 2C de 0,77 à 1 pg.\n\n\nLire l’articlePDF en accès libre\n\n\n\n\nBori H., Naino Jika A.K., Maazou R., Amadou Mounkaïla H., Hachimou Sabo M.R., Dan Guimbo I., Adam T. (2024). Caractérisation agronomique de six (6) morphotypes de voandzou (Vigna subterranea L. Verdc) cultivés au Niger. European Scientific Journal, 20(24), 140.\n\n\nLire l’articlePDF en accès libre\n\n\n\n\nNaino Jika A.K., Haoua B., Rabiou H.S.M., Hamissou A.M., Iro D.G., Amoukou I. (2024). Analyse de la variabilité génétique et du potentiel fourrager de huit morphotypes de voandzou (Vigna subterranea). International Journal of Innovation and Scientific Research, 38–45.\n\n\nLire l’article\n\n\n\n\nNaino Jika A.K., Kiebre Z., Ba M., Banazaro P., Grazioli F., El Bilali H. (2023). Custodian farmers of Bambara groundnut and sorrel seeds in Mossi area of Burkina Faso: profile, diversity and conservation methods. AGROFOR International Journal, 8(2), 77–85.\n\n\nLire l’article\n\n\n\n\nNankya R., Naino Jika A.K., De Santis P., Lwandasa H., Jarvis D.I., Mulumba J.W. (2022). Community seedbanks in Uganda: fostering access to genetic diversity and its conservation. Resources, 11(6), 58.\n\n\nTrois banques de semences communautaires en Ouganda : quelle diversité circule, vers qui, et quelles semences reviennent.\n\n\nLire l’articlePDF en accès libre\n\n\n\n\nEl Bilali H., Cardone G., Naino Jika A.K., De Falcis E., Rokka S., Diawara A.B., Nouhou K., Ghione A. (2022). Agro-biodiversity in national pathways for food system transformation: case of West Africa. AGROFOR International Journal, 7(3), 5–16.\n\n\nLire l’article\n\n\n\n\nNaino Jika A.K., Le Ru B., Capdevielle-Dulac C., Chardonnet F., Silvain J.-F., Kaiser L., Dupas S. (2020). Population genetics of the Mediterranean corn borer (Sesamia nonagrioides) differs between wild and cultivated plants. PLoS ONE, 15(3), e0230434.\n\n\nLa structure génétique de la sésamie dépend d’abord de la géographie, puis de la plante hôte ; l’insecte peut abonder sur les plantes sauvages.\n\n\nLire l’articlePDF en accès libre\n\n\n\n\nNaino Jika A.K., Dussert Y., Raimond C., Garine E., Luxereau A., Takvorian N., Djermakoye R.S., Adam T., Robert T. (2017). Unexpected pattern of pearl millet genetic diversity among ethno-linguistic groups in the Lake Chad Basin. Heredity, 118(5), 491–502.\n\n\nLa taxonomie paysanne ne prédit pas la différenciation génétique du mil : la diversité suit d’abord les frontières entre groupes ethnolinguistiques.\n\n\nLire l’articlePDF en accès libre\n\n\n\nAucun article correspondant"
+  },
+  {
+    "objectID": "publications.html#sous-presse",
+    "href": "publications.html#sous-presse",
+    "title": "Publications",
+    "section": "Sous presse",
+    "text": "Sous presse\n\n\n\n\nNaino Jika A.K., Yacoubou Siddo A.H., Ibrahim I., Moussa Boukari H., Djibo Ide A., Ali Soumaila F., Tankari Dan-Badjo A. (2026). Evaluating the utility and consistency of ordinal field descriptors for fonio phenotyping in multi-environment trials. African Crop Science Journal, sous presse.\n\n\nLire l’article\n\n\n\n\nNaino Jika A.K., Hassane Djibo B., Ali Soumaila F., Djibo Ide A., Tankari Dan Badjo A. (2026). Participatory visual selection of a geocarpic crop: concordance between farmer preferences and grain yield in Niger’s Bambara groundnut. Journal of Biodiversity and Environmental Sciences, sous presse.\n\n\n\n\n\n\nAucun article correspondant"
+  },
+  {
+    "objectID": "publications.html#prépublications-et-articles-en-évaluation",
+    "href": "publications.html#prépublications-et-articles-en-évaluation",
+    "title": "Publications",
+    "section": "Prépublications et articles en évaluation",
+    "text": "Prépublications et articles en évaluation\n\n\n\n\nNaino Jika A.K. (2026). Beyond mean ARI: replicate-level dispersion and failure patterns in phenotypic clustering of weakly differentiated plant genetic resources. F1000Research (en cours d’évaluation), 15, 1719.\n\n\nLire l’article\n\n\n\n\nNaino Jika A.K. (2026). When to cluster phenotypic data? A simulation-based framework to guide decisions in agrobiodiversity research. Research Square.\n\n\nLire l’article\n\n\n\n\nNaino Jika A.K. (2026). Diagnosing phenotypic signal before clustering: a simulation-based decision framework for agrobiodiversity studies. Research Square.\n\n\nLire l’article\n\n\n\n\nNaino Jika A.K., Assoumane A., Vigouroux Y. (2026). Geographic distance rather than climate shapes genetic differentiation in Acacia senegal in Niger. Research Square.\n\n\nLire l’article\n\n\n\n\nThomas M., Miramon A., Naino Jika A.K., Rouger B., Goldringer I. (2021). CropMetaPop: a population genetics program to simulate the evolution of crop metapopulations. bioRxiv.\n\n\nLire l’article\n\n\n\nAucun article correspondant"
+  },
+  {
+    "objectID": "publications.html#travaux-collectifs",
+    "href": "publications.html#travaux-collectifs",
+    "title": "Publications",
+    "section": "Travaux collectifs",
+    "text": "Travaux collectifs\nArticles de consortiums et de réseaux internationaux (INRAE, Alliance Bioversity–CIAT, projets européens DIVERSIFOOD et SUSTLIVES) auxquels j’ai contribué.\n\n\n\n\nEl Bilali H., Dan Guimbo I., Nanema R.K. et al., dont Naino Jika A.K. (2024). Research on Moringa (Moringa oleifera Lam.) in Africa. Plants, 13(12), 1613.\n\n\nLire l’article\n\n\n\n\nOumarou Haladou I., De Falcis E., Tietiambou F.R.S. et al., dont Naino Jika A.K. (2024). Caractérisation des chaînes de valeur et des marchés des cultures négligées et sous-utilisées à l’Ouest du Niger. International Journal of Biological and Chemical Sciences, 18(2), 614–632.\n\n\nLire l’articlePDF en accès libre\n\n\n\n\nEl Bilali H. et al., dont Naino Jika A.K. (2024). Transition framework for neglected and underutilized crop species. AGROFOR International Journal, 9(1), 16–26.\n\n\nLire l’article\n\n\n\n\nRouger B., Goldringer I., Barbillon P., Miramon A., Naino Jika A.K., Thomas M. (2022). Sensitivity analysis of a crop metapopulation model. Ecological Modelling, 475, 110174.\n\n\nLire l’articlePDF en accès libre\n\n\n\n\nJones S.K. et al., dont Naino Jika A.K. (2022). Research strategies to catalyze agroecological transitions in low- and middle-income countries. Sustainability Science, 17, 2557–2577.\n\n\nLire l’articlePDF en accès libre\n\n\n\n\nHamissou A.M., Adamou Ibrahim A., Hamissou Z., Seyni B., Naino Jika A.K. (2021). Effets de dix variétés de sésame (Sesamum indicum L.) en association avec le niébé dans la lutte contre Striga gesnerioides au Niger. European Scientific Journal, 17(37), 15.\n\n\nLire l’articlePDF en accès libre\n\n\n\n\nChable V., Nuijten E. et al., dont Naino Jika A.K. (2020). Embedding cultivated diversity in society for agro-ecological transition. Sustainability, 12(3), 784.\n\n\nLire l’articlePDF en accès libre\n\n\n\n\nRobert T., Luxereau A., Joly H. et al., dont Naino Jika A.K. (2014). Frontières des hommes et échanges des plantes cultivées. Les Cahiers d’Outre-Mer, 67(265), 19–42.\n\n\nLire l’articlePDF en accès libre\n\n\n\n\nLakis G. et al., dont Naino Jika A.K. (2012). Evolutionary dynamics of cycle length in pearl millet: the role of farmer’s practices and gene flow. Genetica.\n\n\nLire l’article\n\n\n\nAucun article correspondant"
+  },
+  {
+    "objectID": "publications.html#textes-complets-dans-des-actes-de-colloque",
+    "href": "publications.html#textes-complets-dans-des-actes-de-colloque",
+    "title": "Publications",
+    "section": "Textes complets dans des actes de colloque",
+    "text": "Textes complets dans des actes de colloque\n\n\n\n\nNaino Jika A.K. (2025). Moringa oleifera overdose: allelopathic effects of high-concentration extract on Bambara groundnut. Book of Proceedings, XVI International Scientific Agriculture Symposium AGROSYM 2025, Jahorina, pp. 374–379.\n\n\nLire le texte (actes)\n\n\n\n\nNaino Jika A.K. (2025). Multivariate visualization unlocks optimal seed priming strategies for Sahelian farmers: a Moringa–Bambara groundnut case study. Book of Proceedings, XVI International Scientific Agriculture Symposium AGROSYM 2025, Jahorina, pp. 450–455.\n\n\nLire le texte (actes)\n\n\n\n\nNaino Jika A.K. (2025). Morphological divergence among six Sahelian tree species: implications for functional agroforestry design. Book of Proceedings, XVI International Scientific Agriculture Symposium AGROSYM 2025, Jahorina, p. 1072 et suivantes.\n\n\nLire le texte (actes)\n\n\n\nAucun article correspondant"
+  },
+  {
+    "objectID": "publications.html#communications",
+    "href": "publications.html#communications",
+    "title": "Publications",
+    "section": "Communications",
+    "text": "Communications\nRésumés, posters et diaporamas présentés en colloque. Les rapports, guides et outils sont sur la page Ressources.\n\n\n\n\nNaino Jika A.K., Banoufe A., Alhousseini Moussa L. (2026). Hidden diversity in a perceived uniform crop: linking farmer perception and phenotypic variation in amaranth. Tropentag 2026, Göttingen, 16–18 septembre.\n\n\nVoir la communication\n\n\n\n\nNaino Jika A.K. (2025). Streamlining germination testing in Bambara groundnut: a multivariate approach to metric selection. AGROSYM 2025, Jahorina.\n\n\nVoir la communication\n\n\n\n\nNaino Jika A.K. (2025). Unlocking Bambara groundnut potential: 2.5% Moringa oleifera extract boosts germination and field readiness. AGROSYM 2025, Jahorina.\n\n\nVoir la communication\n\n\n\n\nNaino Jika A.K. (2025). Farmer-conserved diversity in Niger’s amaranth: phenotypic plasticity as a resource for agroecological breeding. AGROSYM 2025, Jahorina.\n\n\nVoir la communication\n\n\n\n\nNaino Jika A.K. (2025). Low-input seed enhancement: a Moringa-based protocol for climate-smart legumes. AGROSYM 2025, Jahorina.\n\n\nVoir la communication\n\n\n\n\nNaino Jika A.K. (2025). Adaptive morphotypes in farmer-maintained black amaranth from Niger: a buffer against climatic uncertainty. AGROSYM 2025, Jahorina.\n\n\nVoir la communication\n\n\n\n\nNaino Jika A.K. (2025). Women-led agro-transformation in Niger: an inventory of traditional products presented at Sahel-Niger 2025. AGROSYM 2025, Jahorina.\n\n\nVoir la communication\n\n\n\n\nKiébré Z. et al., dont Naino Jika A.K. (2023). Agriculteurs gardiens des variétés traditionnelles des mils : profilage et connaissances endogènes au Burkina Faso. Communication, Ouagadougou, décembre 2023.\n\n\nVoir la communication\n\n\n\n\nNaino Jika A.K., Grazioli F. (2023). Custodian farmers of Bambara groundnut and sorrel seeds in Mossi area of Burkina Faso: profile, diversity and conservation methods. AGROSYM 2023, Bosnie-Herzégovine, 5–8 octobre (diaporama, 12 diapositives ; voir l’article AGROFOR 2023).\n\n\nVoir la communication\n\n\n\n\nCollectif SUSTLIVES, dont Naino Jika A.K. (2022). Sustainability of neglected and underutilised species (NUS): towards an assessment matrix for crop species. AGROSYM 2022 (résumé).\n\n\nVoir la communication\n\n\n\n\nCollectif SUSTLIVES, dont Naino Jika A.K. (2022). Neglected and underutilised species (NUS): an analysis of strengths, weaknesses, opportunities and threats (SWOT). AGROSYM 2022 (résumé).\n\n\nVoir la communication\n\n\n\nAucun article correspondant"
+  },
+  {
+    "objectID": "philosophie.html",
+    "href": "philosophie.html",
+    "title": "Philosophie des sciences",
+    "section": "",
+    "text": "En parallèle de mes recherches en génétique, j’ai soutenu un second doctorat, en philosophie, à l’Institut d’histoire et de philosophie des sciences et des techniques (IHPST, CNRS et Université Paris 1 Panthéon-Sorbonne), sous la direction de Philippe Huneman. J’y suis venu par le master de philosophie des sciences de Paris 1, sur les conseils de Jean Gayon."
+  },
+  {
+    "objectID": "philosophie.html#ce-que-la-philosophie-apporte-à-notre-recherche",
+    "href": "philosophie.html#ce-que-la-philosophie-apporte-à-notre-recherche",
+    "title": "Philosophie des sciences",
+    "section": "Ce que la philosophie apporte à notre recherche",
+    "text": "Ce que la philosophie apporte à notre recherche\nDéfinir avant de mesurer. Variété paysanne, écotype, population, accession : ces mots désignent des objets différents, et les confondre fausse l’échantillonnage comme l’interprétation. Un mil allogame que les paysans appellent d’un même nom n’est pas une variété au sens de l’UPOV. Nous clarifions ces catégories avant de les mesurer.\nSavoir ce qu’une méthode permet de conclure. Un algorithme de classification produit toujours des groupes ; la question est de savoir si ces groupes existent. C’est une question d’épistémologie avant d’être une question de statistique, et elle est à l’origine de notre travail sur les méthodes adaptées aux données difficiles.\nPenser ensemble les semences et les savoirs. La diversité génétique du mil suit les frontières entre groupes ethnolinguistiques parce que les semences circulent avec les pratiques et les règles sociales. Comprendre comment ces pratiques se transmettent et se transforment, c’est l’objet de la thèse ; c’est aussi une partie de l’explication de la diversité que nous mesurons."
+  },
+  {
+    "objectID": "philosophie.html#la-thèse",
+    "href": "philosophie.html#la-thèse",
+    "title": "Philosophie des sciences",
+    "section": "La thèse",
+    "text": "La thèse\n« Analyse épigénétique de l’évolution culturelle : enjeux ontologiques et épistémologiques », soutenue le 24 novembre 2025 à l’IHPST. Annonce de la soutenance · liste des thèses soutenues à l’IHPST\nJury : Francesca Merlin (DR CNRS, IHPST, présidente) · Virginie Maris (DR CNRS, CEFE Montpellier, rapportrice) · Denis Couvet (professeur, MNHN, rapporteur) · Arnaud Pocheville (CR CNRS, CRBE Toulouse, examinateur) · Philippe Huneman (DR CNRS, IHPST, directeur).\nMa première thèse, en biologie (Université Paris-Saclay, 2016), portait déjà sur le lien entre diversité génétique du mil et diversité socio-culturelle dans le bassin du lac Tchad (notice theses.fr). La seconde reprend cette question du côté de la culture elle-même.\n\nCe que propose la thèse\nLes modèles de l’évolution culturelle inspirés de la génétique des populations décrivent la transmission des idées et des pratiques, mais ils rendent mal compte de leur dimension symbolique et de leur dépendance au contexte. La thèse propose un cadre nouveau, la mémépique, qui articule la mémétique et l’épigénétique.\nSon concept central est l’épimème : le processus par lequel l’expression d’un mème est modulée par des contraintes extérieures (écologiques, technologiques, religieuses, politiques, historiques) sans que son noyau de sens, son idiome, ne change, du moins à court terme. L’analogie avec l’épigénétique est heuristique : un mème n’est pas une entité biologique.\nLe cadre est mis à l’épreuve sur le terrain, par des enquêtes ethnographiques chez les Zarma-Songhay et les Hausa au Niger et chez les Mossi au Burkina Faso. Les pratiques agricoles et rituelles y changent de forme sous la pression du milieu et de la société, tout en conservant leur règle de sens. C’est ce mécanisme qui explique la résilience et la plasticité des savoirs paysans dans des sociétés en transformation rapide."
+  },
+  {
+    "objectID": "philosophie.html#travail-en-cours",
+    "href": "philosophie.html#travail-en-cours",
+    "title": "Philosophie des sciences",
+    "section": "Travail en cours",
+    "text": "Travail en cours\nLe dialogue entre génétique et philosophie se poursuit par un travail sur le concept de variété cultivée, pris entre la norme institutionnelle (les critères de distinction, homogénéité et stabilité de l’UPOV) et la réalité biologique des plantes allogames comme le mil."
+  },
+  {
+    "objectID": "medias.html",
+    "href": "medias.html",
+    "title": "Dans les médias",
+    "section": "",
+    "text": "2024 « Le mil : un trésor négligé à redécouvrir », Le Sahel. Le mil comme patrimoine agricole et levier de souveraineté alimentaire. Lire la tribune"
+  },
+  {
+    "objectID": "medias.html#tribune-signée",
+    "href": "medias.html#tribune-signée",
+    "title": "Dans les médias",
+    "section": "",
+    "text": "2024 « Le mil : un trésor négligé à redécouvrir », Le Sahel. Le mil comme patrimoine agricole et levier de souveraineté alimentaire. Lire la tribune"
+  },
+  {
+    "objectID": "medias.html#conférences-publiques",
+    "href": "medias.html#conférences-publiques",
+    "title": "Dans les médias",
+    "section": "Conférences publiques",
+    "text": "Conférences publiques\n\n\ndéc. 2024 « Souveraineté alimentaire des pays de l’AES : cas du Niger », conférence internationale sur la souveraineté alimentaire dans les pays de l’Alliance des États du Sahel, Niamey, 14 décembre 2024. Comptes rendus : ActuNiger · Le Sahel · VivAfrik"
+  },
+  {
+    "objectID": "medias.html#ils-en-parlent",
+    "href": "medias.html#ils-en-parlent",
+    "title": "Dans les médias",
+    "section": "Ils en parlent",
+    "text": "Ils en parlent\n\n\nCRFS IDEMS International inscrit dans le catalogue d’innovations techniques du programme CRFS de la Fondation McKnight notre travail avec The Raffaella Foundation : « From Invisible Diversity to Targeted Interventions: A Gendered Participatory Diagnostic for Climate Resilience in Niger ».\nsept. 2026 Tropentag, Université de Göttingen : programme de l’atelier DATAR + R et résumé de la communication sur l’amarante.\nnov. 2025 IHPST, Université Paris 1 : annonce de la soutenance de ma thèse de philosophie.\nnov. 2024 FAO, Mountain Partnership : compte rendu de l’école d’été GROW 2024, qui me compte parmi les intervenants.\njuil. 2023 SUSTLIVES : rencontre avec le président de l’Université Joseph Ki-Zerbo, Ouagadougou.\njuil. 2022 SUSTLIVES : rencontres institutionnelles et assemblées villageoises au Burkina Faso, où je représentais l’Alliance Bioversity–CIAT."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Abdel Kader Naino Jika",
+    "section": "",
+    "text": "Courriel · ORCID · ResearchGate · GitHub · CV\n\n\nJe suis Maître-Assistant CAMES en génétique et amélioration des plantes à la Faculté d’Agronomie de l’Université Abdou Moumouni de Niamey, et coordonnateur adjoint du Centre Régional d’Enseignement Spécialisé en Agriculture (CRESA). Je coordonne la composante Niger d’un projet de la Fondation McKnight sur l’agrobiodiversité et l’adaptation au climat, et j’assure la coordination technique et scientifique de la composante de notre université d’un projet du Traité international sur les ressources phytogénétiques (FAO), en lien direct avec l’Alliance Bioversity International–CIAT. Je conseille aussi The Raffaella Foundation pour l’éducation et la diversité en Afrique de l’Ouest.\nAvec nos étudiants, les organisations paysannes et nos partenaires, nous cherchons à comprendre comment se forme, se maintient et se perd l’agrobiodiversité sahélienne, et à développer avec les agriculteurs des méthodes de conservation, de sélection et de valorisation des ressources génétiques adaptées aux systèmes pluviaux à faibles intrants. Nous avons montré que la structure génétique du mil du bassin du lac Tchad suit les frontières entre groupes ethnolinguistiques (Heredity, 2017). Nous travaillons aujourd’hui sur les espèces négligées et sous-utilisées (voandzou, amarante, fonio, sésame, soja, oseille, gombo, etc.), sur l’agroécologie et la sélection participative, et sur la génomique d’Acacia senegal (2026).\nLes données de terrain de ces cultures respectent rarement les hypothèses des méthodes classiques : erreurs non normales, groupes inégaux, variances hétérogènes, petits échantillons. Nous cherchons celles qui restent justes dans ces conditions et, quand aucune ne convient, nous en proposons (PLoS ONE, 2025).\nJ’ai aussi soutenu une thèse de philosophie des sciences. Elle me sert à vérifier ce que nos méthodes permettent réellement de conclure, et à définir avant de mesurer : qu’est-ce qu’une variété paysanne, une population, un groupe ? Ce que la philosophie apporte à ce travail →"
+  },
+  {
+    "objectID": "index.html#à-découvrir",
+    "href": "index.html#à-découvrir",
+    "title": "Abdel Kader Naino Jika",
+    "section": "À découvrir",
+    "text": "À découvrir\n\n\nVidéo Même espèce, ADN différent : la génétique des gommiers du Niger en deux minutes et demie.\nOutil Scripts R ouverts pour vérifier qu’une classification phénotypique trouve des groupes réels, et pas des artefacts.\nMéthode Notre diagnostic participatif et genré de l’agrobiodiversité, conduit au Niger avec The Raffaella Foundation, figure au catalogue d’innovations techniques d’IDEMS International.\nCours Les lois de Mendel en vidéo, avec des exemples du Niger, et les programmes de cinq cours."
+  },
+  {
+    "objectID": "index.html#travailler-avec-nous",
+    "href": "index.html#travailler-avec-nous",
+    "title": "Abdel Kader Naino Jika",
+    "section": "Travailler avec nous",
+    "text": "Travailler avec nous\nNous sommes ouverts aux collaborations scientifiques, aux projets communs et à l’accueil d’étudiants, en particulier sur :\n\nl’évaluation des variétés paysannes au Niger : essais en station et chez les producteurs, sélection participative, essais « mère » et « bébé », avec les organisations paysannes et le CRESA ;\nle diagnostic participatif et genré de l’agrobiodiversité avec l’outil DATAR : conception des enquêtes, formation des équipes, analyse et restitution ;\nl’analyse de données difficiles : choix et vérification des méthodes, classification phénotypique, scripts R ouverts ;\nla caractérisation des ressources génétiques des espèces négligées et sous-utilisées, de la description agromorphologique à la génétique des populations ;\nla formation en biostatistique, en génétique et en évaluation de l’agrobiodiversité, en français ou en anglais.\n\nÉcrivez-moi · nos projets · nos outils"
+  },
+  {
+    "objectID": "index.html#actualités",
+    "href": "index.html#actualités",
+    "title": "Abdel Kader Naino Jika",
+    "section": "Actualités",
+    "text": "Actualités\n\n\nnov. 2026 Deux articles sur la génomique d’Acacia senegal au Niger, avec la Faculté des sciences et techniques de l’Université Abdou Moumouni et l’IRD : Genetic Resources and Crop Evolution et Tree Genetics & Genomes.\noct. 2026 Renouvellement de la composante Université Abdou Moumouni du projet BSF jusqu’en septembre 2027 ; article publié dans F1000Research, en attente d’évaluation ouverte, sur la dispersion des performances des algorithmes de classification.\n2026 Collecte et évaluation participative de variétés paysannes de gombo et d’oseille au Niger, avec SWISSAID et le FiBL (projet CROPS4HD).\nsept. 2026 Atelier « From field data to programme decisions » (DATAR + R) et communication sur l’amarante à Tropentag, Université de Göttingen.\naoût 2026 Conférence sur les enjeux de l’agriculture à l’Institut 2iE, programme de bourses de la Fondation Mastercard.\ndéc. 2025 Article dans PLoS ONE sur les limites des algorithmes de classification phénotypique, avec un outil de diagnostic libre.\nnov. 2025 Soutenance de ma thèse de philosophie à l’Université Paris 1 Panthéon-Sorbonne.\noct. 2025 Trois textes en auteur unique dans les actes d’AGROSYM 2025 (Bosnie-Herzégovine), sur le moringa, le voandzou et les arbres sahéliens.\nmars 2025 Atelier international DATAR à Niamey : organisation et deux interventions.\n\nToutes les interventions publiques →\n\nDernière mise à jour : 20 décembre 2026"
+  },
+  {
+    "objectID": "encadrement.html",
+    "href": "encadrement.html",
+    "title": "Encadrement",
+    "section": "",
+    "text": "Les mémoires de master sont une part importante de notre recherche : une grande partie des essais sur les cultures négligées du Niger a d’abord été conduite par des étudiants, en station et chez les producteurs. J’encadre aussi des étudiants de licence, qui ne sont pas listés ici."
+  },
+  {
+    "objectID": "encadrement.html#en-cours",
+    "href": "encadrement.html#en-cours",
+    "title": "Encadrement",
+    "section": "En cours",
+    "text": "En cours\nMémoires de master coencadrés, 2026. Les intitulés sont des sujets de recherche, pas encore les titres définitifs des mémoires.\n\n\n2026 Yahaya Nafiou Hadiza. Caractérisation agromorphologique et évaluation participative de la diversité du soja (Glycine max) au Niger.\n2026 Halidou Hassane Tissadjatou. Caractérisation agromorphologique et évaluation participative des variétés paysannes d’oseille de Guinée (Hibiscus sabdariffa) au Niger.\n2026 Yacouba Souleymane Zeinabou. Caractérisation agromorphologique et évaluation participative des variétés paysannes de gombo au Niger.\n2026 Idrissa Foni Aïchatou. Évaluation des mélanges variétaux de mil et des associations mil-légumineuses en conditions pluviales au Niger."
+  },
+  {
+    "objectID": "encadrement.html#mémoires-soutenus",
+    "href": "encadrement.html#mémoires-soutenus",
+    "title": "Encadrement",
+    "section": "Mémoires soutenus",
+    "text": "Mémoires soutenus\n\n\nnov. 2026 Assoumane Abdou Yacine. Étude agromorphologique de seize génotypes de sorgho et de leur résistance à Striga hermonthica.\nsept. 2026 Yacoubou Siddo Abdoul Hayou. Caractérisation agronomique de trente écotypes de fonio : approche participative en milieu paysan sur le site de Kankandi (Niger).\nfévr. 2026 Moussa Boukari Harissou (coencadrement). Évaluation des performances agronomiques de vingt écotypes de voandzou par la sélection végétale participative en milieu paysan, commune rurale de Kankandi.\nfévr. 2026 Ibrahim Issaka. Évaluation des performances agronomiques de trente écotypes de fonio en station expérimentale, Faculté d’Agronomie.\nsept. 2025 Elhadji Soumaila Rabiou (coencadrement). Évaluation des performances agronomiques de quelques écotypes d’amarante en station de recherche.\naoût 2024 Hassane Djibo Bassirou. Évaluation des performances agronomiques de vingt variétés de voandzou par la sélection végétale participative en milieu paysan.\njuin 2023 Philippe Banazaro. Profilage des agriculteurs gardiens de variétés traditionnelles de céréales et légumineuses, diversité variétale et initiatives locales de conservation dans quatre provinces du Burkina Faso.\njuin 2023 Maïmounata Bâ. Caractérisation des agriculteurs gardiens de semences traditionnelles de voandzou et d’oseille de Guinée pour des initiatives locales de conservation dans quatre provinces du Burkina Faso. Ces deux mémoires ont donné un article commun (AGROFOR, 2023)."
+  },
+  {
+    "objectID": "encadrement.html#autres-mémoires-et-stages-encadrés",
+    "href": "encadrement.html#autres-mémoires-et-stages-encadrés",
+    "title": "Encadrement",
+    "section": "Autres mémoires et stages encadrés",
+    "text": "Autres mémoires et stages encadrés\nL’année indiquée est celle du mémoire ou du stage, pas nécessairement celle de la soutenance.\n\n\n2025 Hachimou Sabo Mahaman Rabiou (coencadrement). Caractérisation agronomique de huit morphotypes de voandzou (Vigna subterranea) cultivés au Niger.\n2023 Alhassane Gousmane Ahmed. Influence des dates de semis sur la floraison et les performances agronomiques de huit morphotypes de voandzou au Niger.\n2022–2023 Hamma Amadou Diawara Souleymane. Système d’information sur les marchés agricoles du Niger : l’expérience du RECA.\n2017 Baptiste Rouger (stage de master). Analyse de sensibilité du modèle CropMetaPop, publiée ensuite dans Ecological Modelling (2022).\n2015 Souley Basso Abdoul Nasser. Influence des dates de semis et de la photopériode sur la phénologie d’une gamme de variétés de mil (Pennisetum glaucum) du Niger au CERRA de Tahoua.\n2013–2014 Djibo Moussa Issiakou. Effet des dates de semis et de la photopériode sur une gamme de variétés de mil (Pennisetum glaucum) au CERRA de Maradi.\n2013 Abdou Bachir. Influence des dates de semis et du photopériodisme sur la phénologie d’une gamme de génotypes de mil local dans le département de Gaya (Niger)."
+  },
+  {
+    "objectID": "cours/genetique-formelle/index.html",
+    "href": "cours/genetique-formelle/index.html",
+    "title": "Génétique formelle",
+    "section": "",
+    "text": "← Tous les cours"
+  },
+  {
+    "objectID": "cours/genetique-formelle/index.html#pourquoi-ce-cours",
+    "href": "cours/genetique-formelle/index.html#pourquoi-ce-cours",
+    "title": "Génétique formelle",
+    "section": "Pourquoi ce cours",
+    "text": "Pourquoi ce cours\nUn producteur de Dosso sème les graines d’une seule belle panicule de mil. À la récolte, les plantes ne se ressemblent pas. Pourquoi des plantes issues d’une même mère sont-elles différentes ? Toute amélioration des semences repose sur les règles de la transmission des caractères : prévoir combien de niébés résistants au Striga apparaîtront dans une descendance, ou choisir un taureau Azawak pour la production de lait de ses filles."
+  },
+  {
+    "objectID": "cours/genetique-formelle/index.html#ce-que-vous-saurez-faire",
+    "href": "cours/genetique-formelle/index.html#ce-que-vous-saurez-faire",
+    "title": "Génétique formelle",
+    "section": "Ce que vous saurez faire",
+    "text": "Ce que vous saurez faire\n\nÉcrire un croisement et prévoir les proportions attendues en F1, en F2 et en croisement-test.\nVérifier par un test du χ² si des effectifs observés sont compatibles avec un modèle génétique.\nReconnaître dominance incomplète, codominance, allèle létal et épistasie dans un rapport de F2.\nDécrire l’ADN et l’ARN, la réplication, la transcription, la traduction, et lire le code génétique.\nExpliquer la régulation des gènes chez les bactéries (opérons lactose et tryptophane).\nDistinguer gènes indépendants et gènes liés, et construire une carte génétique à trois points.\nReconnaître un caractère lié au sexe, influencé ou limité par le sexe."
+  },
+  {
+    "objectID": "cours/genetique-formelle/index.html#public-et-prérequis",
+    "href": "cours/genetique-formelle/index.html#public-et-prérequis",
+    "title": "Génétique formelle",
+    "section": "Public et prérequis",
+    "text": "Public et prérequis\nÉtudiants de première année de la Licence Agronomie (plus de sept cents par promotion), et toute personne qui veut reprendre les bases de la génétique avec des exemples du Sahel.\nAvant le cours : Les sciences de la vie et de la Terre du lycée (cellule, mitose, méiose) et le calcul des fractions et des pourcentages."
+  },
+  {
+    "objectID": "cours/genetique-formelle/index.html#organisation",
+    "href": "cours/genetique-formelle/index.html#organisation",
+    "title": "Génétique formelle",
+    "section": "Organisation",
+    "text": "Organisation\nSept séances de cours de 2 h, trois séances de travaux dirigés de 2 h (mil, sorgho, niébé, zébu Azawak, poule du Niger) et vingt heures de travail personnel. Un fascicule reprend tout le cours ; des vidéos réalisées pour ce cours l’accompagnent."
+  },
+  {
+    "objectID": "cours/genetique-formelle/index.html#programme",
+    "href": "cours/genetique-formelle/index.html#programme",
+    "title": "Génétique formelle",
+    "section": "Programme",
+    "text": "Programme\n\n\nLa transmission des caractères\n\nChapitre 0 Introduction : pourquoi un agronome a besoin de la génétique\nChapitre 1 Les lois de Mendel et le mode d’action des gènes vidéo\n\n\n\nDu gène à la protéine\n\nChapitre 2 Le matériel héréditaire : acides nucléiques, réplication, synthèse des protéines et code génétique\nChapitre 3 Structure et fonctionnement du gène chez les procaryotes et les eucaryotes\nChapitre 4 Régulation de l’expression des gènes chez les bactéries : opérons lactose et tryptophane\n\n\n\nRecombinaison et sexualité\n\nChapitre 5 La recombinaison génétique chez les procaryotes et les eucaryotes ; gènes liés et cartes génétiques\nChapitre 6 Génétique et sexualité : déterminisme du sexe, hérédité liée au sexe\n\n\n\nDiaporamas, fascicules et exercices seront mis en ligne chapitre par chapitre."
+  },
+  {
+    "objectID": "cours/genetique-formelle/chapitre-05.html",
+    "href": "cours/genetique-formelle/chapitre-05.html",
+    "title": "Chapitre 5. La recombinaison génétique chez les procaryotes et les eucaryotes ; gènes liés et cartes génétiques",
+    "section": "",
+    "text": "← Génétique formelle\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Chapitre 4 · Sommaire du cours · Chapitre 6 →"
+  },
+  {
+    "objectID": "cours/genetique-formelle/chapitre-03.html",
+    "href": "cours/genetique-formelle/chapitre-03.html",
+    "title": "Chapitre 3. Structure et fonctionnement du gène chez les procaryotes et les eucaryotes",
+    "section": "",
+    "text": "← Génétique formelle\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Chapitre 2 · Sommaire du cours · Chapitre 4 →"
+  },
+  {
+    "objectID": "cours/genetique-formelle/chapitre-01.html",
+    "href": "cours/genetique-formelle/chapitre-01.html",
+    "title": "Chapitre 1. Les lois de Mendel et le mode d’action des gènes",
+    "section": "",
+    "text": "← Génétique formelle"
+  },
+  {
+    "objectID": "cours/genetique-formelle/chapitre-01.html#au-programme",
+    "href": "cours/genetique-formelle/chapitre-01.html#au-programme",
+    "title": "Chapitre 1. Les lois de Mendel et le mode d’action des gènes",
+    "section": "Au programme",
+    "text": "Au programme\n\nMonohybridisme et dihybridisme\nProbabilités et test du χ²\nDominance, létalité, épistasie, polygénie"
+  },
+  {
+    "objectID": "cours/genetique-formelle/chapitre-01.html#vidéos",
+    "href": "cours/genetique-formelle/chapitre-01.html#vidéos",
+    "title": "Chapitre 1. Les lois de Mendel et le mode d’action des gènes",
+    "section": "Vidéos",
+    "text": "Vidéos\n\n\n\n\nLes lois de Mendel (1) : un caractère, deux formes · 9 min\n\n\n\n\n\nLes lois de Mendel (2) : deux caractères, et le test du χ² · 14 min\n\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Chapitre 0 · Sommaire du cours · Chapitre 2 →"
+  },
+  {
+    "objectID": "cours/biostatistique/module-20.html",
+    "href": "cours/biostatistique/module-20.html",
+    "title": "Module 20. Communiquer, intégrité scientifique et synthèse",
+    "section": "",
+    "text": "← Biostatistique : les bases théoriques\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Module 19 · Sommaire du cours"
+  },
+  {
+    "objectID": "cours/biostatistique/module-18.html",
+    "href": "cours/biostatistique/module-18.html",
+    "title": "Module 18. Données spatiales et temporelles",
+    "section": "",
+    "text": "← Biostatistique : les bases théoriques\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Module 17 · Sommaire du cours · Module 19 →"
+  },
+  {
+    "objectID": "cours/biostatistique/module-16.html",
+    "href": "cours/biostatistique/module-16.html",
+    "title": "Module 16. Analyses multivariées et classification",
+    "section": "",
+    "text": "← Biostatistique : les bases théoriques\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Module 15 · Sommaire du cours · Module 17 →"
+  },
+  {
+    "objectID": "cours/biostatistique/module-14.html",
+    "href": "cours/biostatistique/module-14.html",
+    "title": "Module 14. Modèles mixtes et mesures répétées",
+    "section": "",
+    "text": "← Biostatistique : les bases théoriques\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Module 13 · Sommaire du cours · Module 15 →"
+  },
+  {
+    "objectID": "cours/biostatistique/module-12.html",
+    "href": "cours/biostatistique/module-12.html",
+    "title": "Module 12. Corrélation et régression",
+    "section": "",
+    "text": "← Biostatistique : les bases théoriques\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Module 11 · Sommaire du cours · Module 13 →"
+  },
+  {
+    "objectID": "cours/biostatistique/module-10.html",
+    "href": "cours/biostatistique/module-10.html",
+    "title": "Module 10. L’analyse de variance et les comparaisons de moyennes",
+    "section": "",
+    "text": "← Biostatistique : les bases théoriques\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Module 9 · Sommaire du cours · Module 11 →"
+  },
+  {
+    "objectID": "cours/biostatistique/module-08.html",
+    "href": "cours/biostatistique/module-08.html",
+    "title": "Module 8. Comparer deux groupes ; proportions et tableaux",
+    "section": "",
+    "text": "← Biostatistique : les bases théoriques\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Module 7 · Sommaire du cours · Module 9 →"
+  },
+  {
+    "objectID": "cours/biostatistique/module-06.html",
+    "href": "cours/biostatistique/module-06.html",
+    "title": "Module 6. Échantillonnage et estimation",
+    "section": "",
+    "text": "← Biostatistique : les bases théoriques\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Module 5 · Sommaire du cours · Module 7 →"
+  },
+  {
+    "objectID": "cours/biostatistique/module-04.html",
+    "href": "cours/biostatistique/module-04.html",
+    "title": "Module 4. Probabilités : le langage de l’incertitude",
+    "section": "",
+    "text": "← Biostatistique : les bases théoriques\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Module 3 · Sommaire du cours · Module 5 →"
+  },
+  {
+    "objectID": "cours/biostatistique/module-02.html",
+    "href": "cours/biostatistique/module-02.html",
+    "title": "Module 2. Données, variables et qualité de la mesure",
+    "section": "",
+    "text": "← Biostatistique : les bases théoriques\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Module 1 · Sommaire du cours · Module 3 →"
+  },
+  {
+    "objectID": "cours/biostatistique/index.html",
+    "href": "cours/biostatistique/index.html",
+    "title": "Biostatistique : les bases théoriques",
+    "section": "",
+    "text": "← Tous les cours"
+  },
+  {
+    "objectID": "cours/biostatistique/index.html#pourquoi-ce-cours",
+    "href": "cours/biostatistique/index.html#pourquoi-ce-cours",
+    "title": "Biostatistique : les bases théoriques",
+    "section": "Pourquoi ce cours",
+    "text": "Pourquoi ce cours\nLes projets, les bailleurs et les revues exigent des analyses correctes et des résultats vérifiables. Une conclusion fausse a un coût réel : une variété recommandée à tort, un intrant que les producteurs paient pour rien. Même sans faire soi-même les analyses, il faut savoir lire celles des autres et juger si elles tiennent."
+  },
+  {
+    "objectID": "cours/biostatistique/index.html#ce-que-vous-saurez-faire",
+    "href": "cours/biostatistique/index.html#ce-que-vous-saurez-faire",
+    "title": "Biostatistique : les bases théoriques",
+    "section": "Ce que vous saurez faire",
+    "text": "Ce que vous saurez faire\n\nTransformer une question agronomique en hypothèse testable, puis en dispositif d’essai ou d’enquête.\nChoisir le modèle adapté au plan d’expérience et à la nature de la variable mesurée.\nLire une sortie de logiciel, un tableau ou un graphique statistique, et en repérer les failles.\nDistinguer significativité, taille de l’effet, incertitude et pertinence agronomique.\nRédiger un résultat juste, et juger celui d’un article ou d’un rapport."
+  },
+  {
+    "objectID": "cours/biostatistique/index.html#public-et-prérequis",
+    "href": "cours/biostatistique/index.html#public-et-prérequis",
+    "title": "Biostatistique : les bases théoriques",
+    "section": "Public et prérequis",
+    "text": "Public et prérequis\nÉtudiants des masters Phytotechnie, Protection des végétaux, Protection de l’environnement et amélioration des systèmes agraires sahéliens (CRESA) et du Centre d’excellence régional sur les productions pastorales (CERPP). Le cours sert aussi aux encadrants de mémoires.\nAvant le cours : La statistique descriptive de licence et des mathématiques simples. Aucune connaissance de R n’est demandée : la pratique sous R fait l’objet d’un cours d’application qui reprend les mêmes modules."
+  },
+  {
+    "objectID": "cours/biostatistique/index.html#organisation",
+    "href": "cours/biostatistique/index.html#organisation",
+    "title": "Biostatistique : les bases théoriques",
+    "section": "Organisation",
+    "text": "Organisation\nChaque module part d’un problème de terrain (un essai de mil, un comptage de pucerons, une enquête d’exploitations), donne l’intuition avant la formule, fait un petit calcul à la main, lit une sortie de logiciel et finit sur les idées fausses les plus fréquentes. Les plans d’expérience précèdent l’analyse de variance, parce qu’on ne choisit pas une analyse : on la déduit du dispositif."
+  },
+  {
+    "objectID": "cours/biostatistique/index.html#programme",
+    "href": "cours/biostatistique/index.html#programme",
+    "title": "Biostatistique : les bases théoriques",
+    "section": "Programme",
+    "text": "Programme\n\n\nLes fondements\n\nModule 1 La démarche scientifique et la place de la statistique\nModule 2 Données, variables et qualité de la mesure\nModule 3 Décrire les données : indicateurs et graphiques\nModule 4 Probabilités : le langage de l’incertitude\nModule 5 Les lois de probabilité utiles à l’agronome\nModule 6 Échantillonnage et estimation\nModule 7 Les tests d’hypothèses\nModule 8 Comparer deux groupes ; proportions et tableaux\nModule 9 Les plans d’expérience\n\n\n\nLes modèles et leurs usages\n\nModule 10 L’analyse de variance et les comparaisons de moyennes\nModule 11 Essais factoriels, interaction, parcelles divisées\nModule 12 Corrélation et régression\nModule 13 Modèles linéaires généralisés : comptages et proportions\nModule 14 Modèles mixtes et mesures répétées\nModule 15 Génétique quantitative : variances et héritabilité\nModule 16 Analyses multivariées et classification\nModule 17 Interaction génotype × milieu\nModule 18 Données spatiales et temporelles\nModule 19 Enquêtes et données socio-économiques\nModule 20 Communiquer, intégrité scientifique et synthèse\n\n\n\nDiaporamas, fascicules et exercices seront mis en ligne chapitre par chapitre."
+  },
+  {
+    "objectID": "cours/biologie-vegetale-genie-rural/partie-02.html",
+    "href": "cours/biologie-vegetale-genie-rural/partie-02.html",
+    "title": "Partie 2. Classer les végétaux",
+    "section": "",
+    "text": "← Biologie végétale : les bases"
+  },
+  {
+    "objectID": "cours/biologie-vegetale-genie-rural/partie-02.html#au-programme",
+    "href": "cours/biologie-vegetale-genie-rural/partie-02.html#au-programme",
+    "title": "Partie 2. Classer les végétaux",
+    "section": "Au programme",
+    "text": "Au programme\n\nNommer une plante : la nomenclature binomiale\nLes rangs de la classification\nThallophytes et Cormophytes, Cryptogames et Phanérogames\nAlgues ; cyanobactéries et champignons, qui ne sont pas des végétaux\nGymnospermes et Angiospermes\nMonocotylédones et Dicotylédones\nLes familles d’Angiospermes à connaître au Sahel\n\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Partie 1 · Sommaire du cours · Partie 3 →"
+  },
+  {
+    "objectID": "cours/biologie-vegetale-genie-rural/index.html",
+    "href": "cours/biologie-vegetale-genie-rural/index.html",
+    "title": "Biologie végétale : les bases",
+    "section": "",
+    "text": "← Tous les cours"
+  },
+  {
+    "objectID": "cours/biologie-vegetale-genie-rural/index.html#pourquoi-ce-cours",
+    "href": "cours/biologie-vegetale-genie-rural/index.html#pourquoi-ce-cours",
+    "title": "Biologie végétale : les bases",
+    "section": "Pourquoi ce cours",
+    "text": "Pourquoi ce cours\nLes ouvrages du génie rural touchent tous aux plantes : un puits alimente un jardin, un magasin conserve des graines, une haie protège un champ contre le vent. Pourquoi un jardin arrosé avec une eau trop salée dépérit-il alors que le sol reste humide ? La réponse se trouve dans la cellule végétale."
+  },
+  {
+    "objectID": "cours/biologie-vegetale-genie-rural/index.html#ce-que-vous-saurez-faire",
+    "href": "cours/biologie-vegetale-genie-rural/index.html#ce-que-vous-saurez-faire",
+    "title": "Biologie végétale : les bases",
+    "section": "Ce que vous saurez faire",
+    "text": "Ce que vous saurez faire\n\nDessiner et annoter une cellule végétale et dire ce qui la distingue d’une cellule animale.\nExpliquer la turgescence et la plasmolyse, et pourquoi une plante arrosée à l’eau salée fane dans un sol humide.\nÉcrire correctement le nom scientifique d’une plante et la placer dans la classification.\nReconnaître sur le terrain les familles de plantes cultivées au Sahel.\nNommer les tissus végétaux et distinguer le xylème, qui conduit l’eau, du phloème, qui conduit les sucres."
+  },
+  {
+    "objectID": "cours/biologie-vegetale-genie-rural/index.html#public-et-prérequis",
+    "href": "cours/biologie-vegetale-genie-rural/index.html#public-et-prérequis",
+    "title": "Biologie végétale : les bases",
+    "section": "Public et prérequis",
+    "text": "Public et prérequis\nÉtudiants de première année de la Licence professionnelle Génie rural. Le cours est conçu pour un grand amphithéâtre.\nAvant le cours : Les sciences de la vie et de la Terre du lycée. Aucune connaissance de botanique n’est supposée."
+  },
+  {
+    "objectID": "cours/biologie-vegetale-genie-rural/index.html#organisation",
+    "href": "cours/biologie-vegetale-genie-rural/index.html#organisation",
+    "title": "Biologie végétale : les bases",
+    "section": "Organisation",
+    "text": "Organisation\nTrois parties, chacune ouverte par une énigme du quotidien et close par un encadré « À retenir ». Deux expériences à refaire chez soi : le concombre et le sel, l’eau colorée qui monte dans la tige."
+  },
+  {
+    "objectID": "cours/biologie-vegetale-genie-rural/index.html#programme",
+    "href": "cours/biologie-vegetale-genie-rural/index.html#programme",
+    "title": "Biologie végétale : les bases",
+    "section": "Programme",
+    "text": "Programme\n\n\nPartie 1 La cellule végétale\nPartie 2 Classer les végétaux\nPartie 3 Les tissus végétaux\n\n\nDiaporamas, fascicules et exercices seront mis en ligne chapitre par chapitre."
+  },
+  {
+    "objectID": "cours/biologie-vegetale/chapitre-12.html",
+    "href": "cours/biologie-vegetale/chapitre-12.html",
+    "title": "Chapitre 12. La multiplication végétative",
+    "section": "",
+    "text": "← Biologie végétale\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Chapitre 11 · Sommaire du cours"
+  },
+  {
+    "objectID": "cours/biologie-vegetale/chapitre-10.html",
+    "href": "cours/biologie-vegetale/chapitre-10.html",
+    "title": "Chapitre 10. La fleur et l’inflorescence",
+    "section": "",
+    "text": "← Biologie végétale"
+  },
+  {
+    "objectID": "cours/biologie-vegetale/chapitre-10.html#au-programme",
+    "href": "cours/biologie-vegetale/chapitre-10.html#au-programme",
+    "title": "Chapitre 10. La fleur et l’inflorescence",
+    "section": "Au programme",
+    "text": "Au programme\n\nTP 4 : dissection d’une fleur et formule florale\n\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Chapitre 9 · Sommaire du cours · Chapitre 11 →"
+  },
+  {
+    "objectID": "cours/biologie-vegetale/chapitre-08.html",
+    "href": "cours/biologie-vegetale/chapitre-08.html",
+    "title": "Chapitre 8. Les tissus végétaux",
+    "section": "",
+    "text": "← Biologie végétale"
+  },
+  {
+    "objectID": "cours/biologie-vegetale/chapitre-08.html#au-programme",
+    "href": "cours/biologie-vegetale/chapitre-08.html#au-programme",
+    "title": "Chapitre 8. Les tissus végétaux",
+    "section": "Au programme",
+    "text": "Au programme\n\nTP 3 : coupes de tige et de racine colorées au carmin-vert\n\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Chapitre 7 · Sommaire du cours · Chapitre 9 →"
+  },
+  {
+    "objectID": "cours/biologie-vegetale/chapitre-06.html",
+    "href": "cours/biologie-vegetale/chapitre-06.html",
+    "title": "Chapitre 6. Les Gymnospermes : l’invention de la graine",
+    "section": "",
+    "text": "← Biologie végétale\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Chapitre 5 · Sommaire du cours · Chapitre 7 →"
+  },
+  {
+    "objectID": "cours/biologie-vegetale/chapitre-04.html",
+    "href": "cours/biologie-vegetale/chapitre-04.html",
+    "title": "Chapitre 4. Les Bryophytes : les premières plantes terrestres",
+    "section": "",
+    "text": "← Biologie végétale\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Chapitre 3 · Sommaire du cours · Chapitre 5 →"
+  },
+  {
+    "objectID": "cours/biologie-vegetale/chapitre-02.html",
+    "href": "cours/biologie-vegetale/chapitre-02.html",
+    "title": "Chapitre 2. La classification du monde végétal",
+    "section": "",
+    "text": "← Biologie végétale\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Chapitre 1 · Sommaire du cours · Chapitre 3 →"
+  },
+  {
+    "objectID": "cours/biologie-vegetale/chapitre-00.html",
+    "href": "cours/biologie-vegetale/chapitre-00.html",
+    "title": "Chapitre 0. Introduction : pourquoi un agronome étudie les plantes",
+    "section": "",
+    "text": "← Biologie végétale\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\nSommaire du cours · Chapitre 1 →"
+  },
+  {
+    "objectID": "cours/agrobiodiversite/partie-05.html",
+    "href": "cours/agrobiodiversite/partie-05.html",
+    "title": "Partie 5. Les aspects juridiques : droits d’accès aux ressources génétiques",
+    "section": "",
+    "text": "← Agrobiodiversité : caractérisation et conservation des ressources génétiques"
+  },
+  {
+    "objectID": "cours/agrobiodiversite/partie-05.html#au-programme",
+    "href": "cours/agrobiodiversite/partie-05.html#au-programme",
+    "title": "Partie 5. Les aspects juridiques : droits d’accès aux ressources génétiques",
+    "section": "Au programme",
+    "text": "Au programme\n\nDu patrimoine commun de l’humanité au brevet : ADPIC, directive 98/44/CE\nLa Convention sur la diversité biologique (Rio, 1992)\nTIRPAA, Protocole de Nagoya, droits des agriculteurs, protection des variétés ; le débat sur les OGM\n\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Partie 4 · Sommaire du cours · Partie 6 →"
+  },
+  {
+    "objectID": "cours/agrobiodiversite/partie-03.html",
+    "href": "cours/agrobiodiversite/partie-03.html",
+    "title": "Partie 3. La caractérisation des ressources génétiques",
+    "section": "",
+    "text": "← Agrobiodiversité : caractérisation et conservation des ressources génétiques"
+  },
+  {
+    "objectID": "cours/agrobiodiversite/partie-03.html#au-programme",
+    "href": "cours/agrobiodiversite/partie-03.html#au-programme",
+    "title": "Partie 3. La caractérisation des ressources génétiques",
+    "section": "Au programme",
+    "text": "Au programme\n\nIdentification, collecte, données de passeport, caractérisation morphologique et moléculaire\nL’inventaire de la diversité à la ferme : enquêtes, groupes de discussion séparés par genre, noms locaux\nÉtude de cas : 281 accessions de mil d’Afrique de l’Ouest et du Centre\nÉtude de cas : mil sauvage et mil cultivé au Niger, 25 microsatellites\nÉtude de cas : diversité et différenciation du fonio en Afrique de l’Ouest\nÉtude de cas : Acacia senegal, des sous-espèces à la structure génétique des populations du Niger\nLire les résultats : richesse allélique, diversité génique, Fst, structure"
+  },
+  {
+    "objectID": "cours/agrobiodiversite/partie-03.html#vidéo",
+    "href": "cours/agrobiodiversite/partie-03.html#vidéo",
+    "title": "Partie 3. La caractérisation des ressources génétiques",
+    "section": "Vidéo",
+    "text": "Vidéo\n\n\n\n\nMême espèce, ADN différent : la génétique des gommiers du Niger · 2 min 36\n\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Partie 2 · Sommaire du cours · Partie 4 →"
+  },
+  {
+    "objectID": "cours/agrobiodiversite/partie-01.html",
+    "href": "cours/agrobiodiversite/partie-01.html",
+    "title": "Partie 1. Concepts et définitions",
+    "section": "",
+    "text": "← Agrobiodiversité : caractérisation et conservation des ressources génétiques"
+  },
+  {
+    "objectID": "cours/agrobiodiversite/partie-01.html#au-programme",
+    "href": "cours/agrobiodiversite/partie-01.html#au-programme",
+    "title": "Partie 1. Concepts et définitions",
+    "section": "Au programme",
+    "text": "Au programme\n\nLa biodiversité, de Rosen (1985) à la conférence de Rio (1992)\nDiversité spécifique, génétique, des écosystèmes et diversité culturelle\nAgrobiodiversité, ressources phytogénétiques, variétés locales et espèces négligées (voandzou, oseille de Guinée, fonio, amarante)\nAgrobiodiversité et agroécologie\n\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\nSommaire du cours · Partie 2 →"
+  },
+  {
+    "objectID": "cours/agrobiodiversite/index.html",
+    "href": "cours/agrobiodiversite/index.html",
+    "title": "Agrobiodiversité : caractérisation et conservation des ressources génétiques",
+    "section": "",
+    "text": "← Tous les cours"
+  },
+  {
+    "objectID": "cours/agrobiodiversite/index.html#pourquoi-ce-cours",
+    "href": "cours/agrobiodiversite/index.html#pourquoi-ce-cours",
+    "title": "Agrobiodiversité : caractérisation et conservation des ressources génétiques",
+    "section": "Pourquoi ce cours",
+    "text": "Pourquoi ce cours\nLa diversité génétique des plantes cultivées est ce qui leur permet de s’adapter. Elle est mal connue et inégalement protégée : au Niger, les mils cultivés sont moins diversifiés que les mils sauvages qui poussent à côté d’eux, et une grande partie des variétés locales n’existe que dans un seul terroir. Une partie des exemples vient de nos recherches au Niger et au Burkina Faso, sur le mil, le voandzou, l’oseille de Guinée, l’amarante et Acacia senegal."
+  },
+  {
+    "objectID": "cours/agrobiodiversite/index.html#ce-que-vous-saurez-faire",
+    "href": "cours/agrobiodiversite/index.html#ce-que-vous-saurez-faire",
+    "title": "Agrobiodiversité : caractérisation et conservation des ressources génétiques",
+    "section": "Ce que vous saurez faire",
+    "text": "Ce que vous saurez faire\n\nDéfinir biodiversité, agrobiodiversité, ressources génétiques, variété locale et espèce négligée et sous-utilisée.\nExpliquer comment reproduction, dérive, flux de gènes, sélection et circulation des semences façonnent la diversité d’une culture.\nLire de façon critique une étude agromorphologique ou moléculaire.\nConduire une enquête sur la diversité cultivée, en tenant compte des savoirs des femmes et des hommes.\nComparer conservation ex situ, à la ferme et in situ, et proposer une stratégie qui les combine.\nRetracer le statut juridique des ressources génétiques, du patrimoine commun au partage des avantages.\nDéfendre un choix de gestion sous contrainte de budget et de délai."
+  },
+  {
+    "objectID": "cours/agrobiodiversite/index.html#public-et-prérequis",
+    "href": "cours/agrobiodiversite/index.html#public-et-prérequis",
+    "title": "Agrobiodiversité : caractérisation et conservation des ressources génétiques",
+    "section": "Public et prérequis",
+    "text": "Public et prérequis\nÉtudiants du Master 2 Phytotechnie ; le cours peut aussi servir aux agents des banques de gènes, des services semenciers, des ONG et des projets qui travaillent avec des variétés paysannes.\nAvant le cours : La génétique de base, les notions d’amélioration des plantes du Master 1 et la statistique descriptive."
+  },
+  {
+    "objectID": "cours/agrobiodiversite/index.html#organisation",
+    "href": "cours/agrobiodiversite/index.html#organisation",
+    "title": "Agrobiodiversité : caractérisation et conservation des ressources génétiques",
+    "section": "Organisation",
+    "text": "Organisation\nSix parties appuyées sur des études publiées en Afrique de l’Ouest, une enquête de terrain en binôme chez les jardiniers urbains de Niamey, et une étude de cas finale où quatre groupes défendent quatre stratégies concurrentes pour un même budget."
+  },
+  {
+    "objectID": "cours/agrobiodiversite/index.html#programme",
+    "href": "cours/agrobiodiversite/index.html#programme",
+    "title": "Agrobiodiversité : caractérisation et conservation des ressources génétiques",
+    "section": "Programme",
+    "text": "Programme\n\n\nPartie 1 Concepts et définitions\nPartie 2 Les échelles d’étude de la diversité\nPartie 3 La caractérisation des ressources génétiques vidéo\nPartie 4 La conservation des ressources génétiques\nPartie 5 Les aspects juridiques : droits d’accès aux ressources génétiques\nPartie 6 Les questions posées à la recherche\n\n\nDiaporamas, fascicules et exercices seront mis en ligne chapitre par chapitre."
+  },
+  {
+    "objectID": "cours/agrobiodiversite/partie-02.html",
+    "href": "cours/agrobiodiversite/partie-02.html",
+    "title": "Partie 2. Les échelles d’étude de la diversité",
+    "section": "",
+    "text": "← Agrobiodiversité : caractérisation et conservation des ressources génétiques"
+  },
+  {
+    "objectID": "cours/agrobiodiversite/partie-02.html#au-programme",
+    "href": "cours/agrobiodiversite/partie-02.html#au-programme",
+    "title": "Partie 2. Les échelles d’étude de la diversité",
+    "section": "Au programme",
+    "text": "Au programme\n\nDu gène à l’aire biogéographique\nCe qui façonne la diversité d’une culture : reproduction, dérive, flux de gènes, sélection\nLa diversité gérée par les paysans : village, réseaux d’échange de semences, savoirs des femmes et des hommes\n\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Partie 1 · Sommaire du cours · Partie 3 →"
+  },
+  {
+    "objectID": "cours/agrobiodiversite/partie-04.html",
+    "href": "cours/agrobiodiversite/partie-04.html",
+    "title": "Partie 4. La conservation des ressources génétiques",
+    "section": "",
+    "text": "← Agrobiodiversité : caractérisation et conservation des ressources génétiques"
+  },
+  {
+    "objectID": "cours/agrobiodiversite/partie-04.html#au-programme",
+    "href": "cours/agrobiodiversite/partie-04.html#au-programme",
+    "title": "Partie 4. La conservation des ressources génétiques",
+    "section": "Au programme",
+    "text": "Au programme\n\nPourquoi conserver\nCollections ex situ : banques de gènes, arboretums, in vitro\nGestion dynamique à la ferme : agriculteurs gardiens, banques de semences communautaires\nConservation in situ : aires protégées du Niger et espèces sauvages apparentées\nSystèmes semenciers formel et paysan\nConserver par l’usage : sélection participative, valorisation des espèces négligées\nGestion du territoire et politiques nationales\n\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Partie 3 · Sommaire du cours · Partie 5 →"
+  },
+  {
+    "objectID": "cours/agrobiodiversite/partie-06.html",
+    "href": "cours/agrobiodiversite/partie-06.html",
+    "title": "Partie 6. Les questions posées à la recherche",
+    "section": "",
+    "text": "← Agrobiodiversité : caractérisation et conservation des ressources génétiques"
+  },
+  {
+    "objectID": "cours/agrobiodiversite/partie-06.html#au-programme",
+    "href": "cours/agrobiodiversite/partie-06.html#au-programme",
+    "title": "Partie 6. Les questions posées à la recherche",
+    "section": "Au programme",
+    "text": "Au programme\n\nPratiques, changements globaux, biotechnologies et partage des richesses\nÉtude de cas finale : choisir une stratégie sous contrainte de budget\n\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Partie 5 · Sommaire du cours"
+  },
+  {
+    "objectID": "cours/biologie-vegetale/chapitre-01.html",
+    "href": "cours/biologie-vegetale/chapitre-01.html",
+    "title": "Chapitre 1. La cellule végétale et le cycle de vie",
+    "section": "",
+    "text": "← Biologie végétale"
+  },
+  {
+    "objectID": "cours/biologie-vegetale/chapitre-01.html#au-programme",
+    "href": "cours/biologie-vegetale/chapitre-01.html#au-programme",
+    "title": "Chapitre 1. La cellule végétale et le cycle de vie",
+    "section": "Au programme",
+    "text": "Au programme\n\nTP 1 : observer des cellules végétales vivantes\nTP 2 : mettre en évidence l’amidon et les plastes\n\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Chapitre 0 · Sommaire du cours · Chapitre 2 →"
+  },
+  {
+    "objectID": "cours/biologie-vegetale/chapitre-03.html",
+    "href": "cours/biologie-vegetale/chapitre-03.html",
+    "title": "Chapitre 3. Algues ; champignons et lichens, qui ne sont plus classés parmi les végétaux",
+    "section": "",
+    "text": "← Biologie végétale\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Chapitre 2 · Sommaire du cours · Chapitre 4 →"
+  },
+  {
+    "objectID": "cours/biologie-vegetale/chapitre-05.html",
+    "href": "cours/biologie-vegetale/chapitre-05.html",
+    "title": "Chapitre 5. Les Ptéridophytes : les premières plantes vasculaires",
+    "section": "",
+    "text": "← Biologie végétale\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Chapitre 4 · Sommaire du cours · Chapitre 6 →"
+  },
+  {
+    "objectID": "cours/biologie-vegetale/chapitre-07.html",
+    "href": "cours/biologie-vegetale/chapitre-07.html",
+    "title": "Chapitre 7. Les Angiospermes : caractères généraux et classification",
+    "section": "",
+    "text": "← Biologie végétale\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Chapitre 6 · Sommaire du cours · Chapitre 8 →"
+  },
+  {
+    "objectID": "cours/biologie-vegetale/chapitre-09.html",
+    "href": "cours/biologie-vegetale/chapitre-09.html",
+    "title": "Chapitre 9. L’appareil végétatif : racine, tige, feuille",
+    "section": "",
+    "text": "← Biologie végétale\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Chapitre 8 · Sommaire du cours · Chapitre 10 →"
+  },
+  {
+    "objectID": "cours/biologie-vegetale/chapitre-11.html",
+    "href": "cours/biologie-vegetale/chapitre-11.html",
+    "title": "Chapitre 11. La reproduction sexuée des plantes à fleurs",
+    "section": "",
+    "text": "← Biologie végétale"
+  },
+  {
+    "objectID": "cours/biologie-vegetale/chapitre-11.html#au-programme",
+    "href": "cours/biologie-vegetale/chapitre-11.html#au-programme",
+    "title": "Chapitre 11. La reproduction sexuée des plantes à fleurs",
+    "section": "Au programme",
+    "text": "Au programme\n\nTP 5 : germination épigée et hypogée\n\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Chapitre 10 · Sommaire du cours · Chapitre 12 →"
+  },
+  {
+    "objectID": "cours/biologie-vegetale/index.html",
+    "href": "cours/biologie-vegetale/index.html",
+    "title": "Biologie végétale",
+    "section": "",
+    "text": "← Tous les cours"
+  },
+  {
+    "objectID": "cours/biologie-vegetale/index.html#pourquoi-ce-cours",
+    "href": "cours/biologie-vegetale/index.html#pourquoi-ce-cours",
+    "title": "Biologie végétale",
+    "section": "Pourquoi ce cours",
+    "text": "Pourquoi ce cours\nPresque tout ce que nous mangeons vient d’une plante. Choisir entre le semis et la bouture, comprendre pourquoi un mil se croise facilement avec le champ voisin, reconnaître une mauvaise herbe : ce sont des questions de biologie végétale. Le Niger compte environ 2 217 espèces végétales recensées ; ce cours donne les outils pour s’y retrouver."
+  },
+  {
+    "objectID": "cours/biologie-vegetale/index.html#ce-que-vous-saurez-faire",
+    "href": "cours/biologie-vegetale/index.html#ce-que-vous-saurez-faire",
+    "title": "Biologie végétale",
+    "section": "Ce que vous saurez faire",
+    "text": "Ce que vous saurez faire\n\nDécrire la cellule végétale, la mitose, la méiose et l’alternance de générations.\nNommer une plante selon les règles de la nomenclature et la placer dans la classification à l’aide d’une clé.\nReconnaître algues, mousses, fougères, Gymnospermes et Angiospermes, et leur mode de reproduction.\nIdentifier sur une coupe les tissus et l’organisation de la racine, de la tige et de la feuille.\nDécrire une fleur, écrire sa formule florale et reconnaître les principaux types d’inflorescences.\nExpliquer la pollinisation, la double fécondation, la formation de la graine et du fruit, et la germination.\nChoisir une technique de multiplication végétative en connaissant ses avantages et ses limites."
+  },
+  {
+    "objectID": "cours/biologie-vegetale/index.html#public-et-prérequis",
+    "href": "cours/biologie-vegetale/index.html#public-et-prérequis",
+    "title": "Biologie végétale",
+    "section": "Public et prérequis",
+    "text": "Public et prérequis\nÉtudiants de deuxième année de la Licence Agronomie, et toute personne qui veut reprendre les bases de la botanique avec des exemples du Sahel.\nAvant le cours : Les sciences de la vie et de la Terre du lycée. Aucune connaissance de botanique n’est supposée."
+  },
+  {
+    "objectID": "cours/biologie-vegetale/index.html#organisation",
+    "href": "cours/biologie-vegetale/index.html#organisation",
+    "title": "Biologie végétale",
+    "section": "Organisation",
+    "text": "Organisation\nDouze chapitres en cours magistral, avec le mil, le sorgho et le niébé comme fil conducteur ; cinq séances de travaux pratiques (microscope, coupes colorées, dissection de fleur, germination) et un exposé de groupe."
+  },
+  {
+    "objectID": "cours/biologie-vegetale/index.html#programme",
+    "href": "cours/biologie-vegetale/index.html#programme",
+    "title": "Biologie végétale",
+    "section": "Programme",
+    "text": "Programme\n\n\nLes bases\n\nChapitre 0 Introduction : pourquoi un agronome étudie les plantes\nChapitre 1 La cellule végétale et le cycle de vie\nChapitre 2 La classification du monde végétal\n\n\n\nLa diversité du monde végétal\n\nChapitre 3 Algues ; champignons et lichens, qui ne sont plus classés parmi les végétaux\nChapitre 4 Les Bryophytes : les premières plantes terrestres\nChapitre 5 Les Ptéridophytes : les premières plantes vasculaires\nChapitre 6 Les Gymnospermes : l’invention de la graine\nChapitre 7 Les Angiospermes : caractères généraux et classification\n\n\n\nL’organisation de la plante à fleurs\n\nChapitre 8 Les tissus végétaux\nChapitre 9 L’appareil végétatif : racine, tige, feuille\nChapitre 10 La fleur et l’inflorescence\n\n\n\nLa reproduction\n\nChapitre 11 La reproduction sexuée des plantes à fleurs\nChapitre 12 La multiplication végétative\n\n\n\nDiaporamas, fascicules et exercices seront mis en ligne chapitre par chapitre."
+  },
+  {
+    "objectID": "cours/biologie-vegetale-genie-rural/partie-01.html",
+    "href": "cours/biologie-vegetale-genie-rural/partie-01.html",
+    "title": "Partie 1. La cellule végétale",
+    "section": "",
+    "text": "← Biologie végétale : les bases"
+  },
+  {
+    "objectID": "cours/biologie-vegetale-genie-rural/partie-01.html#au-programme",
+    "href": "cours/biologie-vegetale-genie-rural/partie-01.html#au-programme",
+    "title": "Partie 1. La cellule végétale",
+    "section": "Au programme",
+    "text": "Au programme\n\nLa cellule, unité du vivant\nProcaryotes et eucaryotes\nPlan de la cellule végétale\nLa paroi : lamelle moyenne, paroi primaire, paroi secondaire\nLa vacuole\nLes plastes : chloroplaste, amyloplaste, chromoplaste\nCellule végétale et cellule animale\nTurgescence et plasmolyse\n\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\nSommaire du cours · Partie 2 →"
+  },
+  {
+    "objectID": "cours/biologie-vegetale-genie-rural/partie-03.html",
+    "href": "cours/biologie-vegetale-genie-rural/partie-03.html",
+    "title": "Partie 3. Les tissus végétaux",
+    "section": "",
+    "text": "← Biologie végétale : les bases"
+  },
+  {
+    "objectID": "cours/biologie-vegetale-genie-rural/partie-03.html#au-programme",
+    "href": "cours/biologie-vegetale-genie-rural/partie-03.html#au-programme",
+    "title": "Partie 3. Les tissus végétaux",
+    "section": "Au programme",
+    "text": "Au programme\n\nQu’est-ce qu’un tissu ?\nLes méristèmes\nLes parenchymes\nL’épiderme, les stomates et le liège\nLes tissus de soutien : collenchyme et sclérenchyme\nLes tissus conducteurs : xylème et phloème\nLes tissus sécréteurs\n\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Partie 2 · Sommaire du cours"
+  },
+  {
+    "objectID": "cours/biostatistique/module-01.html",
+    "href": "cours/biostatistique/module-01.html",
+    "title": "Module 1. La démarche scientifique et la place de la statistique",
+    "section": "",
+    "text": "← Biostatistique : les bases théoriques\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\nSommaire du cours · Module 2 →"
+  },
+  {
+    "objectID": "cours/biostatistique/module-03.html",
+    "href": "cours/biostatistique/module-03.html",
+    "title": "Module 3. Décrire les données : indicateurs et graphiques",
+    "section": "",
+    "text": "← Biostatistique : les bases théoriques\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Module 2 · Sommaire du cours · Module 4 →"
+  },
+  {
+    "objectID": "cours/biostatistique/module-05.html",
+    "href": "cours/biostatistique/module-05.html",
+    "title": "Module 5. Les lois de probabilité utiles à l’agronome",
+    "section": "",
+    "text": "← Biostatistique : les bases théoriques\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Module 4 · Sommaire du cours · Module 6 →"
+  },
+  {
+    "objectID": "cours/biostatistique/module-07.html",
+    "href": "cours/biostatistique/module-07.html",
+    "title": "Module 7. Les tests d’hypothèses",
+    "section": "",
+    "text": "← Biostatistique : les bases théoriques\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Module 6 · Sommaire du cours · Module 8 →"
+  },
+  {
+    "objectID": "cours/biostatistique/module-09.html",
+    "href": "cours/biostatistique/module-09.html",
+    "title": "Module 9. Les plans d’expérience",
+    "section": "",
+    "text": "← Biostatistique : les bases théoriques\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Module 8 · Sommaire du cours · Module 10 →"
+  },
+  {
+    "objectID": "cours/biostatistique/module-11.html",
+    "href": "cours/biostatistique/module-11.html",
+    "title": "Module 11. Essais factoriels, interaction, parcelles divisées",
+    "section": "",
+    "text": "← Biostatistique : les bases théoriques\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Module 10 · Sommaire du cours · Module 12 →"
+  },
+  {
+    "objectID": "cours/biostatistique/module-13.html",
+    "href": "cours/biostatistique/module-13.html",
+    "title": "Module 13. Modèles linéaires généralisés : comptages et proportions",
+    "section": "",
+    "text": "← Biostatistique : les bases théoriques\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Module 12 · Sommaire du cours · Module 14 →"
+  },
+  {
+    "objectID": "cours/biostatistique/module-15.html",
+    "href": "cours/biostatistique/module-15.html",
+    "title": "Module 15. Génétique quantitative : variances et héritabilité",
+    "section": "",
+    "text": "← Biostatistique : les bases théoriques\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Module 14 · Sommaire du cours · Module 16 →"
+  },
+  {
+    "objectID": "cours/biostatistique/module-17.html",
+    "href": "cours/biostatistique/module-17.html",
+    "title": "Module 17. Interaction génotype × milieu",
+    "section": "",
+    "text": "← Biostatistique : les bases théoriques\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Module 16 · Sommaire du cours · Module 18 →"
+  },
+  {
+    "objectID": "cours/biostatistique/module-19.html",
+    "href": "cours/biostatistique/module-19.html",
+    "title": "Module 19. Enquêtes et données socio-économiques",
+    "section": "",
+    "text": "← Biostatistique : les bases théoriques\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Module 18 · Sommaire du cours · Module 20 →"
+  },
+  {
+    "objectID": "cours/genetique-formelle/chapitre-00.html",
+    "href": "cours/genetique-formelle/chapitre-00.html",
+    "title": "Chapitre 0. Introduction : pourquoi un agronome a besoin de la génétique",
+    "section": "",
+    "text": "← Génétique formelle\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\nSommaire du cours · Chapitre 1 →"
+  },
+  {
+    "objectID": "cours/genetique-formelle/chapitre-02.html",
+    "href": "cours/genetique-formelle/chapitre-02.html",
+    "title": "Chapitre 2. Le matériel héréditaire : acides nucléiques, réplication, synthèse des protéines et code génétique",
+    "section": "",
+    "text": "← Génétique formelle\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Chapitre 1 · Sommaire du cours · Chapitre 3 →"
+  },
+  {
+    "objectID": "cours/genetique-formelle/chapitre-04.html",
+    "href": "cours/genetique-formelle/chapitre-04.html",
+    "title": "Chapitre 4. Régulation de l’expression des gènes chez les bactéries : opérons lactose et tryptophane",
+    "section": "",
+    "text": "← Génétique formelle\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Chapitre 3 · Sommaire du cours · Chapitre 5 →"
+  },
+  {
+    "objectID": "cours/genetique-formelle/chapitre-06.html",
+    "href": "cours/genetique-formelle/chapitre-06.html",
+    "title": "Chapitre 6. Génétique et sexualité : déterminisme du sexe, hérédité liée au sexe",
+    "section": "",
+    "text": "← Génétique formelle\n\nLes supports de ce chapitre (diaporama, fascicule, exercices corrigés) seront publiés sur cette page.\n\n← Chapitre 5 · Sommaire du cours"
+  },
+  {
+    "objectID": "en/index.html",
+    "href": "en/index.html",
+    "title": "Abdel Kader Naino Jika",
+    "section": "",
+    "text": "Email · ORCID · ResearchGate · GitHub · CV\n\n\nI am an Assistant Professor (Maître-Assistant CAMES) in genetics and plant breeding at the Faculty of Agronomy of Université Abdou Moumouni, Niamey, Niger, and Deputy Coordinator of the Regional Centre for Specialised Agricultural Education (CRESA). I coordinate the Niger component of a McKnight Foundation project on agrobiodiversity and climate adaptation, and I am the technical and scientific coordinator of our university’s component of a project of the International Treaty on Plant Genetic Resources (FAO), working directly with the Alliance of Bioversity International and CIAT. I also serve as Advisor, Education and Diversity, West Africa, for The Raffaella Foundation.\nWith our students, farmer organisations and partners, we seek to understand how Sahelian agrobiodiversity is generated, maintained and lost, and to develop with farmers methods for conserving, breeding and using genetic resources that suit rainfed, low-input farming systems. We showed that the genetic structure of pearl millet in the Lake Chad Basin follows the boundaries between ethno-linguistic groups (Heredity, 2017). We now work on neglected and underutilised species (Bambara groundnut, amaranth, fonio, sesame, soybean, roselle, okra, etc.), on agroecology and participatory breeding, and on the genomics of Acacia senegal (2026).\nField data from these crops rarely meet the assumptions of standard methods: non-normal errors, unequal groups, heterogeneous variances, small samples. We look for the methods that stay right under these conditions and, when none does, we propose new ones (PLoS ONE, 2025).\nI also hold a PhD in philosophy of science. It helps me check what our methods actually allow us to conclude, and define before measuring: what is a farmer variety, a population, a group? What philosophy brings to this work →\nThis page is in English. The other pages of the site (research, projects, publications, courses) are currently in French; their titles in the menu are French too."
+  },
+  {
+    "objectID": "en/index.html#work-with-us",
+    "href": "en/index.html#work-with-us",
+    "title": "Abdel Kader Naino Jika",
+    "section": "Work with us",
+    "text": "Work with us\nWe welcome scientific collaborations, joint projects and visiting students, especially on:\n\nevaluating farmer varieties in Niger: on-station and on-farm trials, participatory breeding, mother-and-baby trials, with farmer organisations and CRESA;\nparticipatory, gender-disaggregated agrobiodiversity assessment with the DATAR tool: survey design, team training, analysis and feedback;\nanalysing difficult data: choosing and checking methods, phenotypic classification, open R scripts;\ncharacterising genetic resources of neglected and underutilised species, from agro-morphological description to population genetics;\ntraining in biostatistics, genetics and agrobiodiversity assessment, in French or English.\n\nEmail me · our projects (in French) · our tools (in French)"
+  },
+  {
+    "objectID": "en/index.html#news",
+    "href": "en/index.html#news",
+    "title": "Abdel Kader Naino Jika",
+    "section": "News",
+    "text": "News\n\n\nNov 2026 Two papers on the genomics of Acacia senegal in Niger, with the Faculty of Science and Technology of Université Abdou Moumouni and IRD: Genetic Resources and Crop Evolution and Tree Genetics & Genomes.\nOct 2026 Our university’s component of the BSF project renewed until September 2027; paper in F1000Research, awaiting open peer review, on the dispersion of clustering algorithm performance.\n2026 Collection and participatory evaluation of farmer varieties of okra and roselle in Niger, with SWISSAID and FiBL (CROPS4HD project).\nSep 2026 Workshop “From field data to programme decisions” (DATAR + R) and amaranth talk at Tropentag, University of Göttingen.\nAug 2026 Lecture on the challenges of agriculture at the 2iE Institute, Mastercard Foundation Scholars Program.\nDec 2025 PLoS ONE paper on the limits of phenotypic clustering algorithms, with an open diagnostic tool.\nNov 2025 PhD in Philosophy defended at Université Paris 1 Panthéon-Sorbonne.\nOct 2025 Three single-author papers in the AGROSYM 2025 proceedings (Bosnia and Herzegovina), on moringa, Bambara groundnut and Sahelian trees.\nMar 2025 International DATAR workshop in Niamey: co-organisation and two talks.\n\n\nLast updated: 20 December 2026"
+  },
+  {
+    "objectID": "enseignement.html",
+    "href": "enseignement.html",
+    "title": "Enseignement",
+    "section": "",
+    "text": "J’enseigne à la Faculté d’Agronomie de l’Université Abdou Moumouni, de la première année de licence au master. Chaque cours part d’une question de terrain sahélienne avant d’arriver à la théorie. La page de chaque cours donne son objectif, son public et son programme ; chaque chapitre a sa propre page, où les diaporamas, les fascicules et les vidéos sont mis en ligne au fil de l’année. L’encadrement des mémoires a sa page dédiée."
+  },
+  {
+    "objectID": "enseignement.html#formations-internationales",
+    "href": "enseignement.html#formations-internationales",
+    "title": "Enseignement",
+    "section": "Formations internationales",
+    "text": "Formations internationales\n\nGROW, école d’été de la FAO sur l’agrobiodiversité (Mountain Partnership) : intervenant en 2020, 2021, 2023, 2024, 2025 et 2026 sur la diversité et l’évolution des populations cultivées et les mesures de la diversité. Le programme GROW · compte rendu 2024\nTropentag 2026, Université de Göttingen, 15 septembre 2026 : organisation de l’atelier « From field data to programme decisions: participatory agrobiodiversity assessment for scalable interventions in Sahelian farming systems (DATAR + R, Niger case) », avec Agnes Bernis Fonteneau (The Raffaella Foundation). Programme des ateliers\nAtelier international DATAR, Niamey, 3–7 mars 2025 : participation à l’organisation et deux interventions, « Importance de l’agrobiodiversité » et « Les approches participatives mises en œuvre lors des enquêtes ».\nOutil DATAR (Alliance Bioversity–CIAT) : formations et appui au Niger, au Burkina Faso, au Burundi (2021) et en Ouganda.\nInstitut 2iE, programme de bourses de la Fondation Mastercard, bootcamp RACINE II « Entreprendre face à nos défis » (août 2026) : conférence « Enjeux, défis et opportunités liés au secteur de l’agriculture » et World Café, devant des élèves ingénieurs et de jeunes entrepreneurs."
+  },
+  {
+    "objectID": "enseignement.html#encadrement",
+    "href": "enseignement.html#encadrement",
+    "title": "Enseignement",
+    "section": "Encadrement",
+    "text": "Encadrement\nQuinze mémoires et stages de master encadrés ou coencadrés depuis 2013, sur le mil, le voandzou, l’amarante, le fonio, le sorgho et les agriculteurs gardiens de semences, et quatre en cours. Liste des mémoires →"
+  },
+  {
+    "objectID": "maintenant.html",
+    "href": "maintenant.html",
+    "title": "En ce moment",
+    "section": "",
+    "text": "Mis à jour le 20 décembre 2026, à Niamey.\nGombo et oseille. Nous analysons la première saison du projet CROPS4HD avec SWISSAID et le FiBL : variétés paysannes collectées dans les villages, essais « mère » et « bébé », évaluation participative centrée sur les productrices. Deux manuscrits sont en préparation.\nSoja. Évaluation participative de la diversité avec l’outil DATAR, évaluation agromorphologique de semences collectées avec les producteurs au Niger, et valorisation des sous-produits du soja dans l’alimentation des boucs du Sahel, avec des étudiants de master.\nStatistique pour données difficiles. Nous poursuivons le travail sur la classification phénotypique : quand les données justifient-elles de former des groupes, et quand faut-il s’en abstenir ? Deux prépublications sont en ligne et un article est en évaluation à F1000Research.\nAcacia senegal. Après les deux articles de 2026, nous préparons la suite avec la Faculté des sciences et techniques de l’Université Abdou Moumouni et l’IRD, sur l’adaptation locale de l’espèce au Niger.\nAgrobiodiversité et semences paysannes. La phase I du projet McKnight se clôt : rapports et valorisation des enquêtes DATAR conduites dans huit villages. La composante de notre université du projet BSF a été renouvelée jusqu’en septembre 2027 ; le guide de sélection participative du mil et du niébé est en validation.\nEnseignement. Les programmes de cinq cours sont en ligne. Les supports suivent chapitre par chapitre, à commencer par la génétique formelle, dont les deux premières vidéos sur les lois de Mendel sont publiées ; les prochaines porteront sur la méiose, les gènes liés et les cartes génétiques."
+  },
+  {
+    "objectID": "parcours.html",
+    "href": "parcours.html",
+    "title": "CV",
+    "section": "",
+    "text": "Depuis 2022 · Maître-Assistant CAMES en génétique et amélioration des plantes, Faculté d’Agronomie, Université Abdou Moumouni, Niamey.\nDepuis 2024 · Coordonnateur adjoint du Centre Régional d’Enseignement Spécialisé en Agriculture (CRESA), Université Abdou Moumouni.\nDepuis 2024 · Coordonnateur technique et scientifique de la composante Université Abdou Moumouni du projet BSF « La diversité des cultures : une opportunité pour les populations vulnérables à la crise sécuritaire et aux changements climatiques au Sahel » (FAO, Traité international sur les ressources phytogénétiques), en relation directe avec l’Alliance Bioversity International–CIAT.\n2024–2026 · Coordonnateur scientifique national de la composante Niger du projet « Agrobiodiversity Interventions as an Agroecology Option for Climate Change Adaptation in Bolivia and Niger » (Fondation McKnight, CRFS).\nChercheur au CRESA dans le programme CROPS4HD (SWISSAID, FiBL, DDC).\nConseiller pour l’éducation et la diversité en Afrique de l’Ouest (Advisor, Education and Diversity, West Africa), The Raffaella Foundation.\n\nLe détail de chaque projet est sur la page Projets."
+  },
+  {
+    "objectID": "parcours.html#fonctions-actuelles",
+    "href": "parcours.html#fonctions-actuelles",
+    "title": "CV",
+    "section": "",
+    "text": "Depuis 2022 · Maître-Assistant CAMES en génétique et amélioration des plantes, Faculté d’Agronomie, Université Abdou Moumouni, Niamey.\nDepuis 2024 · Coordonnateur adjoint du Centre Régional d’Enseignement Spécialisé en Agriculture (CRESA), Université Abdou Moumouni.\nDepuis 2024 · Coordonnateur technique et scientifique de la composante Université Abdou Moumouni du projet BSF « La diversité des cultures : une opportunité pour les populations vulnérables à la crise sécuritaire et aux changements climatiques au Sahel » (FAO, Traité international sur les ressources phytogénétiques), en relation directe avec l’Alliance Bioversity International–CIAT.\n2024–2026 · Coordonnateur scientifique national de la composante Niger du projet « Agrobiodiversity Interventions as an Agroecology Option for Climate Change Adaptation in Bolivia and Niger » (Fondation McKnight, CRFS).\nChercheur au CRESA dans le programme CROPS4HD (SWISSAID, FiBL, DDC).\nConseiller pour l’éducation et la diversité en Afrique de l’Ouest (Advisor, Education and Diversity, West Africa), The Raffaella Foundation.\n\nLe détail de chaque projet est sur la page Projets."
+  },
+  {
+    "objectID": "parcours.html#expérience-de-recherche",
+    "href": "parcours.html#expérience-de-recherche",
+    "title": "CV",
+    "section": "Expérience de recherche",
+    "text": "Expérience de recherche\n\n2021–2025 · Chercheur, consultant et formateur, projet européen SUSTLIVES (Burkina Faso et Niger) : agriculteurs gardiens, conservation des semences paysannes, espèces négligées.\n2024 · Stage de recherche sur l’analyse génétique des espèces négligées à l’Institut des ressources naturelles de Finlande (LUKE), Jokioinen.\n2019–2023 · Chercheur honoraire puis consultant, Alliance Bioversity International & CIAT : banques de semences communautaires, foires de diversité, formation à l’outil DATAR (Niger, Burkina Faso, Burundi, Ouganda). Observateur à une réunion du Traité international sur les ressources phytogénétiques, FAO, Rome (2019).\n2017–2019 · Chercheur postdoctoral, INRA (INRAE), UMR Génétique Quantitative et Évolution – Le Moulon : modélisation de la gestion de la diversité à la ferme (projet européen DIVERSIFOOD), simulateur CropMetaPop.\n2016–2017 · Chercheur postdoctoral, CNRS, laboratoire Évolution, Génomes, Comportement et Écologie : génétique des populations de Sesamia nonagrioides.\n2021 · Qualification aux fonctions de maître de conférences (CNU, France)."
+  },
+  {
+    "objectID": "parcours.html#formation",
+    "href": "parcours.html#formation",
+    "title": "CV",
+    "section": "Formation",
+    "text": "Formation\n\n2025 · Doctorat en philosophie, Université Paris 1 Panthéon-Sorbonne (IHPST), soutenu le 24 novembre 2025 : « Analyse épigénétique de l’évolution culturelle : enjeux ontologiques et épistémologiques ». Direction : Philippe Huneman. Annonce de l’IHPST\n2016 · Doctorat en biologie, Université Paris-Saclay, en cotutelle avec l’Université Abdou Moumouni, soutenu le 11 juillet 2016 : « Flux de gènes et évolution des ressources génétiques du mil (Pennisetum glaucum) dans le bassin du lac Tchad : rôle de la diversité socio-culturelle ». Laboratoire Écologie, Systématique et Évolution (ESE). Direction : Thierry Robert et Toudou Adam. Notice theses.fr\n2012 · Master 2 Biologie moléculaire et cellulaire, spécialité génétique, Université Pierre et Marie Curie (Paris 6).\n2016 · Master 2 Philosophie des sciences et de la connaissance, Université Paris 1 Panthéon-Sorbonne.\n2010 · Maîtrise ès sciences naturelles, Université Abdou Moumouni.\n\nLes deux thèses sont réunies sur mon profil d’auteur theses.fr."
+  },
+  {
+    "objectID": "parcours.html#expertise-et-service-scientifique",
+    "href": "parcours.html#expertise-et-service-scientifique",
+    "title": "CV",
+    "section": "Expertise et service scientifique",
+    "text": "Expertise et service scientifique\n\nExpertise éditoriale et évaluation scientifique (peer review) : évaluateur pour plusieurs revues internationales, Tropical Plant Biology (2026), African Journal of Agricultural Research (2026), Open Life Sciences (2025), International Journal of Biological and Chemical Sciences (2023) et Vegetos (2021).\nFormation internationale : intervenant à l’école d’été GROW de la FAO (2020, 2021, 2023, 2024, 2025, 2026) ; organisateur d’un atelier à Tropentag 2026 (Göttingen) ; organisation et deux interventions à l’atelier international DATAR de Niamey (mars 2025) ; formations DATAR au Niger, au Burkina Faso, au Burundi et en Ouganda. Détails sur la page Enseignement.\nConférences : « Souveraineté alimentaire des pays de l’AES : cas du Niger », Niamey, décembre 2024 ; conférence sur les enjeux de l’agriculture, Institut 2iE, programme de bourses de la Fondation Mastercard, août 2026. Voir Dans les médias.\nPolitiques des ressources génétiques : atelier national sur le Système multilatéral et les droits des agriculteurs du Traité international sur les ressources phytogénétiques, ICRISAT Niamey, juin 2026.\nRéseaux : groupes de travail « Curriculum Development » et « Faculty & Student Mobility » de l’initiative ASANE (depuis 2025) ; contribution à la grille de collecte du pôle régional PFORE-Agri de l’UEMOA (2025).\nEncadrement : quinze mémoires et stages de master depuis 2013, quatre en cours (liste)."
+  },
+  {
+    "objectID": "parcours.html#compétences",
+    "href": "parcours.html#compétences",
+    "title": "CV",
+    "section": "Compétences",
+    "text": "Compétences\nGénétique des populations et génétique quantitative · interaction génotype × environnement · marqueurs moléculaires (SSR, SNP) · modèles linéaires et mixtes, statistique multivariée, simulation · programmation avancée en R · sélection participative, banques de semences communautaires.\nLangues : français, anglais, haoussa, songhay ; notions d’italien."
+  },
+  {
+    "objectID": "projets.html",
+    "href": "projets.html",
+    "title": "Projets",
+    "section": "",
+    "text": "Pour chaque projet, la fiche indique d’abord mon rôle, puis la période, le financement, les principaux partenaires et le lien vers la fiche officielle. Statut au 20 décembre 2026."
+  },
+  {
+    "objectID": "projets.html#projets-en-cours",
+    "href": "projets.html#projets-en-cours",
+    "title": "Projets",
+    "section": "Projets en cours",
+    "text": "Projets en cours\n\n\nBSF · PR-95-M En cours\n\nLa diversité des cultures : une opportunité pour les populations vulnérables à la crise sécuritaire et aux changements climatiques au Sahel\nCoordonnateur technique et scientifique de la composante Université Abdou Moumouni, en relation directe avec l’Alliance Bioversity International–CIAT\nSuivi des activités scientifiques et techniques, formation et sélection participative, appui à l’accès aux semences paysannes et à leur conservation au Niger. Le guide de sélection participative du mil et du niébé, issu d’une formation à Tahoua, en est un produit (Ressources).\nFiche officielle FAO ↗\n\n\n\nPériode Depuis le 24 septembre 2024 ; composante UAM d’octobre 2024 à avril 2026, renouvelée du 1er octobre 2026 au 30 septembre 2027\nFinancement Fonds de partage des avantages du Traité international sur les ressources phytogénétiques pour l’alimentation et l’agriculture (FAO)\nPartenaires Alliance Bioversity International–CIAT, Université Abdou Moumouni, SWISSAID, Afrique Verte (AcSSA Niger, APROSSA Burkina Faso)\n\n\n\n\nCROPS4HD En cours\n\nConsumption of Resilient Orphan Crops & Products for Healthier Diets\nChercheur et contributeur scientifique au CRESA\nCaractérisation des espèces négligées et sous-utilisées, conception et analyse des essais agronomiques, sélection participative, coencadrement de mémoires et formation. En 2026 : collecte et évaluation participative de variétés paysannes de gombo et d’oseille, en essais « mère » et « bébé » centrés sur les productrices.\nFiche officielle FiBL ↗ Calendrier de la phase II (Crop Trust) ↗\n\n\n\nPériode Depuis juillet 2021 ; phase II de juillet 2025 à juin 2029\nFinancement principal Direction du développement et de la coopération suisse (DDC), avec des cofinancements internationaux\nPartenaires SWISSAID, FiBL, AFSA ; Université Abdou Moumouni et CRESA au Niger\n\n\n\n\nMcKnight · CRFS Phase I en clôture\n\nAgrobiodiversity Interventions as an Agroecology Option for Climate Change Adaptation in Bolivia and Niger\nCoordonnateur scientifique national de la composante Niger\nCoordination des enquêtes d’évaluation participative de l’agrobiodiversité avec l’outil DATAR dans huit villages (83 groupes de discussion, 255 enquêtes auprès des ménages), formation, analyses, rapports et valorisation. Notre diagnostic participatif et genré de l’agrobiodiversité, conduit avec The Raffaella Foundation, figure dans le catalogue d’innovations techniques du programme CRFS tenu par IDEMS International.\nFiche officielle CRFS ↗\n\n\n\nPériode Décembre 2024 à décembre 2026\nFinancement Fondation McKnight, Global Collaboration for Resilient Food Systems (CRFS)\nPartenaires The Raffaella Foundation (coordination), Université Abdou Moumouni et CRESA, Fundación PROINPA (Bolivie), Platform for Agrobiodiversity Research"
+  },
+  {
+    "objectID": "projets.html#projets-antérieurs",
+    "href": "projets.html#projets-antérieurs",
+    "title": "Projets",
+    "section": "Projets antérieurs",
+    "text": "Projets antérieurs\n\n\nSUSTLIVES 2021–2025\n\nSustaining and Improving Local Crop Patrimony in Burkina Faso and Niger for Better Lives and Ecosystems\nChercheur, consultant et formateur\nAgriculteurs gardiens, conservation des semences paysannes et caractérisation des espèces négligées. Représentant de l’Alliance Bioversity–CIAT lors des missions au Burkina Faso en juin 2022 ; stage de recherche sur l’analyse génétique des espèces négligées à l’Institut des ressources naturelles de Finlande (LUKE, Jokioinen) en 2024.\nSite du projet ↗ Fiche CIHEAM ↗ Page de l’Alliance Bioversity–CIAT ↗ Missions de 2022 ↗\n\n\n\nPériode Août 2021 à juillet 2025\nFinancement Union européenne, initiative DeSIRA ; coordination AICS, gestion technique et scientifique CIHEAM-Bari\nPartenaires Alliance Bioversity International–CIAT, CNR, Université Roma Tre, LUKE, Université Joseph Ki-Zerbo, Université Abdou Moumouni\n\n\n\n\nDIVERSIFOOD 2015–2019\n\nEmbedding crop diversity and networking for local high quality food systems\nChercheur postdoctoral à l’INRA, UMR GQE–Le Moulon (2017–2019)\nModélisation de l’évolution génétique des populations cultivées dans les réseaux d’échange de semences ; contribution aux tests et à la publication du simulateur collectif CropMetaPop.\nFiche officielle CORDIS ↗\n\n\n\nPériode 1er mars 2015 au 28 février 2019 ; ma participation : 2017–2019\nFinancement Union européenne, Horizon 2020 (convention n° 633571)\nPartenaires INRA, aujourd’hui INRAE (coordination), et un consortium européen dont FiBL, ITAB, Réseau Semences Paysannes, Organic Research Centre et LUKE\n\n\n\n\nADAPTANTHROP Programme ANR 2009\n\nAdaptation des insectes aux anthroposystèmes\nChercheur postdoctoral au laboratoire EGCE, CNRS (2016–2017)\nGénétique des populations de la sésamie Sesamia nonagrioides et différenciation entre populations des plantes hôtes sauvages et cultivées.\nFiche officielle ANR ↗ Article (PLoS ONE, 2020) ↗\n\n\n\nPériode Projet sélectionné en 2009 ; ma contribution : 2016–2017\nFinancement Agence nationale de la recherche, programme « La 6e extinction » (ANR-09-PEXT-0009)\nInstitutions associées à mes travaux CNRS (EGCE), IRD, INRA, ICIPE\n\n\n\n\nLabEx BASC · projet phare 2 2013–2016\n\nComprendre et améliorer les capacités adaptatives des agroécosystèmes, par la connaissance de la génétique et de l’évolution\nDoctorant en biologie au laboratoire ESE, Université Paris-Saclay, et à l’Université Abdou Moumouni\nFlux de gènes, pratiques paysannes et diversité génétique du mil du bassin du lac Tchad ; ce travail a montré que la diversité suit les frontières ethnolinguistiques (Heredity, 2017).\nFiche du projet phare ↗\n\n\n\nPériode Projet phare 2013–2016 ; LabEx BASC 2012–2020\nFinancement État français, Programme Investissements d’avenir (ANR-11-LABX-0034)\nPartenaires EGCE et GQE–Le Moulon (pilotage), ESE, Université technique de Munich, Fondation Edmund Mach"
+  },
+  {
+    "objectID": "projets.html#collaborations-et-réseaux",
+    "href": "projets.html#collaborations-et-réseaux",
+    "title": "Projets",
+    "section": "Collaborations et réseaux",
+    "text": "Collaborations et réseaux\nCes relations n’ont pas toutes le même statut : collaborations scientifiques, partenariats de projet, réseaux et échanges en cours. Chacune est décrite telle qu’elle est.\n\nRéseau scientifique\nLes institutions avec lesquelles j’ai travaillé ou travaille, et ce que nous avons fait ensemble.\nEn Afrique\n\nUniversité Abdou Moumouni : Faculté d’Agronomie et CRESA, mon institution ; Faculté des sciences et techniques, avec laquelle nous étudions la génomique d’Acacia senegal (deux articles en 2026).\nUniversité Joseph Ki-Zerbo (Ouagadougou) : agriculteurs gardiens et sélection participative dans SUSTLIVES, guide de sélection participative du projet BSF (2026).\nICIPE (Nairobi) : génétique des populations de la sésamie Sesamia nonagrioides, avec Bruno Le Ru (IRD), en poste à l’ICIPE (PLoS ONE, 2020).\nASANE (African Sciences of Agroecology, Nutrition and Ethnobotany) : groupes de travail « Curriculum Development » et « Faculty & Student Mobility » depuis 2025.\nPFORE-Agri, pôle régional de formation et de recherche en agriculture et sécurité alimentaire de l’UEMOA : grille harmonisée de collecte d’informations auprès des institutions et sa mise en forme numérique (atelier du CRESA, Niamey, octobre 2025).\n\nEn France\n\nIHPST (Institut d’histoire et de philosophie des sciences et des techniques, CNRS et Université Paris 1 Panthéon-Sorbonne) : thèse de philosophie des sciences sous la direction de Philippe Huneman, soutenue en 2025 (Philosophie).\nLaboratoire ESE (Écologie, Systématique et Évolution, Université Paris-Saclay et CNRS) : thèse de biologie sur le mil du bassin du lac Tchad (2016), dans le cadre du LabEx BASC.\nIDEEV (Institut Diversité, Écologie et Évolution du Vivant, Université Paris-Saclay), qui réunit notamment les deux laboratoires de mes postdoctorats :\n\nINRAE, UMR GQE–Le Moulon (2017–2019) : gestion de la diversité dans les réseaux de semences et simulateur CropMetaPop (DIVERSIFOOD) ;\nCNRS, laboratoire EGCE (2016–2017) : génétique des populations de la sésamie (ADAPTANTHROP).\n\nIRD : génomique d’Acacia senegal au Niger, avec la Faculté des sciences et techniques de l’Université Abdou Moumouni ; génétique de la sésamie avec l’ICIPE.\nCIRAD : article collectif sur les stratégies de recherche pour les transitions agroécologiques (Sustainability Science, 2022), coauteurs de nos travaux sur Acacia senegal et réseau Partnerships for Diversity (P4D), qu’il coordonne avec Oxfam Novib.\n\nDans le monde\n\nAlliance Bioversity International–CIAT (CGIAR) : chercheur honoraire puis consultant (2019–2023), outil DATAR, banques de semences communautaires, SUSTLIVES ; partenaire direct du projet BSF.\nFAO : école d’été GROW (Mountain Partnership) et projet BSF du Traité international sur les ressources phytogénétiques.\nLUKE, Institut des ressources naturelles de Finlande : séjour de recherche à Jokioinen en 2024 et rapport scientifique commun.\nConsortium SUSTLIVES : CIHEAM-Bari, CNR et Université Roma Tre (Italie), avec l’Alliance Bioversity–CIAT et LUKE.\nThe Raffaella Foundation, Fundación PROINPA (Bolivie) et Platform for Agrobiodiversity Research : projet Niger–Bolivie de la Fondation McKnight.\nSWISSAID et FiBL (Suisse) : cultures négligées et sélection participative dans CROPS4HD.\nUniversidade Federal do Rio Grande do Norte (UFRN, Brésil) : depuis 2026, échanges avec le laboratoire de statistique appliquée et des équipes du Nigeria, du Ghana, du Kenya et de l’Ouganda sur les méthodes statistiques et l’aide à la décision pour les petites exploitations.\n\n\n\nOrganisations paysannes et réseaux de terrain\nNos recherches s’appuient sur des organisations paysannes et des organismes d’appui :\n\nFCMN-Niya (Fédération des coopératives maraîchères du Niger) : capitalisation des pratiques agroécologiques et échange de données de terrain (2026).\nCoopérative Kandé Gomni 2 de Falwel (Dosso) : co-construction avec le CRESA d’un projet de recherche-action sur l’évaluation participative des variétés, la conservation des semences locales devenues rares et une banque communautaire de semences (2026).\nAfrique Verte (AcSSA au Niger, APROSSA au Burkina Faso) : systèmes semenciers, caractérisation des ressources génétiques et sélection participative dans le projet BSF.\nRaya Karkara et RECA (Réseau national des chambres d’agriculture du Niger) : participation aux activités et à la formation DATAR de 2025.\nCommunauté de pratique CRFS d’Afrique de l’Ouest (Ouagadougou, avril 2025, et rencontres de 2026) et réseau Partnerships for Diversity (P4D) : échanges entre chercheurs et organisations paysannes sur la diversité cultivée et les semences.\n\nNos échanges avec Mooriben, FUMA Gaskiya, le ROPPA et l’AFSA ouvrent d’autres perspectives sur la conservation des semences paysannes, la sélection participative et l’agroécologie.\nPour proposer une collaboration : kaderjika@gmail.com."
+  },
+  {
+    "objectID": "recherche.html",
+    "href": "recherche.html",
+    "title": "Recherche",
+    "section": "",
+    "text": "Nos travaux partent d’une question simple : comment la diversité des plantes cultivées se forme-t-elle, se maintient-elle et se perd-elle dans les systèmes agricoles sahéliens ? Y répondre demande de croiser la génétique des populations, la génétique quantitative, l’écologie et les sciences sociales, et de le faire avec des données souvent rares, collectées sur le terrain avec peu de moyens."
+  },
+  {
+    "objectID": "recherche.html#gènes-et-sociétés",
+    "href": "recherche.html#gènes-et-sociétés",
+    "title": "Recherche",
+    "section": "1. Gènes et sociétés",
+    "text": "1. Gènes et sociétés\nDans le bassin du lac Tchad, nous avons montré que la diversité génétique du mil n’est pas répartie au hasard : sa structure suit les frontières entre groupes ethnolinguistiques, un résultat cohérent avec une circulation des semences surtout à l’intérieur des réseaux sociaux. Ce résultat, publié dans Heredity, désigne les pratiques paysannes comme une force évolutive à prendre en compte au même titre que les autres.\nCe travail s’est prolongé en France (INRAE, projet européen DIVERSIFOOD), par la modélisation de la gestion de la diversité dans les réseaux de semences paysannes avec le simulateur CropMetaPop, puis avec l’Alliance Bioversity–CIAT sur les banques de semences communautaires en Ouganda et les agriculteurs gardiens au Burkina Faso.\nArticles clés : Heredity 2017 · Resources 2022 · PLoS ONE 2020 · Projets : LabEx BASC, DIVERSIFOOD, SUSTLIVES · Outil : CropMetaPop"
+  },
+  {
+    "objectID": "recherche.html#statistique-pour-données-difficiles",
+    "href": "recherche.html#statistique-pour-données-difficiles",
+    "title": "Recherche",
+    "section": "2. Statistique pour données difficiles",
+    "text": "2. Statistique pour données difficiles\nLes données de terrain des cultures négligées respectent rarement les hypothèses des méthodes classiques. Les erreurs des modèles s’écartent souvent de la loi normale, et les variables suivent parfois des lois inhabituelles : distributions multimodales, très asymétriques, à excès de zéros ou bornées. Les groupes comparés ont des effectifs inégaux, leurs variances diffèrent (hétéroscédasticité) et les échantillons sont petits. Or beaucoup de méthodes d’usage courant, de l’ANOVA aux algorithmes de classification, reposent sur des hypothèses que ces données ne satisfont pas toujours. Les résultats publiés peuvent alors être faux sans que rien ne le signale : de nombreux algorithmes de classification, par exemple, produisent des groupes même en l’absence de structure réelle.\nNotre démarche est directe. Nous simulons des données calibrées sur des jeux réels pour mesurer, méthode par méthode, quand les conclusions restent justes et quand elles cessent de l’être. Nous retenons les méthodes les mieux adaptées (modèles mixtes, modèles généralisés, méthodes robustes, rééchantillonnage, permutations) et, quand aucune ne convient, nous en proposons, avec des règles de décision utilisables par les équipes qui travaillent dans les mêmes conditions que nous.\nArticles clés : PLoS ONE 2025 · F1000Research 2026 · scripts ouverts sur Zenodo"
+  },
+  {
+    "objectID": "recherche.html#cultures-négligées-du-sahel",
+    "href": "recherche.html#cultures-négligées-du-sahel",
+    "title": "Recherche",
+    "section": "3. Cultures négligées du Sahel",
+    "text": "3. Cultures négligées du Sahel\nVoandzou, amarante, fonio, sésame, soja, oseille, gombo, moringa, etc. : ces espèces nourrissent les familles sahéliennes mais restent peu étudiées. Nous caractérisons la diversité conservée par les paysans, la stabilité de leurs caractères et leurs préférences, pour fournir des bases à la sélection participative et à des innovations peu coûteuses, comme l’amorçage des semences de voandzou à l’extrait de feuilles de moringa.\nUn nom local ne désigne pas forcément une population homogène. Chez une amarante noire cultivée à Niamey sous un même nom, nous avons mesuré 180 plants : les coefficients de variation atteignent 39,4 % pour la hauteur et 27,2 % pour le nombre de feuilles. C’est une étude exploratoire sur une saison : il faudra une caractérisation génétique et des essais répétés pour séparer la part de la diversité génétique de celle du milieu. Elle invite cependant à ne pas confondre l’unité de gestion des paysans avec une unité génétique homogène. Sur le fonio, nous testons la fiabilité des descripteurs de terrain dans des essais multi-environnements ; sur le sésame, nous avons mesuré la variation de la taille du génome dans les ressources génétiques du Niger et estimé les paramètres génétiques des caractères agronomiques.\nÉvaluation participative de l’agrobiodiversité. Avec l’outil DATAR de l’Alliance Bioversity–CIAT, nous avons conduit dans le cadre du projet McKnight au Niger 83 groupes de discussion et 255 enquêtes auprès des ménages dans huit villages, en séparant les répertoires de variétés déclarés par les femmes et par les hommes. Ce diagnostic participatif et genré, conduit avec The Raffaella Foundation, figure au catalogue d’innovations techniques du programme CRFS tenu par IDEMS International. Il oriente les interventions ; il ne mesure pas encore leur effet sur la résilience des exploitations.\nTravaux en cours :\n\nGombo et oseille : collecte de variétés paysannes au Niger et évaluation participative en essais « mère » et « bébé », centrée sur les productrices, avec SWISSAID et le FiBL (projet CROPS4HD, 2026).\nSoja : évaluation participative de la diversité avec l’outil DATAR, évaluation agromorphologique de semences collectées avec les producteurs au Niger, et valorisation des sous-produits du soja en alimentation animale.\n\nArticles clés : JARTS 2026 · Genes 2024 · Vegetos 2025 · Electronic Journal of Plant Breeding 2026 · Projets : BSF, CROPS4HD, McKnight · Mémoires : voandzou, amarante, fonio"
+  },
+  {
+    "objectID": "recherche.html#génomique-des-ligneux-sahéliens",
+    "href": "recherche.html#génomique-des-ligneux-sahéliens",
+    "title": "Recherche",
+    "section": "4. Génomique des ligneux sahéliens",
+    "text": "4. Génomique des ligneux sahéliens\nAvec la Faculté des sciences et techniques de l’Université Abdou Moumouni et l’IRD, nous étudions la différenciation génétique d’Acacia senegal, arbre de la gomme arabique, à travers son aire de répartition au Niger : part de la distance géographique, du climat et des sols, et signatures d’adaptation locale.\n\n\n\n\nMême espèce, ADN différent : nos résultats sur les gommiers du Niger en 2 min 36\n\nArticles clés : Genetic Resources and Crop Evolution 2026 · Tree Genetics & Genomes 2026"
+  },
+  {
+    "objectID": "recherche.html#institutions-et-collaborations",
+    "href": "recherche.html#institutions-et-collaborations",
+    "title": "Recherche",
+    "section": "Institutions et collaborations",
+    "text": "Institutions et collaborations\nCes travaux ont été menés avec l’Université Paris-Saclay, INRAE (UMR GQE–Le Moulon), le CNRS (EGCE), l’Alliance Bioversity International–CIAT, la Faculté des sciences et techniques de l’Université Abdou Moumouni et des chercheurs de l’IRD. Les projets, leurs financeurs (FAO, Fondation McKnight, Union européenne, DDC, ANR) et la nature de chaque collaboration sont détaillés sur la page Projets."
+  }
+]

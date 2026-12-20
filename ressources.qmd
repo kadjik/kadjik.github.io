@@ -1,0 +1,103 @@
+---
+title: "Ressources et outils"
+description: "Scripts R, simulateurs, guides, rapports et supports en accès libre, chacun relié à son dépôt d'origine."
+---
+
+Ce que nous produisons en dehors des articles : du code réutilisable, des guides pour le terrain, des rapports et des supports de vulgarisation. Chaque document renvoie à son dépôt d'origine. Les articles sont sur la page [Publications](publications.qmd), les supports de cours sur la page [Enseignement](enseignement.qmd).
+
+## Code et logiciels
+
+::: {.pub}
+[Simulation Benchmark Scripts for Phenotypic Clustering in Neglected Crops]{.t} · Naino Jika A.K. · Zenodo, 2025 · logiciel, licence CC BY 4.0
+
+Scripts R qui simulent des jeux de données calibrés sur des données réelles de cultures négligées, pour vérifier si un algorithme de classification retrouve des groupes qui existent, ou en invente quand il n'y en a pas. Ils accompagnent l'article de [*PLoS ONE* (2025)](https://doi.org/10.1371/journal.pone.0329254). La version 2 ajoute les scripts d'analyse statistique complémentaires.
+
+::: {.btns}
+[Version 1, citée dans l'article](https://doi.org/10.5281/zenodo.15877863){.lire} [Version 2](https://doi.org/10.5281/zenodo.18007115)
+:::
+:::
+
+::: {.pub}
+[CropMetaPop]{.t} · simulateur de l'évolution génétique des métapopulations cultivées · INRAE, UMR GQE–Le Moulon
+
+Logiciel collectif développé dans le cadre du projet européen DIVERSIFOOD, qui simule la diversité des variétés paysannes circulant dans des réseaux d'échange de semences. Ma contribution : tests du modèle et participation à sa publication, puis à son analyse de sensibilité.
+
+::: {.btns}
+[Article de présentation (bioRxiv, 2021)](https://doi.org/10.1101/2021.01.22.427853){.lire} [Analyse de sensibilité (Ecological Modelling, 2022)](https://doi.org/10.1016/j.ecolmodel.2022.110174)
+:::
+:::
+
+## Guides pour le terrain
+
+::: {.pub}
+[Guide pratique de la sélection participative : mil et niébé en milieu paysan au Sahel]{.t} · Naino Jika A.K. (coordonnateur technique et scientifique) et Bougma L.A. (Université Joseph Ki-Zerbo) · décembre 2026 · 40 p.
+
+De l'essai au champ, des méthodes simples pour décider avec les producteurs : recensement des variétés, essais et notations, analyse collective, décisions de sélection. Issu d'une formation à Tahoua, projet BSF (FAO).
+
+[En cours de validation ; il sera mis en ligne ici après accord des partenaires.]{.regle}
+:::
+
+::: {.pub}
+[Agroécologie et espèces négligées et sous-utilisées au Niger : ce que montrent les essais, ce qu'il faut encore vérifier]{.t} · Tankari Dan Badjo A. et Naino Jika A.K. · décembre 2026 · 51 p.
+
+Synthèse des essais du CRESA, des mémoires de master, des travaux sur la restauration des terres et des résultats publiés au Niger. Elle distingue les pratiques étayées par des données comparatives de celles qui restent à tester. Projet CROPS4HD, SWISSAID-Niger.
+
+[Transmis aux partenaires ; il sera mis en ligne ici après accord de diffusion.]{.regle}
+:::
+
+## Rapports et supports en accès libre
+
+[Productions collectives des projets SUSTLIVES et DIVERSIFOOD, référencées dans AGRIS (FAO), CGSpace (CGIAR) et Organic Eprints. Ce ne sont pas des articles évalués par les pairs.]{.regle}
+
+::: {.pub}
+[Évaluation des calendriers saisonniers des cultures et de la sécurité nutritionnelle. Disponibilité alimentaire saisonnière au Niger]{.t} · Lochetti G., Grazioli F., De Falcis E., Borelli T., Otieno G., **Naino Jika A.K.**, Ghione A., El Bilali H. · AICS et CIHEAM-Bari, 2023 · rapport, 56 p., CC BY 4.0
+
+::: {.btns}
+[Notice AGRIS](https://agris.fao.org/search/fr/records/6748c3757625988a3720a6a2){.lire}
+:::
+:::
+
+::: {.pub}
+[Évaluation des calendriers saisonniers des cultures et de la sécurité nutritionnelle. Disponibilité alimentaire saisonnière au Burkina Faso]{.t} · Lochetti G., Grazioli F., De Falcis E., Borelli T., Otieno G., Ghione A., **Naino Jika A.K.**, El Bilali H. · AICS et CIHEAM-Bari, 2023 · rapport, 49 p., CC BY 4.0
+
+::: {.btns}
+[Notice AGRIS](https://agris.fao.org/search/en/providers/123818/records/6748c3847625988a3720a79e){.lire}
+:::
+:::
+
+::: {.pub}
+[Calendrier saisonnier de fruits et légumes pour une alimentation diversifiée au Niger]{.t} · Lochetti G., Grazioli F., De Falcis E., Borelli T., **Naino Jika A.K.**, Otieno G., Ghione A., El Bilali H. · Alliance Bioversity–CIAT, 2023 · infographie, CC BY 4.0
+
+::: {.btns}
+[CGSpace](https://hdl.handle.net/10568/138540){.lire}
+:::
+:::
+
+::: {.pub}
+[NUS : le monde gagne à manger local, Burkina Faso]{.t} · Borelli T., Grazioli F., De Falcis E., **Naino Jika A.K.**, Otieno G. · 2022 · support de communication, 1 p., CC BY-NC 4.0
+
+::: {.btns}
+[Notice AGRIS](https://agris.fao.org/search/en/providers/123818/records/6748c6077625988a3720b7ac){.lire}
+:::
+:::
+
+::: {.pub}
+[Rapport de stage sur l'analyse génétique des espèces négligées et sous-utilisées à l'Institut des ressources naturelles de Finlande (LUKE)]{.t} · Kiébré Z. et **Naino Jika A.K.** · SUSTLIVES, 2025
+
+::: {.btns}
+[Livrables du projet SUSTLIVES](https://sustlives.eu/resultats-et-activites/){.lire}
+:::
+:::
+
+::: {.pub}
+[Participatory approach to model community seed systems]{.t} · Goldringer I., Thomas M., **Naino Jika A.K.**, Bussi B., Petitti M., Carascosa M. (éd.) · DIVERSIFOOD, fiche innovation n° 20, 2017
+
+::: {.btns}
+[Organic Eprints](https://orgprints.org/id/eprint/38687/){.lire}
+:::
+:::
+
+## Vidéos
+
+- [Les lois de Mendel (1) et (2)](cours/genetique-formelle/chapitre-01.qmd), cours de génétique formelle, 9 et 14 min.
+- [Même espèce, ADN différent](recherche.qmd) : la génétique des gommiers (*Acacia senegal*) du Niger en deux minutes et demie.
