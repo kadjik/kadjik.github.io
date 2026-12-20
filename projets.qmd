@@ -196,8 +196,8 @@ Les institutions avec lesquelles j'ai travaillé ou travaille, et ce que nous av
 **En France**
 
 - **IHPST** (Institut d'histoire et de philosophie des sciences et des techniques, CNRS et Université Paris 1 Panthéon-Sorbonne) : thèse de philosophie des sciences sous la direction de Philippe Huneman, soutenue en 2025 ([Philosophie](philosophie.qmd)).
-- **Laboratoire ESE** (Écologie, Systématique et Évolution, Université Paris-Saclay et CNRS) : thèse de biologie sur le mil du bassin du lac Tchad (2016), dans le cadre du LabEx BASC.
-- **IDEEV** (Institut Diversité, Écologie et Évolution du Vivant, Université Paris-Saclay), qui réunit notamment les deux laboratoires de mes postdoctorats :
+- **IDEEV** (Institut Diversité, Écologie et Évolution du Vivant, Université Paris-Saclay), fédération des trois laboratoires où j'ai fait ma thèse de biologie et mes postdoctorats :
+  - **ESE** (Écologie, Systématique et Évolution, CNRS et Université Paris-Saclay) : thèse sur le mil du bassin du lac Tchad (2016), dans le cadre du LabEx BASC ;
   - **INRAE, UMR GQE–Le Moulon** (2017–2019) : gestion de la diversité dans les réseaux de semences et simulateur CropMetaPop (DIVERSIFOOD) ;
   - **CNRS, laboratoire EGCE** (2016–2017) : génétique des populations de la sésamie (ADAPTANTHROP).
 - **IRD** : génomique d'*Acacia senegal* au Niger, avec la Faculté des sciences et techniques de l'Université Abdou Moumouni ; génétique de la sésamie avec l'ICIPE.
