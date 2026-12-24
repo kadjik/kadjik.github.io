@@ -5,7 +5,7 @@ description: "Postes, recherche, formation et compétences."
 
 ## Fonctions actuelles
 
-- **Depuis 2022** · Maître-Assistant CAMES en génétique et amélioration des plantes, Faculté d'Agronomie, Université Abdou Moumouni, Niamey.
+- **Depuis 2022** · Enseignant-chercheur, Faculté d'Agronomie, Université Abdou Moumouni, Niamey. Maître-Assistant (CAMES) en génétique et amélioration des plantes depuis 2025.
 - **Depuis 2024** · Coordonnateur adjoint du Centre Régional d'Enseignement Spécialisé en Agriculture (CRESA), Université Abdou Moumouni.
 - **Depuis 2024** · Coordonnateur technique et scientifique de la composante Université Abdou Moumouni du projet BSF « La diversité des cultures : une opportunité pour les populations vulnérables à la crise sécuritaire et aux changements climatiques au Sahel » (FAO, Traité international sur les ressources phytogénétiques), en relation directe avec l'Alliance Bioversity International–CIAT.
 - **2024–2026** · Coordonnateur scientifique national de la composante Niger du projet « Agrobiodiversity Interventions as an Agroecology Option for Climate Change Adaptation in Bolivia and Niger » (Fondation McKnight, CRFS).
@@ -18,10 +18,9 @@ Le détail de chaque projet est sur la page [Projets](projets.qmd).
 
 - **2021–2025** · Chercheur, consultant et formateur, projet européen SUSTLIVES (Burkina Faso et Niger) : agriculteurs gardiens, conservation des semences paysannes, espèces négligées.
 - **2024** · Stage de recherche sur l'analyse génétique des espèces négligées à l'Institut des ressources naturelles de Finlande (LUKE), Jokioinen.
-- **2019–2023** · Chercheur honoraire puis consultant, Alliance Bioversity International & CIAT : banques de semences communautaires, foires de diversité, formation à l'outil DATAR (Niger, Burkina Faso, Burundi, Ouganda). Observateur à une réunion du Traité international sur les ressources phytogénétiques, FAO, Rome (2019).
-- **2017–2019** · Chercheur postdoctoral, INRA (INRAE), UMR Génétique Quantitative et Évolution – Le Moulon : modélisation de la gestion de la diversité à la ferme (projet européen DIVERSIFOOD), simulateur CropMetaPop.
-- **2016–2017** · Chercheur postdoctoral, CNRS, laboratoire Évolution, Génomes, Comportement et Écologie : génétique des populations de *Sesamia nonagrioides*.
-- **2021** · Qualification aux fonctions de maître de conférences (CNU, France).
+- **2019–2023** · Chercheur honoraire (Honorary Research Fellow) puis consultant, Alliance Bioversity International & CIAT, Rome (Italie) : banques de semences communautaires, foires de diversité, formation à l'outil DATAR (Niger, Burkina Faso, Burundi, Ouganda). Observateur à une réunion du Traité international sur les ressources phytogénétiques, FAO, Rome (2019).
+- **2017–2019** · Chercheur postdoctoral, INRA (aujourd'hui INRAE), UMR Génétique Quantitative et Évolution – Le Moulon, Université Paris-Saclay, Gif-sur-Yvette, sous la direction d'Isabelle Goldringer : modélisation de la gestion de la diversité à la ferme (projet européen DIVERSIFOOD), simulateur CropMetaPop.
+- **2016–2017** · Chercheur postdoctoral, CNRS, laboratoire Évolution, Génomes, Comportement et Écologie (EGCE), Université Paris-Saclay, Gif-sur-Yvette, sous la direction de Stéphane Dupas : génétique des populations de *Sesamia nonagrioides*.
 
 ## Formation
 
@@ -32,6 +31,10 @@ Le détail de chaque projet est sur la page [Projets](projets.qmd).
 - **2010** · Maîtrise ès sciences naturelles, Université Abdou Moumouni.
 
 Les deux thèses sont réunies sur mon [profil d'auteur theses.fr](https://theses.fr/195260449).
+
+## Qualifications
+
+- **2021** · Qualification aux fonctions de maître de conférences, Conseil national des universités (CNU, France), sections 66 (Physiologie) et 68 (Biologie des organismes).
 
 ## Expertise et service scientifique
 
